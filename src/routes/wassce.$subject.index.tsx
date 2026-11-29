@@ -151,7 +151,7 @@ function SubjectHubPage() {
 
       {/* The question this page is searched for, answered first (src/content/quick-answers.ts). */}
       {quick && <QuickAnswer qa={quick} />}
-      <BeamPadSponsoredBanner />
+      <BeamPadSponsoredBanner page="subject" />
 
       <section className="space-y-5" aria-labelledby="syllabus">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-8">

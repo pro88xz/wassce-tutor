@@ -6,8 +6,7 @@
 // time. Android app visits arrive with the hostname "localhost".
 //
 // The tag is one inline script in the root route's head (src/routes/__root.tsx),
-// so it is in every prerendered page and its hash lands in the page's
-// Content-Security-Policy (scripts/csp.mjs, which also allows Google's hosts).
+// so it is in every prerendered page.
 // Page changes inside the app are counted by GA4's enhanced measurement
 // ("page changes based on browser history events", on by default).
 

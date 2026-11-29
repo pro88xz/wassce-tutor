@@ -235,7 +235,7 @@ function TopicPage() {
         <div className="min-w-0 space-y-10 sm:space-y-12">
           {/* The question this page is searched for, answered first (src/content/quick-answers.ts). */}
           {quick && <QuickAnswer qa={quick} />}
-          <BeamPadSponsoredBanner />
+          <BeamPadSponsoredBanner page="topic" />
           {learn.length > 0 && (
             <section className="site-card p-6 sm:p-8" aria-labelledby="learn">
               <h2 id="learn" className="text-[1.375rem] font-extrabold tracking-[-.02em] sm:text-2xl">What you&rsquo;ll learn</h2>

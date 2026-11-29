@@ -1,51 +1,58 @@
-import { ArrowUpRight, Bluetooth, Keyboard, MousePointer2 } from 'lucide-react'
+import { BEAMPAD, BEAMPAD_ICON, playUrl } from '@/content/beampad'
+import { track } from '@/lib/analytics'
 
-/** First-party sponsored placement, shown after the homepage hero rather than inside site navigation. */
-export function BeamPadSponsoredBanner() {
+/**
+ * BeamPad's ad on WASSCE Tutor's public pages (the studio's own app, served
+ * from this site, so no ad network is involved).
+ *
+ * Drawn like a standard responsive display ad rather than a section of the
+ * page: an "Advertisement" caption, a light bordered card with the app's icon,
+ * name, one line about it, the advertiser and an Install button. It is at most
+ * a leaderboard wide (728 px), centred, and lays itself out for the width it is
+ * given (a container query), so it fits a lesson column, an article or a
+ * full-width page alike. It takes no margin of its own: the page's spacing
+ * places it. The whole card is one link, through the tracking link, so every
+ * click is counted under "sponsored" and the page (Admin -> App clicks).
+ *
+ * The words come from the Google Play listing (src/content/beampad.ts): no
+ * claim beyond it, no rating.
+ */
+export function BeamPadSponsoredBanner({ page }: { page: string }) {
   return (
-    <aside aria-label="Sponsored app: BeamPad" className="site-container my-8 sm:my-10">
-      <div className="relative isolate overflow-hidden rounded-[1.35rem] border border-[#8d79df]/25 bg-[#111027] text-white shadow-[0_16px_42px_-24px_rgba(28,18,74,.65)]">
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(38rem_18rem_at_95%_0%,rgba(119,91,220,.38),transparent_65%),linear-gradient(112deg,rgba(45,33,94,.5),transparent_60%)]" />
-        <div className="flex flex-col gap-5 p-4 sm:p-5 lg:flex-row lg:items-center lg:gap-7 lg:px-6 lg:py-5">
-          <div className="flex min-w-0 flex-1 items-start gap-3.5 sm:gap-4">
-            <img
-              src="https://play-lh.googleusercontent.com/w36p10mMP_W_GM34tB25hfRHUB68SEymA_by1jShFo0xUC_d9Yf7YY75o5Fn27qXx_sv-EKH4WaGxJfKqsaMxQ=w240-h480-rw"
-              alt="BeamPad app icon"
-              width={64}
-              height={64}
-              loading="lazy"
-              decoding="async"
-              className="h-14 w-14 shrink-0 rounded-[1.05rem] bg-white object-cover ring-1 ring-white/15 sm:h-16 sm:w-16"
-            />
-            <div className="min-w-0">
-              <div className="mb-1.5 flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center rounded-full border border-violet-300/30 bg-violet-300/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-[.15em] text-violet-200">Sponsored</span>
-                <span className="text-[11px] font-medium text-white/50">MEBS Software</span>
-              </div>
-              <h2 className="text-[1.1rem] font-bold leading-tight tracking-[-.025em] sm:text-xl">BeamPad — your phone, now a TV remote</h2>
-              <p className="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-white/70 sm:text-sm">
-                Type, navigate and control compatible TVs with your phone over Bluetooth. No shared Wi-Fi or TV app installation required.
-              </p>
-              <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-[11px] font-medium text-white/75 sm:text-xs">
-                <li className="inline-flex items-center gap-1.5"><Bluetooth className="h-3.5 w-3.5 text-violet-300" aria-hidden /> Bluetooth connection</li>
-                <li className="inline-flex items-center gap-1.5"><Keyboard className="h-3.5 w-3.5 text-violet-300" aria-hidden /> Phone keyboard</li>
-                <li className="inline-flex items-center gap-1.5"><MousePointer2 className="h-3.5 w-3.5 text-violet-300" aria-hidden /> Touchpad & remote</li>
-              </ul>
-            </div>
-          </div>
-          <div className="flex shrink-0 items-center gap-3 lg:ml-auto">
-            <a
-              href="https://play.google.com/store/apps/details?id=com.devbangs.beampad"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-white px-5 text-sm font-bold text-[#21164c] shadow-sm transition hover:-translate-y-0.5 hover:bg-violet-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#111027] sm:flex-none"
-            >
-              Get BeamPad <ArrowUpRight className="h-4 w-4" aria-hidden />
-            </a>
-            <span className="hidden text-[10px] font-semibold uppercase tracking-[.12em] text-white/40 sm:block">Google Play</span>
-          </div>
-        </div>
-      </div>
+    <aside aria-label="Advertisement" className="@container mx-auto w-full max-w-[728px]">
+      <p aria-hidden className="mb-1 text-center text-[10px] font-medium uppercase tracking-[.08em] text-muted-foreground/80">
+        Advertisement
+      </p>
+      <a
+        href={playUrl('sponsored', page)}
+        target="_blank"
+        rel="sponsored noopener"
+        onClick={() => track('beampad_play_click', { placement: 'sponsored', page })}
+        className="group grid grid-cols-[auto_minmax(0,1fr)] items-center gap-3 rounded-lg border border-border bg-card p-3 text-left shadow-[0_1px_2px_rgba(60,64,67,.12)] transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8] @md:grid-cols-[auto_minmax(0,1fr)_auto] @md:gap-x-4 @md:p-4"
+      >
+        <img
+          src={BEAMPAD_ICON.src}
+          alt=""
+          width={56}
+          height={56}
+          loading="lazy"
+          decoding="async"
+          className="h-12 w-12 rounded-xl @md:h-14 @md:w-14"
+        />
+        <span className="min-w-0">
+          <span className="block truncate text-[15px] font-semibold leading-snug text-foreground group-hover:underline">{BEAMPAD.storeName}</span>
+          <span className="mt-0.5 line-clamp-2 text-[13px] leading-snug text-muted-foreground">
+            Turn your phone into a Bluetooth keyboard, mouse and TV remote.
+          </span>
+          <span className="mt-1 flex items-center gap-1.5 text-[11px] text-muted-foreground">
+            <span className="rounded-[3px] border border-current px-1 font-bold leading-[14px]">Ad</span>
+            <span className="truncate">{BEAMPAD.developer} · Free · Google Play</span>
+          </span>
+        </span>
+        <span className="col-span-2 inline-flex h-9 items-center justify-center rounded-full bg-[#1a73e8] px-5 text-sm font-medium text-white transition-colors group-hover:bg-[#1765cc] @md:col-span-1">
+          Install
+        </span>
+      </a>
     </aside>
   )
 }

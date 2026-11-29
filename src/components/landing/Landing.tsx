@@ -51,7 +51,9 @@ export function Landing({ data }: { data: LandingData }) {
     // Full-bleed: cancels the app wrapper's padding and the header/footer gaps.
     <div ref={root} className="site-bleed -mb-16 -mt-6">
       <Hero data={data} />
-      <BeamPadSponsoredBanner />
+      <div className="site-container py-8 sm:py-10">
+        <BeamPadSponsoredBanner page="home" />
+      </div>
       <ProofBand initial={data.totals} />
       <CourseRows rows={data.courseRows} />
       {/* The topics people search for most, linked by the words they search with (src/content/popular-topics.ts). */}

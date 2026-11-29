@@ -1,8 +1,8 @@
-// Monetag In-Page Push: a one-week test (from 25 November 2026) of a second ad
-// network beside Google AdSense. In-Page Push is a small card Monetag shows over
-// the page (top right on a computer, at the top on a phone). If the test is not
-// worth it, this file, its rules, the call in src/routes/__root.tsx and the
-// Monetag hosts in scripts/csp.mjs come out together.
+// Monetag In-Page Push, the site's ad network (from 25 November 2026). In-Page
+// Push is a small card Monetag shows over the page (top right on a computer, at
+// the top on a phone). To take it out, this file, its rules and the call in
+// src/routes/__root.tsx come out together. The site sends no
+// Content-Security-Policy, so nothing Monetag loads is refused.
 //
 // Monetag decides where the card goes; this decides whether its script loads
 // at all (rules in src/lib/monetag-rules.ts):
@@ -19,9 +19,7 @@
 // "?monetag=now" in a page's address skips the timing rules (not the page
 // rules) and is not counted, so the card can be checked by hand.
 //
-// Google Analytics receives monetag_load and monetag_closed, and while the
-// script runs, monetag_blocked_host for any host the site's security policy
-// (scripts/csp.mjs) refused, so a host Monetag starts using is noticed.
+// Google Analytics receives monetag_load and monetag_closed.
 import { useEffect } from 'react'
 import { useRouterState } from '@tanstack/react-router'
 import { adsAllowed, hasStoredSession } from '@/lib/ads'
@@ -36,7 +34,7 @@ const ZONE = '12351537'
 const TAG = 'https://nap5k.com/tag.min.js'
 const KEY = 'wassce_monetag'
 
-/** Public pages Monetag must not show on (besides the app's pages and "/" when signed in, as for AdSense). */
+/** Public pages Monetag must not show on (besides the app's pages and "/" when signed in: src/lib/ads.ts). */
 const NOT_HERE = /^\/(privacy|terms|contact)(\/|$)/
 
 /** Whether Monetag may load on this page. */
@@ -80,21 +78,6 @@ function loadTag(onClose: () => void): () => void {
   // Monetag's tag appends to <body> (or <html> before the body exists).
   ;[document.documentElement, document.body].filter(Boolean).pop()!.appendChild(s)
 
-  // Hosts the site's security policy refuses while Monetag runs, once each.
-  const reported = new Set<string>()
-  const onBlocked = (e: SecurityPolicyViolationEvent) => {
-    let host = e.blockedURI
-    try {
-      host = new URL(e.blockedURI).host
-    } catch {
-      // "inline", "eval" and the like.
-    }
-    if (reported.has(host)) return
-    reported.add(host)
-    track('monetag_blocked_host', { host, directive: e.effectiveDirective })
-  }
-  document.addEventListener('securitypolicyviolation', onBlocked)
-
   // A card Monetag adds that disappears within 2 seconds of a tap on it was closed
   // (or opened, which also ends it). Its own elements are whatever it adds to
   // <body> or <html> from now on, other than scripts.
@@ -135,7 +118,6 @@ function loadTag(onClose: () => void): () => void {
   return () => {
     observer.disconnect()
     document.removeEventListener('pointerdown', onTap, true)
-    document.removeEventListener('securitypolicyviolation', onBlocked)
   }
 }
 
