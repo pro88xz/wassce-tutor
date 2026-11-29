@@ -43,8 +43,12 @@ const RANGES = [
 ] as const
 type RangeKey = (typeof RANGES)[number]['key']
 
-/** Names for the buttons on BeamPad's pages (placement tags in src/routes/beampad.*). */
+/**
+ * Names for the buttons on BeamPad's pages (placement tags in src/routes/beampad.*),
+ * and for BeamPad's ad on WASSCE Tutor's pages (src/components/landing/BeamPadSponsoredBanner.tsx).
+ */
 const PLACEMENTS: Record<string, string> = {
+  sponsored: 'Ad on WASSCE Tutor',
   hero: 'Landing: top button',
   header: 'Header: Get the app',
   final: 'Landing: last button',
@@ -62,6 +66,15 @@ const PAGES: Record<string, string> = {
   lost_google_tv_remote: 'Guide: lost Google TV remote',
   type_on_google_tv: 'Guide: type on Google TV from your phone',
   phone_gamepad: 'Guide: phone as a gamepad',
+  // The WASSCE Tutor pages that carry BeamPad's ad.
+  home: 'WASSCE Tutor: homepage',
+  subject: 'WASSCE Tutor: subject page',
+  topic: 'WASSCE Tutor: topic page',
+  lesson: 'WASSCE Tutor: lesson',
+  blog: 'WASSCE Tutor: blog',
+  blog_article: 'WASSCE Tutor: blog article',
+  universities: 'WASSCE Tutor: universities',
+  university: 'WASSCE Tutor: university page',
 }
 const QUICK_SOURCES = ['tiktok', 'whatsapp', 'facebook', 'instagram', 'youtube', 'x']
 const SELECT = 'id,created_at,app,placement,page,source,referrer_host,country,device,visitor'
@@ -83,7 +96,8 @@ function countBy(rows: ClickRow[], key: (r: ClickRow) => string): [string, numbe
   return [...m.entries()].sort((a, b) => b[1] - a[1])
 }
 
-const whereFrom = (r: ClickRow) => (r.source ? `Shared link: ${r.source}` : r.page ? 'BeamPad pages' : r.referrer_host ? `Link on ${r.referrer_host}` : 'Direct (no tag)')
+const whereFrom = (r: ClickRow) =>
+  r.source ? `Shared link: ${r.source}` : r.placement === 'sponsored' ? 'Ad on WASSCE Tutor' : r.page ? 'BeamPad pages' : r.referrer_host ? `Link on ${r.referrer_host}` : 'Direct (no tag)'
 
 function AdminAppClicks() {
   const { user } = useAuth()
