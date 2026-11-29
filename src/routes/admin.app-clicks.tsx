@@ -76,6 +76,37 @@ const PAGES: Record<string, string> = {
   universities: 'WASSCE Tutor: universities',
   university: 'WASSCE Tutor: university page',
 }
+/** Sources that are our own sites rather than a shared link. */
+const SOURCES: Record<string, string> = {
+  mebs_site: 'MEBS website (mebs.app)',
+}
+/**
+ * The MEBS website (pro88xz/MEBS, lib/apps.ts playUrl) sends BeamPad's links through the tracking link with
+ * s=mebs_site, pg = where the link is on that site (its campaign tag) and p = the kind of link.
+ */
+const MEBS_LINKS: Record<string, string> = {
+  website: 'button',
+  cta_band: 'BeamPad band',
+  guide: 'guide button',
+  app_page: 'app page button',
+}
+const MEBS_PAGES: Record<string, string> = {
+  header: 'site header',
+  home_hero: 'homepage, top',
+  home_spotlight: 'homepage, BeamPad spotlight',
+  home_footer_cta: 'homepage, last call to action',
+  home_card_beampad: 'homepage, app card',
+  app_beampad: 'BeamPad app page',
+  app_beampad_band: 'BeamPad app page, band',
+  guides_index: 'guides',
+  about: 'about',
+  privacy_index: 'privacy',
+  not_found: 'page not found',
+}
+const fromMebs = (r: ClickRow) => r.source === 'mebs_site'
+const mebsPage = (tag: string) =>
+  MEBS_PAGES[tag] ??
+  (tag.startsWith('guide_') ? `guide: ${tag.slice(6).replace(/_/g, ' ')}` : tag.startsWith('legal_') ? `legal: ${tag.slice(6).replace(/_/g, ' ')}` : tag.replace(/_/g, ' '))
 const QUICK_SOURCES = ['tiktok', 'whatsapp', 'facebook', 'instagram', 'youtube', 'x']
 const SELECT = 'id,created_at,app,placement,page,source,referrer_host,country,device,visitor'
 const MAX_ROWS = 10000
@@ -97,10 +128,14 @@ function countBy(rows: ClickRow[], key: (r: ClickRow) => string): [string, numbe
 }
 
 /** A page's name: from PAGES, or for BeamPad's ad on any other WASSCE Tutor page, its route tag (routeTag in BeamPadSponsoredBanner.tsx). */
-const pageName = (r: ClickRow) => (r.page ? (PAGES[r.page] ?? (r.placement === 'sponsored' ? `WASSCE Tutor: ${r.page.replace(/_/g, ' ')}` : r.page)) : '')
+const pageName = (r: ClickRow) =>
+  !r.page ? '' : fromMebs(r) ? `MEBS: ${mebsPage(r.page)}` : (PAGES[r.page] ?? (r.placement === 'sponsored' ? `WASSCE Tutor: ${r.page.replace(/_/g, ' ')}` : r.page))
+
+/** A button's name: from PLACEMENTS, or the kind of link on the MEBS website. */
+const buttonName = (r: ClickRow) => (!r.placement ? '' : fromMebs(r) ? `MEBS: ${MEBS_LINKS[r.placement] ?? r.placement}` : (PLACEMENTS[r.placement] ?? r.placement))
 
 const whereFrom = (r: ClickRow) =>
-  r.source ? `Shared link: ${r.source}` : r.placement === 'sponsored' ? 'Ad on WASSCE Tutor' : r.page ? 'BeamPad pages' : r.referrer_host ? `Link on ${r.referrer_host}` : 'Direct (no tag)'
+  r.source ? (SOURCES[r.source] ?? `Shared link: ${r.source}`) : r.placement === 'sponsored' ? 'Ad on WASSCE Tutor' : r.page ? 'BeamPad pages' : r.referrer_host ? `Link on ${r.referrer_host}` : 'Direct (no tag)'
 
 function AdminAppClicks() {
   const { user } = useAuth()
@@ -230,7 +265,7 @@ function AdminAppClicks() {
 
       <div className="grid gap-4 md:grid-cols-2">
         <Breakdown title="Where the clicks came from" rows={countBy(rows, whereFrom)} total={rows.length} />
-        <Breakdown title="Which button" rows={countBy(rows, (r) => (r.placement ? (PLACEMENTS[r.placement] ?? r.placement) : 'Shared link (no button)'))} total={rows.length} />
+        <Breakdown title="Which button" rows={countBy(rows, (r) => (r.placement ? buttonName(r) : 'Shared link (no button)'))} total={rows.length} />
         <Breakdown title="Which page" rows={countBy(rows, (r) => (r.page ? pageName(r) : 'Not from our pages'))} total={rows.length} />
         <Breakdown title="Country" rows={countBy(rows, (r) => r.country ?? 'Unknown')} total={rows.length} />
         <Breakdown title="Device" rows={countBy(rows, (r) => r.device ?? 'other')} total={rows.length} />
@@ -238,7 +273,7 @@ function AdminAppClicks() {
           <h2 className="font-bold">Clicks → installs</h2>
           <p className="text-muted-foreground">
             A click is someone reaching the Play listing. Google Play counts the installs: in Play Console, the store listing acquisition report can
-            show installs by UTM source and campaign. The tags are the same as here (source = the shared link’s tag or wasscetutor.com, campaign =
+            show installs by UTM source and campaign. The tags are the same as here (source = the shared link’s tag, mebs_site for the MEBS website, or wasscetutor.com, campaign =
             the page, content = the button), so installs ÷ clicks is the conversion rate for each.
           </p>
         </section>
@@ -257,7 +292,7 @@ function AdminAppClicks() {
                 <span className="min-w-0">
                   <span className="block font-semibold">{whereFrom(r)}</span>
                   <span className="block truncate text-xs text-muted-foreground">
-                    {[r.placement && (PLACEMENTS[r.placement] ?? r.placement), r.country, r.device].filter(Boolean).join(' · ')}
+                    {[buttonName(r), fromMebs(r) && r.page && mebsPage(r.page), r.country, r.device].filter(Boolean).join(' · ')}
                   </span>
                 </span>
                 <span className="shrink-0 text-xs text-muted-foreground">{relativeTime(r.created_at, now)}</span>
