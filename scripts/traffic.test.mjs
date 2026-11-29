@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import middleware, { config } from '../middleware.js'
-import { countableClick, pageBlockReason } from '../api/_lib/traffic.js'
+import { countableClick, installableClick, pageBlockReason } from '../api/_lib/traffic.js'
 
 const PHONE = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36'
 const DESKTOP = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
@@ -57,4 +57,13 @@ test('stored clicks: desktops and blocked countries do not count', () => {
   assert.equal(countableClick({ country: 'SL', device: 'desktop' }), false)
   assert.equal(countableClick({ country: 'BD', device: 'android' }), false)
   assert.equal(countableClick({ country: 'bd', device: 'other' }), false)
+})
+
+test('only Android clicks count in Admin; iPhones are stored but shown apart', () => {
+  assert.equal(installableClick({ country: 'SL', device: 'android' }), true)
+  assert.equal(installableClick({ country: 'US', device: 'ios' }), false)
+  assert.equal(countableClick({ country: 'US', device: 'ios' }), true)
+  assert.equal(installableClick({ country: 'SL', device: 'other' }), false)
+  assert.equal(installableClick({ country: 'BD', device: 'android' }), false)
+  assert.equal(installableClick({ country: 'SL', device: 'desktop' }), false)
 })

@@ -17,7 +17,7 @@ import { Button } from '@/components/ui/button'
 import { isUnlockedThisSession } from '@/lib/adminGate'
 import { useNow } from '@/lib/use-now'
 import { TRACKING_LINK } from '@/content/beampad'
-import { countableClick } from '../../api/_lib/traffic.js'
+import { countableClick, installableClick } from '../../api/_lib/traffic.js'
 
 export const Route = createFileRoute('/admin/app-clicks')({
   component: AdminAppClicks,
@@ -143,10 +143,13 @@ function AdminAppClicks() {
   const { data: profile } = useProfile(user?.id ?? null)
   const [range, setRange] = useState<RangeKey>('30d')
   const [allRows, setRows] = useState<ClickRow[]>([])
-  // The same rule as the tracking link (api/_lib/traffic.js): desktops and blocked countries are bots,
-  // so clicks stored before the link stopped counting them are left out too.
-  const rows = useMemo(() => allRows.filter(countableClick), [allRows])
-  const leftOut = allRows.length - rows.length
+  // Every figure counts Android clicks only: BeamPad is an Android app, so only they can become installs
+  // (api/_lib/traffic.js). iPhones and other devices are shown apart; desktops and blocked countries are
+  // bot traffic, including clicks stored before the tracking link stopped storing them.
+  const rows = useMemo(() => allRows.filter(installableClick), [allRows])
+  const notCounted = useMemo(() => allRows.filter((r) => !installableClick(r)), [allRows])
+  const cantInstall = notCounted.filter(countableClick).length
+  const bots = notCounted.length - cantInstall
   // The period the rows were loaded for: loading while it differs from the one chosen.
   const [loadedDays, setLoadedDays] = useState<number | null>(null)
   const [failed, setFailed] = useState(false)
@@ -189,7 +192,6 @@ function AdminAppClicks() {
   const stats = useMemo(() => {
     const today = new Date(now).toISOString().slice(0, 10)
     const todayRows = rows.filter((r) => r.created_at.slice(0, 10) === today)
-    const android = rows.filter((r) => r.device === 'android').length
     // The visitor code changes every day, so distinct codes = visitor-days.
     const unique = new Set(rows.map((r) => r.visitor ?? `row-${r.id}`)).size
     const perDay: { day: string; count: number }[] = []
@@ -202,7 +204,7 @@ function AdminAppClicks() {
       const i = index.get(r.created_at.slice(0, 10))
       if (i !== undefined) perDay[i].count += 1
     }
-    return { today: todayRows.length, android, unique, perDay }
+    return { today: todayRows.length, unique, perDay }
   }, [rows, now, days])
 
   if (!user) return <p>Sign in required.</p>
@@ -217,7 +219,6 @@ function AdminAppClicks() {
   }
 
   const peak = Math.max(1, ...stats.perDay.map((d) => d.count))
-  const androidShare = rows.length ? Math.round((100 * stats.android) / rows.length) : 0
 
   return (
     <div className="mx-auto max-w-4xl space-y-8">
@@ -246,17 +247,21 @@ function AdminAppClicks() {
         </p>
       )}
 
-      {!loading && leftOut > 0 && (
-        <p className="text-xs text-muted-foreground">
-          {leftOut.toLocaleString('en')} earlier {leftOut === 1 ? 'click' : 'clicks'} from desktop computers or filtered countries left out as bot traffic. New ones are no longer counted.
-        </p>
-      )}
+      <p className="text-xs text-muted-foreground">
+        Counted: clicks from Android devices, the only ones that can install BeamPad.
+        {!loading && notCounted.length > 0 && (
+          <>
+            {' '}Not counted in this period: {cantInstall.toLocaleString('en')} from iPhones and other devices that can’t install it
+            {bots > 0 && <>, and {bots.toLocaleString('en')} earlier {bots === 1 ? 'click' : 'clicks'} from desktop computers or filtered countries (bot traffic, no longer stored)</>}.
+          </>
+        )}
+      </p>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label={`Clicks, ${RANGES.find((r) => r.key === range)?.label}`} value={loading ? '…' : rows.length} />
         <Stat label="Unique visitors" value={loading ? '…' : stats.unique} hint="Per day: one person clicking twice in a day counts once" />
         <Stat label="Today (UTC)" value={loading ? '…' : stats.today} />
-        <Stat label="On Android" value={loading ? '…' : `${androidShare}%`} hint="Only Android phones can install BeamPad" />
+        <Stat label="Can’t install" value={loading ? '…' : cantInstall} hint="iPhones and other devices, not counted in the other figures" />
       </div>
 
       <section className="space-y-3 rounded-2xl border bg-card p-5">
@@ -279,7 +284,19 @@ function AdminAppClicks() {
         <Breakdown title="Which button" rows={countBy(rows, (r) => (r.placement ? buttonName(r) : 'Shared link (no button)'))} total={rows.length} />
         <Breakdown title="Which page" rows={countBy(rows, (r) => (r.page ? pageName(r) : 'Not from our pages'))} total={rows.length} />
         <Breakdown title="Country" rows={countBy(rows, (r) => r.country ?? 'Unknown')} total={rows.length} />
-        <Breakdown title="Device" rows={countBy(rows, (r) => r.device ?? 'other')} total={rows.length} />
+        <Breakdown
+          title="Not counted"
+          rows={countBy(notCounted, (r) =>
+            !countableClick(r)
+              ? r.device === 'desktop'
+                ? 'Desktop computer (bot traffic)'
+                : 'Filtered country (bot traffic)'
+              : r.device === 'ios'
+                ? 'iPhone or iPad (can’t install)'
+                : 'Other device (can’t install)',
+          )}
+          total={notCounted.length}
+        />
         <section className="space-y-2 rounded-2xl border bg-card p-5 text-sm">
           <h2 className="font-bold">Clicks → installs</h2>
           <p className="text-muted-foreground">

@@ -58,12 +58,21 @@ export function pageBlockReason(headers) {
 }
 
 /**
- * Whether a click on a tracking link (or one already stored) counts: not from
- * a desktop computer (BeamPad is an Android app, and desktop clicks were
- * automated) and not from a blocked country.
+ * Whether a click on a tracking link is stored: not from a desktop computer
+ * (desktop clicks were automated) and not from a blocked country. iPhones and
+ * other devices are stored, so Admin can show them apart.
  */
 export function countableClick({ country, device }) {
   if (device === 'desktop') return false
   if (country && BLOCKED_COUNTRIES.has(String(country).toUpperCase())) return false
   return true
+}
+
+/**
+ * Whether a click counts in Admin's figures: a stored click from an Android
+ * device, the only kind that can install BeamPad (an Android app). iPhone
+ * clicks are shown apart as "can't install".
+ */
+export function installableClick(click) {
+  return countableClick(click) && click.device === 'android'
 }
