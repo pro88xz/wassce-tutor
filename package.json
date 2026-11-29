@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite dev",
     "build": "node scripts/check-functions.mjs && node scripts/sync-questions.mjs && node scripts/sync-notes.mjs && node scripts/notes/outlines.mjs && node scripts/questions/diagram-sizes.mjs && vite build && node scripts/postbuild.mjs && tsc -b",
-    "sync:android": "npx cap sync android && rm -f android/app/src/main/assets/public/wassce-tutor.apk",
+    "sync:android": "npx cap sync android && rm -f android/app/src/main/assets/public/wassce-tutor.apk && node scripts/android-csp.mjs",
     "apk": "npm run build && npm run sync:android && cd android && ./gradlew assembleRelease && cd ..",
     "apk:publish": "node scripts/publish-apk.mjs",
     "apk:ship": "npm run apk && npm run apk:publish",
@@ -29,7 +29,8 @@
     "monetag:test": "node --experimental-strip-types --test scripts/monetag.test.mjs",
     "tutor-request:test": "node --test scripts/tutor-request.test.mjs",
     "go:test": "node --test scripts/go.test.mjs",
-    "traffic:test": "node --test scripts/traffic.test.mjs"
+    "traffic:test": "node --test scripts/traffic.test.mjs",
+    "csp:test": "node --test scripts/csp.test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^8.3.4",

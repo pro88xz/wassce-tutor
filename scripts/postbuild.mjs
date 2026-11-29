@@ -8,15 +8,15 @@
 //      loads, and a leftover static <title> would linger as a duplicate
 //   2. writes dist/client/404.html from the shell, which Vercel serves with a
 //      real 404 status for unknown URLs; the router then shows its not-found page
-//
-// The site sends no Content-Security-Policy, as a header or a <meta> (removed
-// 29 November 2026 so nothing an ad network loads is refused).
+//   3. writes the strict Content-Security-Policy <meta> into the app shell
+//      and 404.html, and checks vercel.json's policy headers (scripts/csp.mjs)
 //
 // The Android app (capacitor.config.ts webDir) uses dist/client as-is: it
 // starts at the prerendered index.html, where the boot script in __root.tsx
 // hides the marketing page behind a spinner until the app has routed.
 import fs from 'node:fs'
 import path from 'node:path'
+import { headerProblems, withPagePolicy } from './csp.mjs'
 import { redirectProblems, sitemapPaths } from './notes/redirects.mjs'
 import { writeVideoSitemap } from './video/sitemap.mjs'
 
@@ -46,6 +46,23 @@ const notFound = neutralShell.replace(ROBOTS_RE, '<meta name="robots" content="n
 fs.writeFileSync(path.join(client, '404.html'), notFound)
 
 console.log('[postbuild] updated _shell.html and wrote 404.html')
+
+// Content Security Policy (scripts/csp.mjs). The app shell and 404.html, where
+// no adverts load, get the strict <meta> policy with the hashes of their own
+// inline scripts; public pages only get the light response header. The
+// headers in vercel.json must be the ones csp.mjs describes.
+{
+  for (const name of ['_shell.html', '404.html']) {
+    const file = path.join(client, name)
+    fs.writeFileSync(file, withPagePolicy(fs.readFileSync(file, 'utf8')))
+  }
+  const problems = headerProblems(JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8')))
+  if (problems.length) {
+    console.error('[postbuild] vercel.json Content-Security-Policy headers differ from scripts/csp.mjs. Make them:\n  ' + problems.join('\n  '))
+    process.exit(1)
+  }
+  console.log('[postbuild] wrote the strict Content-Security-Policy into the app shell and 404.html')
+}
 
 // Retired-lesson redirects (scripts/notes/redirects.mjs) against this build's
 // pages. Which lessons are public comes from the database, so a problem here
