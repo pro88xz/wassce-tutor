@@ -57,7 +57,7 @@ export function TryQuestion() {
             <div data-reveal className="min-w-0 max-w-xl">
               <p className="site-eyebrow">Try it: no account needed</p>
               <h2 id="try-heading" className="site-h2 mt-3">
-                Every answer <span className="site-accent text-[var(--primary)]">explained.</span>
+                Every answer, <span className="site-quiet">explained.</span>
               </h2>
               <p className="site-lede mt-4">Pick an answer and see why it is right or wrong.</p>
 

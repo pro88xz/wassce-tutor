@@ -25,7 +25,7 @@ export function CourseRows({ rows }: { rows: CourseRow[] }) {
       <SectionHeading
         id="courses-heading"
         eyebrow="Courses"
-        title={<>Every topic is a <span className="site-accent text-[var(--primary)]">short course.</span></>}
+        title="Every topic is a short course."
         lede="Lessons in syllabus order, worked examples and practice questions with the full working. Every lesson is free."
         action={
           <a href="/wassce/subjects" className="site-link">
@@ -112,7 +112,7 @@ function SubjectRail({ row }: { row: CourseRow }) {
   return (
     <>
       {/* The subject as a banner in its own colours, with its size and the way into its full syllabus. */}
-      <div className="relative isolate mt-5 overflow-hidden rounded-[22px] p-5 text-white shadow-[0_24px_50px_-30px_rgba(19,13,43,.6)] sm:p-7" style={{ background: `linear-gradient(120deg, ${from}, ${to})` }}>
+      <div className="site-grain relative isolate mt-5 overflow-hidden rounded-[22px] p-5 text-white shadow-[0_2px_4px_rgb(17_12_46/8%),0_28px_56px_-32px_rgba(19,13,43,.65)] sm:p-7" style={{ background: `linear-gradient(120deg, ${from}, ${to})` }}>
         <span aria-hidden className="absolute inset-0 -z-10 opacity-60 [background-image:radial-gradient(rgba(255,255,255,.16)_1px,transparent_1px)] [background-size:16px_16px] [mask-image:linear-gradient(90deg,transparent,#000_60%)]" />
         <svg aria-hidden viewBox="-64 -64 128 128" className="absolute -bottom-20 right-[14rem] -z-10 hidden h-64 w-64 opacity-[.16] lg:block">
           {art.motif(art.accent)}

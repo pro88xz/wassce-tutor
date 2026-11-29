@@ -15,7 +15,7 @@ const FLAG = 'linear-gradient(90deg, #1eb53a 0 33.3%, #e8ecf2 33.3% 66.6%, #0072
 export function LocalBand() {
   return (
     <Band tone="white" labelledBy="local-heading">
-      <SectionHeading id="local-heading" eyebrow="Made in Freetown" title={<>Built for how students <span className="site-accent text-[var(--primary)]">here</span> study.</>} />
+      <SectionHeading id="local-heading" eyebrow="Made in Freetown" title="Built for how students here study." />
 
       <ul className="mt-9 grid grid-cols-2 gap-3.5 sm:gap-5 lg:mt-12 lg:grid-cols-12">
         {/* Any phone: the big tile. */}

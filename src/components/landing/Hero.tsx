@@ -30,16 +30,20 @@ export function Hero({ data }: { data: LandingData }) {
   const { lessons, topics } = data.totals
   return (
     <section className="relative isolate overflow-hidden bg-[var(--card)]" aria-labelledby="hero-heading">
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(56rem_34rem_at_100%_0%,color-mix(in_srgb,var(--primary)_16%,transparent),transparent_70%),radial-gradient(40rem_26rem_at_0%_100%,rgba(255,209,102,.18),transparent_70%)]" />
-      {/* Faint ruled lines, like the paper the sheet is printed on. */}
-      <div aria-hidden className="absolute inset-0 -z-10 opacity-[.55] [background-image:linear-gradient(rgba(210,63,106,.07)_1px,transparent_1px)] [background-size:100%_34px] [mask-image:linear-gradient(90deg,transparent,#000_55%)]" />
+      {/* Light: a violet glow from the top right, warm light low on the left, and a soft wash behind the stage. */}
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(60rem_36rem_at_96%_-6%,color-mix(in_srgb,var(--primary)_20%,transparent),transparent_68%),radial-gradient(44rem_28rem_at_-4%_104%,rgba(255,209,102,.2),transparent_70%),radial-gradient(30rem_30rem_at_74%_56%,color-mix(in_srgb,var(--primary)_7%,transparent),transparent_70%)]" />
+      {/* Faint ruled lines, like the paper the sheet is printed on, fading in from the left. */}
+      <div aria-hidden className="absolute inset-0 -z-10 opacity-[.45] [background-image:linear-gradient(rgba(210,63,106,.07)_1px,transparent_1px)] [background-size:100%_34px] [mask-image:radial-gradient(70%_80%_at_75%_40%,#000,transparent)]" />
+      {/* Film grain over the light, and a hairline where the hero meets the page. */}
+      <div aria-hidden className="absolute inset-0 -z-10 opacity-60 mix-blend-multiply [background-image:var(--site-grain)] [background-size:180px_180px] dark:hidden" />
+      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-px bg-[linear-gradient(90deg,transparent,color-mix(in_srgb,var(--primary)_22%,var(--border)),transparent)]" />
       <div className="site-container grid grid-cols-[minmax(0,1fr)] items-center gap-14 lg:items-start pb-16 pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1.14fr)_minmax(0,.86fr)] lg:gap-12 lg:pb-28 lg:pt-20">
         <div className="max-w-2xl lg:pt-14">
-          <p className="hero-rise inline-flex items-center gap-2.5 rounded-full bg-[var(--brand-soft)] py-1.5 pl-2.5 pr-3.5 text-[13px] font-semibold text-[var(--brand-strong)]">
+          <p className="hero-rise inline-flex items-center gap-2.5 rounded-full border border-[color-mix(in_srgb,var(--primary)_18%,var(--border))] bg-[color-mix(in_srgb,var(--card)_75%,transparent)] py-1.5 pl-2.5 pr-3.5 text-[13px] font-semibold text-[var(--brand-strong)] shadow-[0_1px_2px_rgb(17_12_46/6%),inset_0_1px_0_rgb(255_255_255/60%)] backdrop-blur">
             <span className="h-2 w-2 rounded-full bg-emerald-500 shadow-[0_0_0_4px_rgba(16,185,129,.18)]" aria-hidden />
             WASSCE Tutor · built for the Sierra Leone syllabus
           </p>
-          <h1 id="hero-heading" className="site-display mt-5 text-foreground">
+          <h1 id="hero-heading" className="site-display mt-6 text-foreground">
             <span className="hero-rise block" style={{ ['--rise-delay' as string]: '80ms' }}>
               Know every answer
             </span>
@@ -76,11 +80,11 @@ export function Hero({ data }: { data: LandingData }) {
           {/* The other product: a teacher in person. Quieter than the main button, so it never competes with it. */}
           <a
             href="/tutors"
-            className="hero-rise group mt-7 inline-flex max-w-full items-center gap-3 rounded-2xl border border-[color-mix(in_srgb,var(--primary)_16%,var(--border))] bg-[var(--card)] py-2 pl-2 pr-4 shadow-[var(--site-shadow-card)] transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--primary)_40%,var(--border))]"
+            className="hero-rise group mt-8 flex max-w-xl items-center gap-3 border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] pt-6"
             style={{ ['--rise-delay' as string]: '520ms' }}
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--site-ink)] text-[#cdbcff]" aria-hidden>
-              <UserRound className="h-5 w-5" />
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--site-ink)] text-[#cdbcff] shadow-[inset_0_1px_0_rgb(255_255_255/14%),0_6px_14px_-8px_rgb(19_13_43/70%)]" aria-hidden>
+              <UserRound className="h-[18px] w-[18px]" />
             </span>
             <span className="min-w-0">
               <span className="block text-[12.5px] font-medium leading-tight text-muted-foreground">Want a teacher in person?</span>
