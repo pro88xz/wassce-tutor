@@ -28,7 +28,8 @@
     "functions:check": "node scripts/check-functions.mjs",
     "monetag:test": "node --experimental-strip-types --test scripts/monetag.test.mjs",
     "tutor-request:test": "node --test scripts/tutor-request.test.mjs",
-    "go:test": "node --test scripts/go.test.mjs"
+    "go:test": "node --test scripts/go.test.mjs",
+    "traffic:test": "node --test scripts/traffic.test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^8.3.4",

@@ -24,7 +24,7 @@ function fakeClient({ fail = false, slow = false } = {}) {
 }
 
 const get = (handle, path, headers = {}, method = 'GET') =>
-  handle(new Request(`https://wasscetutor.com/api/email/c${path}`, { method, headers: { 'user-agent': PHONE, 'x-forwarded-for': '41.223.0.9', 'x-vercel-ip-country': 'sl', ...headers } }))
+  handle(new Request(`https://wasscetutor.com/api/email/c${path}`, { method, headers: { 'user-agent': PHONE, 'accept-language': 'en-GB,en;q=0.9', 'x-forwarded-for': '41.223.0.9', 'x-vercel-ip-country': 'sl', ...headers } }))
 
 test('a click on a page button is counted and sent to Play with its tags', async () => {
   const client = fakeClient()
@@ -77,6 +77,31 @@ test('crawlers, link previews, HEAD and prefetches go to Play without being coun
   assert.equal(client.inserted.length, 0)
 })
 
+test('desktops, blocked countries, scripts and requests without a language go to Play without being counted', async () => {
+  const DESKTOP = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+  const cases = [
+    { 'user-agent': DESKTOP },
+    { 'x-vercel-ip-country': 'BD' },
+    { 'x-vercel-ip-country': 'in' },
+    { 'user-agent': 'python-requests/2.32' },
+    { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/130.0 Safari/537.36' },
+    { 'accept-language': '' },
+  ]
+  for (const headers of cases) {
+    const client = fakeClient()
+    const res = await get(goHandler({ client, salt: 's' }), '?app=beampad&s=mebs_site&pg=home_hero&p=website', headers)
+    assert.equal(res.status, 302, JSON.stringify(headers))
+    assert.equal(new URL(res.headers.get('location')).host, 'play.google.com')
+    assert.equal(client.inserted.length, 0, JSON.stringify(headers))
+  }
+  // A phone in Sierra Leone, Ghana or the UK still counts.
+  for (const country of ['SL', 'GH', 'NG', 'GB', 'US']) {
+    const client = fakeClient()
+    await get(goHandler({ client, salt: 's' }), '?app=beampad', { 'x-vercel-ip-country': country })
+    assert.equal(client.inserted.length, 1, country)
+  }
+})
+
 test('an unknown app is a 404, and bad tags are dropped', async () => {
   const handle = goHandler({ client: fakeClient(), salt: 's' })
   assert.equal((await get(handle, '?app=nope')).status, 404)
@@ -104,7 +129,7 @@ test('a database that is down or slow never stops the redirect', async () => {
 })
 
 test('countable and playUrl basics', () => {
-  assert.equal(countable(new Request('https://x/', { headers: { 'user-agent': PHONE } })), true)
+  assert.equal(countable(new Request('https://x/', { headers: { 'user-agent': PHONE, 'accept-language': 'en' } })), true)
   assert.match(playUrl('com.devbangs.beampad', {}), /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.devbangs\.beampad&referrer=/)
 })
 

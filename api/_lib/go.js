@@ -16,13 +16,17 @@
 // here, installs there.
 //
 // Not counted: crawlers and link previews (WhatsApp, Facebook...), HEAD
-// requests and browser prefetches. Nothing that identifies a person is kept:
+// requests and browser prefetches, scripts and headless browsers, requests
+// without the language every browser sends, desktop computers and the
+// countries in api/_lib/traffic.js. They are still sent on to Google Play.
+// Nothing that identifies a person is kept:
 // the visitor code is a hash of the day, the IP address and the browser, so
 // repeat clicks from one person in a day count once, and it can't be turned
 // back into either. If the database is slow or down, the visitor still goes
 // straight to Google Play.
 import crypto from 'node:crypto'
 import { db, env } from './server.js'
+import { AUTOMATION, countableClick, countryOf } from './traffic.js'
 
 export const APPS = {
   beampad: 'com.devbangs.beampad',
@@ -87,13 +91,20 @@ export function clickRow(request, app, salt, now = new Date()) {
   }
 }
 
-/** Whether to count this request: a person's GET, not a crawler, preview or prefetch. */
+/**
+ * Whether to count this request: a person's GET on a phone or tablet, not a
+ * crawler, preview, prefetch or script, and not from a blocked country or a
+ * desktop computer (api/_lib/traffic.js).
+ */
 export function countable(request) {
   if (request.method !== 'GET') return false
   const ua = request.headers.get('user-agent') || ''
-  if (!ua || BOT.test(ua)) return false
+  if (!ua || BOT.test(ua) || AUTOMATION.test(ua)) return false
+  // Every browser says which languages it reads; scripts often do not.
+  if (!(request.headers.get('accept-language') || '').trim()) return false
   const purpose = `${request.headers.get('sec-purpose') || ''} ${request.headers.get('purpose') || ''} ${request.headers.get('x-purpose') || ''}`
-  return !/prefetch|preview|prerender/i.test(purpose)
+  if (/prefetch|preview|prerender/i.test(purpose)) return false
+  return countableClick({ country: countryOf(request.headers), device: deviceOf(ua) })
 }
 
 const redirect = (location) =>

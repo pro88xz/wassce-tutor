@@ -17,6 +17,7 @@ import { Button } from '@/components/ui/button'
 import { isUnlockedThisSession } from '@/lib/adminGate'
 import { useNow } from '@/lib/use-now'
 import { TRACKING_LINK } from '@/content/beampad'
+import { countableClick } from '../../api/_lib/traffic.js'
 
 export const Route = createFileRoute('/admin/app-clicks')({
   component: AdminAppClicks,
@@ -141,7 +142,11 @@ function AdminAppClicks() {
   const { user } = useAuth()
   const { data: profile } = useProfile(user?.id ?? null)
   const [range, setRange] = useState<RangeKey>('30d')
-  const [rows, setRows] = useState<ClickRow[]>([])
+  const [allRows, setRows] = useState<ClickRow[]>([])
+  // The same rule as the tracking link (api/_lib/traffic.js): desktops and blocked countries are bots,
+  // so clicks stored before the link stopped counting them are left out too.
+  const rows = useMemo(() => allRows.filter(countableClick), [allRows])
+  const leftOut = allRows.length - rows.length
   // The period the rows were loaded for: loading while it differs from the one chosen.
   const [loadedDays, setLoadedDays] = useState<number | null>(null)
   const [failed, setFailed] = useState(false)
@@ -238,6 +243,12 @@ function AdminAppClicks() {
       {failed && (
         <p className="rounded-2xl border border-destructive/40 bg-destructive/5 p-4 text-sm">
           Couldn’t read the clicks. If this is new, run the “Apply database migrations” workflow on main (migration 41 adds the table).
+        </p>
+      )}
+
+      {!loading && leftOut > 0 && (
+        <p className="text-xs text-muted-foreground">
+          {leftOut.toLocaleString('en')} earlier {leftOut === 1 ? 'click' : 'clicks'} from desktop computers or filtered countries left out as bot traffic. New ones are no longer counted.
         </p>
       )}
 
