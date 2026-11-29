@@ -9,6 +9,7 @@ import { editorialImage } from '@/lib/editorial-images'
 import { absoluteUrl, breadcrumbJsonLd, indexablePageTags, orgRef, privatePageTags } from '@/lib/seo'
 
 export const Route = createFileRoute('/universities/$slug')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true,
   loader: ({ params }): UniversityGuide => {
     const guide = UNIVERSITY_GUIDES.find((item) => item.slug === params.slug)

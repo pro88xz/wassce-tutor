@@ -1,5 +1,14 @@
+import { useRouterState } from '@tanstack/react-router'
 import { BEAMPAD, BEAMPAD_ICON, playUrl } from '@/content/beampad'
+import { isAdFreePath, isAppPath } from '@/lib/ads'
 import { track } from '@/lib/analytics'
+
+declare module '@tanstack/react-router' {
+  interface StaticDataRouteOption {
+    /** The page places BeamPad's ad inside its own content, so the layout adds none (BeamPadPageAd). */
+    ownAd?: boolean
+  }
+}
 
 /**
  * BeamPad's ad on WASSCE Tutor's public pages (the studio's own app, served
@@ -54,5 +63,46 @@ export function BeamPadSponsoredBanner({ page }: { page: string }) {
         </span>
       </a>
     </aside>
+  )
+}
+
+/** Public pages without the ad: the legal pages. The app's screens, sign-in and the dashboards are not public pages (src/lib/ads.ts). */
+const NO_AD = /^\/(privacy|terms)(\/|$)/
+
+/** The click-tracking tag for a page, from its route: "/wassce/$subject/questions" -> "wassce_questions", "/" -> "home". */
+function routeTag(routeId: string): string {
+  const parts = routeId
+    .split('/')
+    .filter((p) => p && !p.startsWith('$'))
+    .map((p) => p.replace(/_$/, ''))
+  return (parts.join('_') || 'home').toLowerCase().replace(/[^a-z0-9_-]/g, '_').slice(0, 60)
+}
+
+/**
+ * BeamPad's ad on every public page that does not place it itself (those mark
+ * their route with staticData.ownAd): at the end of the page's content, above
+ * the footer. Never on the legal pages, a page that does not exist, the app's
+ * screens (sign-in, the dashboards, study, account, admin) or "/" as the
+ * student's dashboard. Rendered in the root layout (src/routes/__root.tsx), so
+ * a new public page carries it without being told to.
+ */
+export function BeamPadPageAd() {
+  const pathname = useRouterState({ select: (st) => st.location.pathname })
+  const leaf = useRouterState({ select: (st) => st.matches[st.matches.length - 1]?.routeId ?? '' })
+  const skip = useRouterState({
+    select: (st) =>
+      st.matches.some(
+        (m) =>
+          m.staticData?.ownAd === true ||
+          m.status === 'notFound' ||
+          (m.error as { isNotFound?: boolean } | undefined)?.isNotFound === true ||
+          m.routeId === '/$',
+      ),
+  })
+  if (skip || isAppPath(pathname) || isAdFreePath(pathname) || NO_AD.test(pathname)) return null
+  return (
+    <div className="mt-4">
+      <BeamPadSponsoredBanner page={routeTag(leaf)} />
+    </div>
   )
 }

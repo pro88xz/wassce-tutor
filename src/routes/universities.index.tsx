@@ -8,6 +8,7 @@ import { editorialImage } from '@/lib/editorial-images'
 import { absoluteUrl, breadcrumbJsonLd, indexablePageTags } from '@/lib/seo'
 
 export const Route = createFileRoute('/universities/')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true,
   head: () => indexablePageTags({
     path: '/universities',

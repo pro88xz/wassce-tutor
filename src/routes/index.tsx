@@ -10,6 +10,7 @@ import { Landing } from '@/components/landing/Landing'
 import { fetchLandingData } from '@/lib/public-content'
 
 export const Route = createFileRoute('/')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   head: publicHead('/'),
   ssr: true, // prerendered to static HTML at build time
   // Landing-page data (subjects, counts, popular topics), baked into the

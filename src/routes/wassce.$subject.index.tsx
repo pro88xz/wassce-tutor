@@ -38,6 +38,7 @@ function describe(hub: SubjectHub): string {
 }
 
 export const Route = createFileRoute('/wassce/$subject/')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true, // prerendered to static HTML at build time
   loader: async ({ params }) => {
     const hub = await fetchSubjectHub(params.subject)

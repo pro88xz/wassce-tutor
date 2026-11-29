@@ -96,6 +96,9 @@ function countBy(rows: ClickRow[], key: (r: ClickRow) => string): [string, numbe
   return [...m.entries()].sort((a, b) => b[1] - a[1])
 }
 
+/** A page's name: from PAGES, or for BeamPad's ad on any other WASSCE Tutor page, its route tag (routeTag in BeamPadSponsoredBanner.tsx). */
+const pageName = (r: ClickRow) => (r.page ? (PAGES[r.page] ?? (r.placement === 'sponsored' ? `WASSCE Tutor: ${r.page.replace(/_/g, ' ')}` : r.page)) : '')
+
 const whereFrom = (r: ClickRow) =>
   r.source ? `Shared link: ${r.source}` : r.placement === 'sponsored' ? 'Ad on WASSCE Tutor' : r.page ? 'BeamPad pages' : r.referrer_host ? `Link on ${r.referrer_host}` : 'Direct (no tag)'
 
@@ -228,7 +231,7 @@ function AdminAppClicks() {
       <div className="grid gap-4 md:grid-cols-2">
         <Breakdown title="Where the clicks came from" rows={countBy(rows, whereFrom)} total={rows.length} />
         <Breakdown title="Which button" rows={countBy(rows, (r) => (r.placement ? (PLACEMENTS[r.placement] ?? r.placement) : 'Shared link (no button)'))} total={rows.length} />
-        <Breakdown title="Which page" rows={countBy(rows, (r) => (r.page ? (PAGES[r.page] ?? r.page) : 'Not from our pages'))} total={rows.length} />
+        <Breakdown title="Which page" rows={countBy(rows, (r) => (r.page ? pageName(r) : 'Not from our pages'))} total={rows.length} />
         <Breakdown title="Country" rows={countBy(rows, (r) => r.country ?? 'Unknown')} total={rows.length} />
         <Breakdown title="Device" rows={countBy(rows, (r) => r.device ?? 'other')} total={rows.length} />
         <section className="space-y-2 rounded-2xl border bg-card p-5 text-sm">

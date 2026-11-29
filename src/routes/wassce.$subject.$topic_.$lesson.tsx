@@ -72,6 +72,7 @@ function lessonJsonLd(data: PublicLessonPageData): Record<string, unknown> {
 }
 
 export const Route = createFileRoute('/wassce/$subject/$topic_/$lesson')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true, // prerendered to static HTML at build time
   loader: async ({ params }) => {
     const data = await fetchPublicLessonPage(params.subject, params.topic, params.lesson)

@@ -44,6 +44,7 @@ function describe({ subject, topic }: TopicPageData): string {
 }
 
 export const Route = createFileRoute('/wassce/$subject/$topic')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true, // prerendered to static HTML at build time
   loader: async ({ params }) => {
     const data = await fetchTopicPage(params.subject, params.topic)

@@ -11,6 +11,7 @@ import { editorialImage } from '@/lib/editorial-images'
 import { absoluteUrl, BLOG_ID, breadcrumbJsonLd, indexablePageTags, orgRef, privatePageTags, SITE } from '@/lib/seo'
 
 export const Route = createFileRoute('/blog/$slug')({
+  staticData: { ownAd: true }, // BeamPad's ad is placed in the page
   ssr: true,
   loader: ({ params }): BlogPost => {
     const post = BLOG_POSTS.find((item) => item.slug === params.slug)
