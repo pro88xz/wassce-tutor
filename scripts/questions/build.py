@@ -191,6 +191,17 @@ SETS = [
         "sort_from": 150,
         "checked": "editor",
     },
+    {
+        # Practice set 2: the topics whose pages show most in Google search.
+        "module": ROOT / "content/questions/english-language/set7_p1.py",
+        "subject_slug": "english-language",
+        "name": "english_set7_p1",
+        "label": "English Language: practice set 2 for vowels, consonants, word stress, intonation, prepositions, nouns, pronouns, articles, synonyms and article writing",
+        "review": ROOT / "content/questions/english-language/set7_p1.review.md",
+        "sort_from": 200,
+        "practice_set": 2,
+        "checked": "editor",
+    },
 ]
 
 SETS += [

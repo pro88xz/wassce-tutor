@@ -1,0 +1,2008 @@
+{
+ "name": "english_set7_p1",
+ "label": "English Language: practice set 2 for vowels, consonants, word stress, intonation, prepositions, nouns, pronouns, articles, synonyms and article writing",
+ "subject_slug": "english-language",
+ "papers": [
+  {
+   "id": "e9de2995-1936-5888-b101-73fd0d9d2c2f",
+   "topic": "Vowels and Diphthongs",
+   "title": "Vowels and Diphthongs: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on vowels and diphthongs, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 200,
+   "questions": [
+    {
+     "id": "1f919e9a-021d-5716-8fb5-d3d695f009d1",
+     "key": "eng-vow-09",
+     "stem": "Choose the word that has the same vowel sound as the one represented by the letters in bold.\n\ns**ea**t",
+     "image_url": null,
+     "explanation": "*Seat* has the long vowel /iː/, the same sound as the *eo* in *people* (/ˈpiːpl/), and as in *see*, *field* and *key*.\n\n**Why the other options are wrong**\n\n- s**i**t: *Sit* has the short vowel /ɪ/; *seat* has the long /iː/. Mixing the two (*sit / seat*, *ship / sheep*) is a common error.\n- s**e**t: *Set* has the short vowel /e/.\n- gr**ea**t: *Great* has the diphthong /eɪ/, although it is spelt with *ea* like *seat*.",
+     "position": 1,
+     "options": [
+      {
+       "id": "887137c8-b3c2-5325-ae20-954167fea78f",
+       "label": "A",
+       "content": "p**eo**ple",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "3cef1f6b-e62f-5ee2-9366-8dab78022e8a",
+       "label": "B",
+       "content": "s**i**t",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "8dee21f5-3f95-5ad1-8182-ef25c33245d8",
+       "label": "C",
+       "content": "s**e**t",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "448a5a97-9dae-531c-a8f3-1731664586c0",
+       "label": "D",
+       "content": "gr**ea**t",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "1356c923-a17a-5a0f-8a91-a2c8e0537880",
+     "key": "eng-vow-10",
+     "stem": "Which of the following words contains the diphthong /aɪ/?",
+     "image_url": null,
+     "explanation": "*Buy* is pronounced /baɪ/, like *by* and *bye*. The diphthong /aɪ/ glides from an open /a/ towards /ɪ/, as in *my*, *high* and *eye*.\n\n**Why the other options are wrong**\n\n- b**oy**: *Boy* has the diphthong /ɔɪ/.\n- b**ay**: *Bay* has the diphthong /eɪ/.\n- b**ee**: *Bee* has the pure long vowel /iː/.",
+     "position": 2,
+     "options": [
+      {
+       "id": "969fffc5-b0a7-5616-9fc1-63e3b45372e7",
+       "label": "A",
+       "content": "b**oy**",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b725042b-568b-5929-b313-8fdafa047167",
+       "label": "B",
+       "content": "b**uy**",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "ea1b9772-91ab-5500-80e8-0daa04259d64",
+       "label": "C",
+       "content": "b**ay**",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c34a6a91-587c-50bd-8f51-e7727eadd144",
+       "label": "D",
+       "content": "b**ee**",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ac233f40-934a-50f3-b516-53527bbb6c71",
+     "key": "eng-vow-11",
+     "stem": "Which of the following words has a different vowel sound from the others?",
+     "image_url": null,
+     "explanation": "*Cup*, *love* and *son* all have the short vowel /ʌ/. *Put* has /ʊ/, the vowel of *good* and *foot*. Many West African speakers use one vowel for both, so the examination tests the difference.\n\n**Why the other options are wrong**\n\n- cup: *Cup* has /ʌ/, like *love* and *son*.\n- love: *Love* has /ʌ/, although it is spelt with *o*.\n- son: *Son* has /ʌ/: it sounds the same as *sun*.",
+     "position": 3,
+     "options": [
+      {
+       "id": "58729343-b42c-5439-8239-9d8b41717193",
+       "label": "A",
+       "content": "cup",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "01b0399c-a732-5f76-8624-29f263158ad5",
+       "label": "B",
+       "content": "love",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0d4850d8-cfa9-5a4d-ace8-51ce105c36ad",
+       "label": "C",
+       "content": "put",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "38b7febe-c512-51c4-9438-68022a9dda07",
+       "label": "D",
+       "content": "son",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "96018ee5-a147-5f08-908c-e4d07a881651",
+     "key": "eng-vow-12",
+     "stem": "Choose the word that has the same vowel sound as the one represented by the letters in bold.\n\nh**ere**",
+     "image_url": null,
+     "explanation": "*Here* has the diphthong /ɪə/, which glides from /ɪ/ towards /ə/. *Deer* (/dɪə/) has the same sound, as do *ear*, *near* and *beer*.\n\n**Why the other options are wrong**\n\n- th**ere**: *There* has the diphthong /eə/, as in *hair*, although it is spelt like *here*.\n- h**er**: *Her* has the pure long vowel /ɜː/.\n- w**ere**: *Were* has /ɜː/ when stressed and /ə/ when weak, never /ɪə/.",
+     "position": 4,
+     "options": [
+      {
+       "id": "58e2ae06-e1fb-5d4b-9509-84a78a273c19",
+       "label": "A",
+       "content": "th**ere**",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "ac7b0b71-f119-5289-85ed-3d2c330f5fce",
+       "label": "B",
+       "content": "h**er**",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "a38bea2a-4514-5b9b-8e1a-9597b4e0e56b",
+       "label": "C",
+       "content": "w**ere**",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "05b7f515-27cb-5a53-b8d3-37e80b29cc36",
+       "label": "D",
+       "content": "d**eer**",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6f9bb36f-d39c-5419-abaf-06e8ddd0b5a1",
+     "key": "eng-vow-13",
+     "stem": "Which of the following words contains the long vowel /ɑː/?",
+     "image_url": null,
+     "explanation": "*Calm* is pronounced /kɑːm/: the *l* is silent and the vowel is the long /ɑː/ of *father* and *car*. The letter *a* spells four different sounds in these four words.\n\n**Why the other options are wrong**\n\n- c**a**t: *Cat* has the short vowel /æ/.\n- c**a**me: *Came* has the diphthong /eɪ/.\n- c**a**ll: *Call* has the long vowel /ɔː/, as in *law*.",
+     "position": 5,
+     "options": [
+      {
+       "id": "16add357-e976-5e1e-8a40-1c2a3dbf10d4",
+       "label": "A",
+       "content": "c**a**lm",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "5a0d5ab6-494b-5455-8adc-889ef0068417",
+       "label": "B",
+       "content": "c**a**t",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "f23a0ef1-3197-5952-ad3c-858ba5f7a251",
+       "label": "C",
+       "content": "c**a**me",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "40fba1fd-d4ff-5e1c-9a15-d31301e96e63",
+       "label": "D",
+       "content": "c**a**ll",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1ea6c435-7b31-5593-a901-f3461e71ad95",
+   "topic": "Consonants and Consonant Clusters",
+   "title": "Consonants and Consonant Clusters: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on consonants and consonant clusters, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 201,
+   "questions": [
+    {
+     "id": "39b8ee18-9540-55d1-99ee-a59918dc7c67",
+     "key": "eng-con-09",
+     "stem": "In which of the following words is the ending *-ed* pronounced /t/?",
+     "image_url": null,
+     "explanation": "*-ed* is pronounced /t/ after a voiceless sound other than /t/. *Laugh* ends in the voiceless /f/, so *laughed* is /lɑːft/. The same happens in *stopped*, *washed* and *kissed*.\n\n**Why the other options are wrong**\n\n- played: After a vowel sound, *-ed* is pronounced /d/: /pleɪd/.\n- wanted: After /t/ or /d/, *-ed* is pronounced /ɪd/: /ˈwɒntɪd/.\n- raised: After a voiced sound such as /z/, *-ed* is pronounced /d/: /reɪzd/.",
+     "position": 1,
+     "options": [
+      {
+       "id": "7ab0adf2-bb56-593b-8c05-edcd005108ce",
+       "label": "A",
+       "content": "played",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "72d27c57-fa1a-59d4-8d03-3924905393f9",
+       "label": "B",
+       "content": "laughed",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "5dacaaf8-bbe2-57a5-87d0-dc87807503ba",
+       "label": "C",
+       "content": "wanted",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "93276c6d-0320-51b1-8624-0058a1fa065a",
+       "label": "D",
+       "content": "raised",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c37e243d-470b-5579-8f4c-edfcaf45b69f",
+     "key": "eng-con-10",
+     "stem": "Which of the following words begins with the sound /ʃ/?",
+     "image_url": null,
+     "explanation": "*Sugar* is pronounced /ˈʃʊɡə/: the letter *s* here spells /ʃ/, as it does in *sure*. Telling /ʃ/ (*shop*) from /tʃ/ (*chop*) is often tested.\n\n**Why the other options are wrong**\n\n- chair: *Chair* begins with /tʃ/, not /ʃ/.\n- sing: *Sing* begins with /s/.\n- jug: *Jug* begins with /dʒ/.",
+     "position": 2,
+     "options": [
+      {
+       "id": "75f916ba-a526-5224-a50a-7cc074d9c3df",
+       "label": "A",
+       "content": "chair",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "c30cbd37-48cb-53af-b0a9-e0ce317a099c",
+       "label": "B",
+       "content": "sing",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "c52d6318-985d-5784-8de8-a8358fbe2cce",
+       "label": "C",
+       "content": "sugar",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "bfe9b6aa-4ee4-55b2-bb83-be57997e01f7",
+       "label": "D",
+       "content": "jug",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c84edd0e-aa4d-5f58-8834-aa8558256032",
+     "key": "eng-con-11",
+     "stem": "Which of the following words contains the voiced sound /ð/?",
+     "image_url": null,
+     "explanation": "The verb *breathe* (/briːð/) ends in the voiced /ð/ of *this* and *mother*. The noun *breath* (/breθ/) ends in voiceless /θ/. The same pattern is found in *bathe / bath* and *clothe / cloth*.\n\n**Why the other options are wrong**\n\n- breath: The noun *breath* ends in the voiceless /θ/: /breθ/.\n- thin: *Thin* begins with the voiceless /θ/.\n- path: *Path* ends in the voiceless /θ/.",
+     "position": 3,
+     "options": [
+      {
+       "id": "fd947a31-5d78-5020-b947-59cacad44e37",
+       "label": "A",
+       "content": "breath",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "126a4876-1f18-591e-a5f2-6d68b0cfdec3",
+       "label": "B",
+       "content": "thin",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "57708a8a-8a87-5c59-b2e1-541f6c8e0237",
+       "label": "C",
+       "content": "path",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "2360ab36-f510-5a3d-bc2b-65da295a7d99",
+       "label": "D",
+       "content": "breathe",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "21ac4bb5-f9f0-5199-a592-c3c1864b0125",
+     "key": "eng-con-12",
+     "stem": "In which of the following words is the letter *g* silent?",
+     "image_url": null,
+     "explanation": "*Sign* is pronounced /saɪn/, with a silent *g*, as in *foreign* and *design*. In *signal* and *signature* the *g* is sounded, so related words can differ.\n\n**Why the other options are wrong**\n\n- signal: In *signal* the *g* is pronounced: /ˈsɪɡnəl/.\n- gate: The *g* in *gate* is pronounced /ɡ/.\n- bag: The *g* in *bag* is pronounced /ɡ/.",
+     "position": 4,
+     "options": [
+      {
+       "id": "a979ae7c-4770-56fd-913c-9c1a97463360",
+       "label": "A",
+       "content": "sign",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "6e605093-93cf-58f4-8004-a32cd2a34a86",
+       "label": "B",
+       "content": "signal",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "c6b7c9f7-d5ce-59fc-8b0e-dcaeaa155a52",
+       "label": "C",
+       "content": "gate",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "02ac804d-78e3-51bd-830c-2de0ccd64529",
+       "label": "D",
+       "content": "bag",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "1e0f4d02-f324-5a79-9698-101a7d793992",
+     "key": "eng-con-13",
+     "stem": "Choose the word that has the same consonant sound as the one represented by the letters in bold.\n\nlau**gh**",
+     "image_url": null,
+     "explanation": "In *laugh* (/lɑːf/) the letters *gh* spell /f/, as in *cough*, *rough* and *enough*. So *laugh* has the same final sound as the first sound of *fish*.\n\n**Why the other options are wrong**\n\n- **g**oat: *Goat* begins with /ɡ/; the *gh* in *laugh* is not pronounced /ɡ/.\n- **h**ouse: *House* begins with /h/.\n- **v**an: *Van* begins with the voiced /v/; the *gh* in *laugh* is the voiceless /f/.",
+     "position": 5,
+     "options": [
+      {
+       "id": "61fb6a18-2a26-5659-a399-85f95c775de3",
+       "label": "A",
+       "content": "**g**oat",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "83a5ade3-9fde-597e-a939-8f97471ef34e",
+       "label": "B",
+       "content": "**f**ish",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "8514d3c2-78b3-5012-b4f2-1dfcc7462aab",
+       "label": "C",
+       "content": "**h**ouse",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "fc0fb59a-294a-59a2-a1c8-4351edbd6196",
+       "label": "D",
+       "content": "**v**an",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12e25fb8-4275-5380-b8ce-5d8b14ffd355",
+   "topic": "Word Stress",
+   "title": "Word Stress: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on word stress, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 202,
+   "questions": [
+    {
+     "id": "7bea7523-5775-5434-81d8-f27762bee4bb",
+     "key": "eng-ws-09",
+     "stem": "Which of the following words is stressed on the first syllable?",
+     "image_url": null,
+     "explanation": "PHOtograph is stressed on the first syllable. Some suffixes move the stress: words ending in *-grapher* and *-graphy* are stressed on the syllable before them (phoTOgrapher, phoTOgraphy), and *-ic* puts the stress on the syllable just before it (photoGRAPHic).\n\n**Why the other options are wrong**\n\n- photographer: *Photographer* is stressed on the second syllable: phoTOgrapher.\n- photographic: *Photographic* is stressed on the third syllable: photoGRAPHic.\n- hotel: *Hotel* is stressed on the second syllable: hoTEL.",
+     "position": 1,
+     "options": [
+      {
+       "id": "553199b8-0ed2-5f97-a6e9-8f1568f40e45",
+       "label": "A",
+       "content": "photographer",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "575426ef-050f-53b0-bcd7-0c8c7b7aaa4b",
+       "label": "B",
+       "content": "photographic",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1ad429cc-018e-5964-83ee-145450c37118",
+       "label": "C",
+       "content": "photograph",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "185751e3-320e-5b4a-a3eb-286cfaf973aa",
+       "label": "D",
+       "content": "hotel",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "76aa486e-0abf-5bb9-b31b-0001446b5550",
+     "key": "eng-ws-10",
+     "stem": "In which sentence is the word *present* correctly stressed? (The stressed syllable is in capitals.)",
+     "image_url": null,
+     "explanation": "Like *record* and *object*, *present* is stressed on the first syllable as a noun or adjective (a PREsent, PREsent in class) and on the second as a verb (to preSENT).\n\n**Why the other options are wrong**\n\n- She gave me a beautiful preSENT.  \n  Here *present* is a noun (a gift), so the stress falls on the first syllable: PREsent.\n- The headmaster will PREsent the prizes.  \n  Here *present* is a verb, so the stress falls on the second syllable.\n- All the pupils were preSENT in class.  \n  Here *present* is an adjective (here, not absent), so it is PREsent.",
+     "position": 2,
+     "options": [
+      {
+       "id": "3d6e7ad1-8785-5a3e-bdb8-f37a34501088",
+       "label": "A",
+       "content": "She gave me a beautiful preSENT.",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "9540f654-744f-5771-b882-ec49b3958bef",
+       "label": "B",
+       "content": "The headmaster will PREsent the prizes.",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "8af2bf1b-5122-5012-b03d-d2758ddd6611",
+       "label": "C",
+       "content": "All the pupils were preSENT in class.",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "f99d395a-c4d2-5bf7-87f3-9c57ae1eb3e8",
+       "label": "D",
+       "content": "The headmaster will preSENT the prizes.",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "f59a74e4-8579-5994-9584-9230f6c192a0",
+     "key": "eng-ws-11",
+     "stem": "Which of the following words is stressed on the second syllable?",
+     "image_url": null,
+     "explanation": "eNOUGH (/ɪˈnʌf/) is stressed on the second syllable; its first vowel is weak. *Comfortable*, *teacher* and *yesterday* are all stressed on the first syllable.\n\n**Why the other options are wrong**\n\n- comfortable: *Comfortable* is stressed on the first syllable: COMfortable.\n- teacher: *Teacher* is stressed on the first syllable: TEAcher.\n- yesterday: *Yesterday* is stressed on the first syllable: YESterday.",
+     "position": 3,
+     "options": [
+      {
+       "id": "bc308125-b5e9-5358-8e06-e5f778f084f8",
+       "label": "A",
+       "content": "enough",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "bff2f21c-8078-5a69-8df2-89c4edef3f3b",
+       "label": "B",
+       "content": "comfortable",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "385d4e30-04db-57f7-9224-e744ff690fba",
+       "label": "C",
+       "content": "teacher",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "2be9a98f-25b0-591c-8dc1-0cbdd834342c",
+       "label": "D",
+       "content": "yesterday",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "35d2402f-bef7-53ac-a7a0-f9c7ee343120",
+     "key": "eng-ws-12",
+     "stem": "Which of the following shows the correct stress for *development*?",
+     "image_url": null,
+     "explanation": "*Development* keeps the stress of its verb, deVElop: /dɪˈveləpmənt/. Suffixes such as *-ment*, *-ness* and *-ful* do not change where the stress falls.\n\n**Why the other options are wrong**\n\n- DEvelopment: The first syllable of *development* is weak: /dɪ/.\n- deveLOPment: The stress does not move to the third syllable.\n- developMENT: The suffix *-ment* is not stressed.",
+     "position": 4,
+     "options": [
+      {
+       "id": "67bd32aa-0f9b-5431-b0a6-1ed7a16218fa",
+       "label": "A",
+       "content": "DEvelopment",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "a70cf074-b4d5-5450-b180-d07cf61ab76e",
+       "label": "B",
+       "content": "deVElopment",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "fb300872-2898-51d4-9499-39ddf9b4f772",
+       "label": "C",
+       "content": "deveLOPment",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6282fcf7-8c35-5ded-933f-c3a15c2b2455",
+       "label": "D",
+       "content": "developMENT",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "3d257c67-0d21-5b49-a978-d23befa3c8d6",
+     "key": "eng-ws-13",
+     "stem": "Which of the following words has the same stress pattern as *ACcident*? (The stressed syllable is in capitals.)",
+     "image_url": null,
+     "explanation": "*Accident* has three syllables with the stress on the first: ACcident. *Telephone* has the same pattern: TElephone.\n\n**Why the other options are wrong**\n\n- important: *Important* is stressed on the second syllable: imPORtant.\n- tomorrow: *Tomorrow* is stressed on the second syllable: toMORrow.\n- kangaroo: *Kangaroo* is stressed on the last syllable: kangaROO.",
+     "position": 5,
+     "options": [
+      {
+       "id": "3fde126b-c750-54b7-bfc7-72322d668730",
+       "label": "A",
+       "content": "important",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6ee4ced6-b629-5ca5-a31e-16fc5cd6e511",
+       "label": "B",
+       "content": "tomorrow",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "27f37ea8-88a6-5dd8-a45e-08e353872a82",
+       "label": "C",
+       "content": "telephone",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "c7551321-f0d3-54cd-b878-ca96ec8b51ed",
+       "label": "D",
+       "content": "kangaroo",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "862430b0-4236-5916-ba9f-211d1ec6f183",
+   "topic": "Sentence Stress and Intonation",
+   "title": "Sentence Stress and Intonation: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on sentence stress and intonation, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 203,
+   "questions": [
+    {
+     "id": "952a478b-7d3e-570d-a706-6b31bf765db8",
+     "key": "eng-ss-09",
+     "stem": "In the sentence below, the word in capitals carries the emphatic stress.\n\n*Fatu bought the BLUE dress.*\n\nWhich question does the sentence answer?",
+     "image_url": null,
+     "explanation": "Emphatic stress falls on the word that corrects the question. BLUE corrects the colour: not *red*, but *blue*.\n\n**Why the other options are wrong**\n\n- Did Fatu sell the blue dress?  \n  This question would be answered by stressing BOUGHT, to correct *sell*.\n- Did Isatu buy the blue dress?  \n  This question would be answered by stressing FATU, to correct *Isatu*.\n- Did Fatu buy the blue shirt?  \n  This question would be answered by stressing DRESS, to correct *shirt*.",
+     "position": 1,
+     "options": [
+      {
+       "id": "f7d846c9-87a6-502a-84e1-1274f909c7bc",
+       "label": "A",
+       "content": "Did Fatu sell the blue dress?",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "a0dfe28e-498e-5a77-854e-358e4fc33b5b",
+       "label": "B",
+       "content": "Did Isatu buy the blue dress?",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "91ada339-6212-558c-96d7-10552497f78e",
+       "label": "C",
+       "content": "Did Fatu buy the blue shirt?",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "547ada0d-ca76-5ef1-b533-84d800a899a9",
+       "label": "D",
+       "content": "Did Fatu buy the red dress?",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "80cdc1c3-5c88-5880-ab89-7b9c5597f9fc",
+     "key": "eng-ss-10",
+     "stem": "A man is asked: *Is your car parked in front of the bank?* He answers: *No, my car is parked behind the bank.* Which word in the answer should carry the emphatic stress?",
+     "image_url": null,
+     "explanation": "Find the detail that changes between question and answer: *in front of* becomes *behind*, so BEHIND is stressed.\n\n**Why the other options are wrong**\n\n- car: The car is not being corrected: the question already asks about it.\n- parked: The action is not being corrected: the car is parked.\n- bank: The bank is not being corrected: the car is near the bank.",
+     "position": 2,
+     "options": [
+      {
+       "id": "b45f640b-58f8-59c5-8e46-f0d0a67b0631",
+       "label": "A",
+       "content": "behind",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "391fa1b9-e2f3-575a-957a-637e4f72c682",
+       "label": "B",
+       "content": "car",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2bc8e10a-c527-5ed8-bf24-1a0e4c309f31",
+       "label": "C",
+       "content": "parked",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b77365e2-741c-506b-a82e-2192c9f202f0",
+       "label": "D",
+       "content": "bank",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "539e7e16-c2a2-5b45-a8ff-b6d3270ecd8a",
+     "key": "eng-ss-11",
+     "stem": "Which of the following would normally be spoken with a falling tune at the end?",
+     "image_url": null,
+     "explanation": "A wh- question (*what*, *when*, *where*, *who*, *why*, *how*) normally ends with a falling tune, because the question word already shows that it is a question. Yes/no questions normally rise.\n\n**Why the other options are wrong**\n\n- Is the lesson starting now?  \n  A yes/no question normally has a rising tune.\n- The lesson starts at nine?  \n  A statement used as a question rises at the end to show it is a question.\n- Did you say nine o'clock?  \n  A yes/no question normally has a rising tune.",
+     "position": 3,
+     "options": [
+      {
+       "id": "683a042a-6e79-5e86-a851-854e4426c023",
+       "label": "A",
+       "content": "Is the lesson starting now?",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "acc6b68c-42e3-57d1-82e9-10fcf81f28d5",
+       "label": "B",
+       "content": "What time does the lesson start?",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "1a64ae6f-1167-5452-b7e7-bcdde3c83ae4",
+       "label": "C",
+       "content": "The lesson starts at nine?",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "d5651a58-12fb-580f-a681-7d65cbaae848",
+       "label": "D",
+       "content": "Did you say nine o'clock?",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6fe35b1d-e703-596d-83e8-bb12641c4588",
+     "key": "eng-ss-12",
+     "stem": "A speaker says: *You're coming with us, aren't you?* with a rising tune on the tag. The speaker",
+     "image_url": null,
+     "explanation": "A question tag with a rising tune asks a real question: the speaker does not know the answer. With a falling tune, the speaker is sure and only expects agreement.\n\n**Why the other options are wrong**\n\n- is sure and expects the listener to agree: That meaning is given by a falling tune on the tag.\n- is giving the listener an order: A question tag does not turn the sentence into a command.\n- is surprised that the listener is coming: Surprise is shown by an echo question, such as *You're coming?*, with a sharp rise.",
+     "position": 4,
+     "options": [
+      {
+       "id": "9cb79a69-820f-5e6f-945c-71bdd138c9fb",
+       "label": "A",
+       "content": "is sure and expects the listener to agree",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "15bac75f-31fd-514a-80eb-87ce35cc0899",
+       "label": "B",
+       "content": "is giving the listener an order",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "84e64c22-c9b2-55f8-86f1-6a36729e8745",
+       "label": "C",
+       "content": "is not sure and is really asking",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "971cf9be-1eda-5d1b-a111-53874fd0dc43",
+       "label": "D",
+       "content": "is surprised that the listener is coming",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bab11ed7-c92c-5337-9744-dadc27f9d939",
+     "key": "eng-ss-13",
+     "stem": "In normal speech, which of these words in the sentence below is usually NOT stressed?\n\n*The girl has gone to the market.*",
+     "image_url": null,
+     "explanation": "Content words (nouns, main verbs, adjectives, adverbs) carry the stress. Function words such as *the*, *has* and *to* are unstressed and often weakened: *to* is said /tə/.\n\n**Why the other options are wrong**\n\n- girl: *Girl* is a noun, a content word, so it is stressed.\n- gone: *Gone* is the main verb, a content word, so it is stressed.\n- market: *Market* is a noun, a content word, so it is stressed.",
+     "position": 5,
+     "options": [
+      {
+       "id": "bbf1f630-b7d5-5cdf-ae8d-44d8dbd0bd7a",
+       "label": "A",
+       "content": "girl",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6698eefb-8f60-530d-a857-523f6c1d3378",
+       "label": "B",
+       "content": "gone",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1705df7d-46e8-5889-806e-00478859a9ed",
+       "label": "C",
+       "content": "market",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b04d11f1-6cb0-5baf-b627-b416edb2b8a2",
+       "label": "D",
+       "content": "to",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7e4bce62-d2ce-5be1-ac94-1294926c55e6",
+   "topic": "Prepositions",
+   "title": "Prepositions: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on prepositions, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 204,
+   "questions": [
+    {
+     "id": "a5589bea-9790-5950-91b9-abbfce7e4578",
+     "key": "eng-prep-08",
+     "stem": "Choose the option that best completes the sentence.\n\nThe pupils were congratulated ____ their excellent WASSCE results.",
+     "image_url": null,
+     "explanation": "The fixed pattern is *congratulate someone on something*: *We congratulated her on her success.*\n\n**Why the other options are wrong**\n\n- for: *Congratulate* is followed by *on*, not *for*.\n- about: We congratulate someone *on* something, not *about* it.\n- with: *Congratulate with* is not standard English.",
+     "position": 1,
+     "options": [
+      {
+       "id": "abb50150-1de3-5ab1-b122-498e4074a99b",
+       "label": "A",
+       "content": "on",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "78ddf998-1f28-5a48-80c0-f008e0f986b7",
+       "label": "B",
+       "content": "for",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "8e52d1d0-4134-5947-806c-77a3dce15b16",
+       "label": "C",
+       "content": "about",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b559be3a-188a-52b6-b2ad-fbf8cbb93928",
+       "label": "D",
+       "content": "with",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "070131b0-576d-56e4-a9ed-877355dc886f",
+     "key": "eng-prep-09",
+     "stem": "Choose the option that best completes the sentence.\n\nKadiatu has lived in Kenema ____ 2019.",
+     "image_url": null,
+     "explanation": "With the present perfect, use *since* + a point in time (*since 2019*, *since Monday*) and *for* + a period (*for five years*).\n\n**Why the other options are wrong**\n\n- for: *For* is used with a length of time (*for seven years*), not a starting point.\n- from: With the present perfect, the starting point takes *since*. *From* needs an end point too: *from 2019 to 2022*.\n- in: *In 2019* names a finished time, which does not go with *has lived*.",
+     "position": 2,
+     "options": [
+      {
+       "id": "fe146103-2d36-5835-b352-99e13deeb375",
+       "label": "A",
+       "content": "for",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "57148590-c235-5e24-b91b-8d46a1bd0ef0",
+       "label": "B",
+       "content": "since",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "50e9edca-0b08-5459-a823-4d2b067ced15",
+       "label": "C",
+       "content": "from",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b18cc1d0-c1de-5ce7-b695-e6affb83c0c7",
+       "label": "D",
+       "content": "in",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "e7fbd2cd-b0f7-5e63-b6c7-afd637ece2e7",
+     "key": "eng-prep-10",
+     "stem": "Choose the option that best completes the sentence.\n\nThe new principal insisted ____ punctuality at the morning assembly.",
+     "image_url": null,
+     "explanation": "*Insist* is followed by *on*: *He insisted on punctuality*, *She insisted on paying*.\n\n**Why the other options are wrong**\n\n- for: *Insist for* is a common error; the verb takes *on*.\n- in: *Insist in* is not standard English.\n- at: *Insist at* is not standard English.",
+     "position": 3,
+     "options": [
+      {
+       "id": "3820997e-7ff2-581d-bbe1-18ff51178c7a",
+       "label": "A",
+       "content": "for",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0d3f7f8d-518b-540e-8009-d3825c36500a",
+       "label": "B",
+       "content": "in",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "81d3de17-a83c-5b37-8a85-57bbfb990727",
+       "label": "C",
+       "content": "on",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "aaecf09f-80c3-50c5-8f9a-29a09e54e3d8",
+       "label": "D",
+       "content": "at",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4441066a-fab1-5003-a3fc-41a66bc42aa5",
+     "key": "eng-prep-11",
+     "stem": "Choose the option that best completes the sentence.\n\nThe thief jumped ____ the high wall and ran into the bush.",
+     "image_url": null,
+     "explanation": "*Over* is used for going from one side of something high, such as a wall or a fence, to the other.\n\n**Why the other options are wrong**\n\n- across: *Across* is used for going from one side of a flat area, a road or a river to the other, not over something high.\n- through: Going *through* a wall would mean breaking a hole in it.\n- along: *Along* means following the length of the wall, not crossing it.",
+     "position": 4,
+     "options": [
+      {
+       "id": "319bde51-fcc1-5044-877e-2ea18cb7a81a",
+       "label": "A",
+       "content": "across",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "93db5cd4-b37f-5327-8498-15a6c90225fd",
+       "label": "B",
+       "content": "through",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "b427cf38-1b9d-50dd-82a2-8d7577a0a7f5",
+       "label": "C",
+       "content": "along",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "96b14f41-156f-5568-8de9-ca856a1093db",
+       "label": "D",
+       "content": "over",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "42824d6e-b643-5686-b980-48f7983f4f1c",
+     "key": "eng-prep-12",
+     "stem": "Choose the option that best completes the sentence.\n\nIbrahim was absent ____ school yesterday because he was ill.",
+     "image_url": null,
+     "explanation": "The adjective *absent* is followed by *from*: *absent from school*, *absent from the meeting*.\n\n**Why the other options are wrong**\n\n- at: *Absent at* is a common error; the adjective takes *from*.\n- in: *Absent in* is not standard English.\n- of: *Absent of* is not standard English.",
+     "position": 5,
+     "options": [
+      {
+       "id": "e30dbbdf-b9d8-506a-9bf8-babf006707e5",
+       "label": "A",
+       "content": "from",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "3ba9cbd2-1bbc-56ec-81bf-b5f42cfa7dc4",
+       "label": "B",
+       "content": "at",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ee1b6f30-6a01-5896-95fb-265e62c07acb",
+       "label": "C",
+       "content": "in",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6c5b07d3-f25a-526d-97d7-2602cfb08590",
+       "label": "D",
+       "content": "of",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "39ecab23-0a64-52e7-9de0-9f35892fbb56",
+   "topic": "Nouns",
+   "title": "Nouns: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on nouns, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 205,
+   "questions": [
+    {
+     "id": "1687cba2-61bb-5ecb-88ce-a089e7aa598a",
+     "key": "eng-nouns-08",
+     "stem": "Choose the option that best completes the sentence.\n\nWe saw three ____ grazing beside the stream.",
+     "image_url": null,
+     "explanation": "Some nouns have the same singular and plural form: *one sheep, three sheep*; *one deer, two deer*; *one fish, many fish*.\n\n**Why the other options are wrong**\n\n- sheeps: *Sheep* has the same form in the singular and the plural; it never takes -s.\n- sheepes: There is no such word; the plural of *sheep* is *sheep*.\n- sheep's: The apostrophe shows possession, not a plural.",
+     "position": 1,
+     "options": [
+      {
+       "id": "34fb52af-7e14-5244-8e0d-704b66ae7f3d",
+       "label": "A",
+       "content": "sheeps",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "527915f9-8abd-5305-8ff5-3000f756fb6a",
+       "label": "B",
+       "content": "sheep",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "67661cd7-1e30-59d7-8a22-ffe04b0de060",
+       "label": "C",
+       "content": "sheepes",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "48f362e7-fca4-5e59-a146-69dfbe094ab1",
+       "label": "D",
+       "content": "sheep's",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "511d2323-4c33-5a78-98fa-471e3f997bf4",
+     "key": "eng-nouns-09",
+     "stem": "Choose the option that best completes the sentence.\n\nA ____ of cattle was driven along the road to the market.",
+     "image_url": null,
+     "explanation": "Collective nouns go with particular animals: a *herd* of cattle, a *flock* of sheep, a *swarm* of bees, a *pack* of wolves.\n\n**Why the other options are wrong**\n\n- flock: *Flock* is used for sheep, goats and birds.\n- swarm: *Swarm* is used for bees and other insects.\n- pack: *Pack* is used for wolves and dogs.",
+     "position": 2,
+     "options": [
+      {
+       "id": "e0e8b261-737c-5434-84fc-b879e91e8b93",
+       "label": "A",
+       "content": "flock",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b7b56b4c-e3b2-5620-8a01-48103f9131ca",
+       "label": "B",
+       "content": "swarm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2d6fd65d-8246-5d63-8f0f-c023293f34d6",
+       "label": "C",
+       "content": "herd",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "434aee48-691d-546f-9032-c80ddf1ebc36",
+       "label": "D",
+       "content": "pack",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ccd44f8c-b3f5-5a7d-bf36-4fc1188c963d",
+     "key": "eng-nouns-10",
+     "stem": "Choose the option that best completes the sentence.\n\nThe judges used three ____ to choose the best essay.",
+     "image_url": null,
+     "explanation": "*Criterion* (singular) and *criteria* (plural) keep their Greek forms, like *phenomenon* and *phenomena*.\n\n**Why the other options are wrong**\n\n- criterias: *Criteria* is already plural, so it does not take another -s.\n- criterion: *Criterion* is the singular; after *three* the plural is needed.\n- criterions: The plural of *criterion* is *criteria*, as it comes from Greek.",
+     "position": 3,
+     "options": [
+      {
+       "id": "03d61e84-e526-5545-94f6-1e982570b024",
+       "label": "A",
+       "content": "criterias",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "156ea00b-55bd-5550-9600-6edb1b26330b",
+       "label": "B",
+       "content": "criterion",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "aaa84742-7e1c-5347-904c-b7724196fbe8",
+       "label": "C",
+       "content": "criterions",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5f7666e5-715f-5371-9ea1-df50bd2e232c",
+       "label": "D",
+       "content": "criteria",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c735feeb-467a-59bd-af44-20893a0c6b4b",
+     "key": "eng-nouns-11",
+     "stem": "Choose the option that best completes the sentence.\n\nThe farmer bought two ____ at the market in Makeni to pull his plough.",
+     "image_url": null,
+     "explanation": "*Ox* has the old plural ending -en: *one ox, two oxen*, like *child, children*.\n\n**Why the other options are wrong**\n\n- oxes: *Ox* has an irregular plural; it does not add -es.\n- oxens: *Oxen* is already plural, so it does not take another -s.\n- ox's: The apostrophe shows possession, not a plural.",
+     "position": 4,
+     "options": [
+      {
+       "id": "2fca80a8-f28d-5772-8d65-247860641d55",
+       "label": "A",
+       "content": "oxen",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "02623075-0cf5-5d56-81e4-0f7adce97c5f",
+       "label": "B",
+       "content": "oxes",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "980ce7f0-5fda-56f3-9662-e9ae4a62dbc7",
+       "label": "C",
+       "content": "oxens",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b6b5cf79-7836-57a7-8bd5-5193dcd13bcc",
+       "label": "D",
+       "content": "ox's",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7e861dd3-1258-5d4b-a7c0-32b588533033",
+     "key": "eng-nouns-12",
+     "stem": "Choose the option that best completes the sentence.\n\nMy sister is a ____ girl.",
+     "image_url": null,
+     "explanation": "A number + noun used before another noun is joined with hyphens and the noun stays singular: *a ten-year-old girl*, *a five-kilometre race*, *a two-hour paper*. Compare *She is ten years old*.\n\n**Why the other options are wrong**\n\n- ten-years-old: When a number and a noun come before another noun, the noun stays singular: *year*, not *years*.\n- ten-year-olds: *Ten-year-olds* is a plural noun (*a class of ten-year-olds*); before *girl* we need the singular adjective.\n- ten years' old: The apostrophe is wrong here; the hyphenated adjective is *ten-year-old*.",
+     "position": 5,
+     "options": [
+      {
+       "id": "a985228e-0cbe-594a-a54e-34334361d00f",
+       "label": "A",
+       "content": "ten-years-old",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "9d8b75ee-deef-5a6f-8837-795137c0704b",
+       "label": "B",
+       "content": "ten-year-old",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "eba40543-94b5-5325-b182-eda24d3b74d7",
+       "label": "C",
+       "content": "ten-year-olds",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "0d1d96f9-1bd4-500c-979a-6395b6acd92b",
+       "label": "D",
+       "content": "ten years' old",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da1eec4b-72f1-567a-8d34-401ac5fd77cf",
+   "topic": "Pronouns",
+   "title": "Pronouns: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on pronouns, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 206,
+   "questions": [
+    {
+     "id": "d8acfcfe-46dc-5f2f-937d-ed480176ba01",
+     "key": "eng-pron-08",
+     "stem": "Choose the option that best completes the sentence.\n\nThe students ____ passed all their papers will receive scholarships.",
+     "image_url": null,
+     "explanation": "*Who* is the subject of the relative clause: the students *who* passed. Use *whom* only when the pronoun is the object: *the students whom we congratulated*.\n\n**Why the other options are wrong**\n\n- whom: *Whom* is the object form; here the pronoun is the subject of *passed*.\n- which: *Which* is used for things, not people.\n- whose: *Whose* shows possession: *the students whose results...*",
+     "position": 1,
+     "options": [
+      {
+       "id": "e1b05ebf-ef46-551b-bde2-cf6eebe829a3",
+       "label": "A",
+       "content": "whom",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8c711933-457e-5ed4-bb25-6f34f551fbf5",
+       "label": "B",
+       "content": "which",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "d87a8c4d-90b0-599b-b046-f1a0b6cb2412",
+       "label": "C",
+       "content": "who",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "0b868c9f-3409-58f7-aac2-4aa490f6600b",
+       "label": "D",
+       "content": "whose",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d6d1777c-fc81-517f-9d0f-f4aeef6da22d",
+     "key": "eng-pron-09",
+     "stem": "Choose the option that best completes the sentence.\n\nLet ____ go to the library after lunch.",
+     "image_url": null,
+     "explanation": "*Let* is followed by the object form of a pronoun: *let us (let's) go*, *let me try*, *let them in*.\n\n**Why the other options are wrong**\n\n- we: *We* is the subject form; after *let*, the object form is needed.\n- our: *Our* is a possessive adjective, used before a noun (*our books*).\n- ours: *Ours* is a possessive pronoun (*The books are ours*).",
+     "position": 2,
+     "options": [
+      {
+       "id": "99445c57-9ad6-5337-87b9-38b134f2c4af",
+       "label": "A",
+       "content": "we",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "af6e7af3-5225-5e90-9cff-23a473075091",
+       "label": "B",
+       "content": "our",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "f7f7f529-7429-5bdb-a554-27ab6af1a206",
+       "label": "C",
+       "content": "ours",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "41be6ec6-d8b7-508d-bc59-507575badc35",
+       "label": "D",
+       "content": "us",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "83aedafe-c313-5918-a2cc-565f6d256669",
+     "key": "eng-pron-10",
+     "stem": "Choose the option that best completes the sentence.\n\nThe teacher gave the prize to Abu and ____.",
+     "image_url": null,
+     "explanation": "*To Abu and me* is correct, because *me* is the object of *to*. Remove the other person to check: *to me*, not *to I*.\n\n**Why the other options are wrong**\n\n- I: After the preposition *to*, the object form is needed. Test it by leaving out *Abu and*: *gave the prize to I* is wrong.\n- myself: A reflexive pronoun needs the subject to be the same person: *I gave myself a prize*.\n- mine: *Mine* is a possessive pronoun, not the object of *to*.",
+     "position": 3,
+     "options": [
+      {
+       "id": "996f4506-748f-55b5-bb15-3b0b222b647f",
+       "label": "A",
+       "content": "me",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "f2ba70cd-bc87-550e-8ef6-b0a5df7e7c71",
+       "label": "B",
+       "content": "I",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "647b54b7-3a9f-579c-b58b-b27c2f91a872",
+       "label": "C",
+       "content": "myself",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5ba21de9-f20f-5cf1-8bd7-81258858edaf",
+       "label": "D",
+       "content": "mine",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "62052e7c-1fbe-59bd-91b8-df699f82cbb1",
+     "key": "eng-pron-11",
+     "stem": "Choose the option that best completes the sentence.\n\n____ of the two candidates was qualified, so the post was advertised again.",
+     "image_url": null,
+     "explanation": "*Neither* means not one and not the other of two. *None* is used for a group of three or more: *None of the five candidates was qualified*.\n\n**Why the other options are wrong**\n\n- None: *None* is used for three or more; for two, use *neither*.\n- Either: *Either* means one or the other, so the post would not need advertising again.\n- No one: *No one of* is not standard English.",
+     "position": 4,
+     "options": [
+      {
+       "id": "b82c5bd2-fbbd-5723-b5f3-09e520bc6f6d",
+       "label": "A",
+       "content": "None",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "57b35abe-1bde-5f6b-8c12-f688cf83bac7",
+       "label": "B",
+       "content": "Neither",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "83f45b60-3311-5e61-a513-6766d0f0f413",
+       "label": "C",
+       "content": "Either",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5159b45d-2efc-5808-97c1-aa20fbddce07",
+       "label": "D",
+       "content": "No one",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "8f452f9f-4c7f-507d-9f54-4dbdb2fa6d1e",
+     "key": "eng-pron-12",
+     "stem": "Choose the option that best completes the sentence.\n\nThe boys enjoyed ____ at the beach on Saturday.",
+     "image_url": null,
+     "explanation": "*Enjoy* needs an object, and when the subject enjoys a time, the object is reflexive: *They enjoyed themselves*, *She enjoyed herself*.\n\n**Why the other options are wrong**\n\n- theirselves: *Theirselves* is not standard English.\n- themself: *Themself* is not used for a plural subject such as *the boys*.\n- them: *Them* would mean other people, not the boys; *enjoy* here needs a reflexive pronoun.",
+     "position": 5,
+     "options": [
+      {
+       "id": "a68e2126-1009-53da-bdb4-0f0e69b82fed",
+       "label": "A",
+       "content": "theirselves",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b0a2043c-d037-52c2-957d-3016fef0f664",
+       "label": "B",
+       "content": "themself",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2e1a0dd5-20dc-5cf0-9f39-da376d40b6ee",
+       "label": "C",
+       "content": "themselves",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "0eae1a0b-3b96-5ce6-bef0-5027d77b9dd0",
+       "label": "D",
+       "content": "them",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2e600315-7cb0-569e-8eec-1fee7062a19c",
+   "topic": "Articles",
+   "title": "Articles: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on articles, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 207,
+   "questions": [
+    {
+     "id": "d467f0fa-8b7e-5560-bd56-b9942b163b3d",
+     "key": "eng-art-08",
+     "stem": "Choose the option that best completes the sentence.\n\nAbdul wants to become ____ engineer after university.",
+     "image_url": null,
+     "explanation": "Use *a* or *an* for jobs: *a teacher*, *an engineer*. *An* comes before a vowel sound.\n\n**Why the other options are wrong**\n\n- a: *Engineer* begins with a vowel sound, so it takes *an*.\n- the: *The* would point to one particular engineer already known; Abdul wants a job, one of many engineers.\n- (no article): A singular countable noun for a job needs an article: *become an engineer*.",
+     "position": 1,
+     "options": [
+      {
+       "id": "99c994cb-ecbd-5a67-8d91-2863140b2f6e",
+       "label": "A",
+       "content": "a",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3688fa2a-8a05-581c-bea0-0d72b96924ac",
+       "label": "B",
+       "content": "the",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2b02e8f4-2305-52a6-8dfd-2fd4ee3fd10f",
+       "label": "C",
+       "content": "(no article)",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6f7d3f31-b13e-5c7b-a3fd-592db9153829",
+       "label": "D",
+       "content": "an",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6ce3b56d-2612-5735-bcef-1d3bc17222bd",
+     "key": "eng-art-09",
+     "stem": "Choose the option that best completes the sentence.\n\nShe is ____ university student at Fourah Bay College.",
+     "image_url": null,
+     "explanation": "The choice between *a* and *an* depends on the first sound, not the first letter: *a university*, *a European*, *a one-way street*, but *an hour*, *an honest man*.\n\n**Why the other options are wrong**\n\n- an: *University* begins with the sound /j/ (as in *you*), a consonant sound, so it takes *a*.\n- the: *The* would mean the only university student at the college.\n- (no article): A singular countable noun needs an article here.",
+     "position": 2,
+     "options": [
+      {
+       "id": "44338574-13dc-5cff-ac7a-52f1f79624db",
+       "label": "A",
+       "content": "a",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "f9405c75-ce43-5d8a-bee7-76b0ba67a746",
+       "label": "B",
+       "content": "an",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fd6aad94-67de-5362-8c24-06b9c276bba6",
+       "label": "C",
+       "content": "the",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "d1006530-d0cd-5225-bbd0-6429e3591911",
+       "label": "D",
+       "content": "(no article)",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "2c8cb538-6788-594b-8282-3ad74463fc56",
+     "key": "eng-art-10",
+     "stem": "Choose the option that best completes the sentence.\n\n____ rich should help the poor in their communities.",
+     "image_url": null,
+     "explanation": "*The* + adjective stands for a whole group of people and takes a plural verb: *the rich*, *the poor*, *the sick*, *the young*.\n\n**Why the other options are wrong**\n\n- A: *A rich* is not possible: *rich* is an adjective, not a countable noun.\n- An: *An* is used only before a vowel sound, and *rich* is not a countable noun.\n- (no article): An adjective used for a whole group of people needs *the*: *the rich*.",
+     "position": 3,
+     "options": [
+      {
+       "id": "2ac94227-738d-5a3d-9050-20d5d2c55559",
+       "label": "A",
+       "content": "A",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "763be653-b5cf-5458-bc8b-9677e64510f7",
+       "label": "B",
+       "content": "The",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "c96b2c4f-d0c6-5c8c-b6a9-29bc3e735050",
+       "label": "C",
+       "content": "An",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c60520c8-017f-5378-80b4-7f9f57be8b71",
+       "label": "D",
+       "content": "(no article)",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6ab9a76a-3c40-590e-98dd-327548de9524",
+     "key": "eng-art-11",
+     "stem": "Choose the option that best completes the sentence.\n\nMy grandfather goes to ____ church every Sunday to pray.",
+     "image_url": null,
+     "explanation": "When we go to *church*, *school* or *hospital* for its main purpose, we use no article: *go to church*, *go to school*. Use *the* for the building: *The tourists visited the church*.\n\n**Why the other options are wrong**\n\n- the: With *church*, *school*, *hospital* and *prison* used for their main purpose, no article is used.\n- a: He goes to worship, not to visit one particular building.\n- an: *An* is used only before a vowel sound, and no article is needed here.",
+     "position": 4,
+     "options": [
+      {
+       "id": "8055e9ba-b071-5200-bf97-4d013ff39362",
+       "label": "A",
+       "content": "the",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8f1d6ed0-60d3-590a-a196-37394c2dc900",
+       "label": "B",
+       "content": "a",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fd8a8f41-c178-5298-80f0-943d15a7077a",
+       "label": "C",
+       "content": "(no article)",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "1f198391-87c7-5a99-a7d2-4ed4349d2744",
+       "label": "D",
+       "content": "an",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6ade02a7-c623-58a7-b7c0-96682ef7130a",
+     "key": "eng-art-12",
+     "stem": "Choose the option that best completes the sentence.\n\nFreetown is ____ capital of Sierra Leone.",
+     "image_url": null,
+     "explanation": "Use *the* when there is only one of something in the situation: *the capital of Sierra Leone*, *the sun*, *the President*.\n\n**Why the other options are wrong**\n\n- a: A country has only one capital, so it is *the* capital.\n- an: *An* is used only before a vowel sound, and the capital is a particular, unique city.\n- (no article): *Capital* is a singular countable noun here and needs an article.",
+     "position": 5,
+     "options": [
+      {
+       "id": "9ff16ac4-bd06-5a03-b754-6f6678ba8b9b",
+       "label": "A",
+       "content": "a",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "9298a87d-2768-507a-8562-74c779cdb26c",
+       "label": "B",
+       "content": "an",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "83018a24-b27a-5551-a446-90e1a1d9d468",
+       "label": "C",
+       "content": "(no article)",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "03095bfc-1cc0-5413-90bf-07be9ec20f05",
+       "label": "D",
+       "content": "the",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bf98e375-23c1-528c-81dd-0e7bedc78769",
+   "topic": "Synonyms and Antonyms",
+   "title": "Synonyms and Antonyms: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on synonyms and antonyms, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 208,
+   "questions": [
+    {
+     "id": "c484cd46-cb57-5bc2-bfe9-892079ad52c0",
+     "key": "eng-syn-05",
+     "stem": "Choose the option nearest in meaning to the word in bold.\n\nThe villagers were **hostile** to the strangers.",
+     "image_url": null,
+     "explanation": "*Hostile* means unfriendly and ready to oppose or attack.\n\n**Why the other options are wrong**\n\n- kind: *Kind* is the opposite of *hostile*.\n- curious: *Curious* means wanting to know; it does not mean unfriendly.\n- afraid: *Afraid* describes fear, not unfriendliness.",
+     "position": 1,
+     "options": [
+      {
+       "id": "592a7c6d-6bdb-53f4-aa98-d20ed6df2966",
+       "label": "A",
+       "content": "unfriendly",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "1d460a0e-35fa-5d49-aea5-13a1246d7bfd",
+       "label": "B",
+       "content": "kind",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fd8f9935-fc4d-5e6d-ace9-a3f6e082dce3",
+       "label": "C",
+       "content": "curious",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "d2f57087-3d36-5bc8-91dc-3e803754ca95",
+       "label": "D",
+       "content": "afraid",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c036d1bc-2ec3-5d2e-8a10-6be93f9d8083",
+     "key": "eng-syn-06",
+     "stem": "Choose the option nearest in meaning to the word in bold.\n\nThe witness gave a **vivid** account of the accident.",
+     "image_url": null,
+     "explanation": "A *vivid* account gives such clear, detailed pictures that the listener can almost see what happened.\n\n**Why the other options are wrong**\n\n- false: *Vivid* says nothing about whether the account is true.\n- short: A vivid account is full of detail, not short.\n- frightening: An account can be vivid without being frightening.",
+     "position": 2,
+     "options": [
+      {
+       "id": "df408bc6-8a88-54c3-99f6-6839b3928256",
+       "label": "A",
+       "content": "false",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "046723f3-a0fa-5c23-b9a6-91870e248f84",
+       "label": "B",
+       "content": "clear and detailed",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "ed137827-04e4-550d-98e8-c1e45e72df53",
+       "label": "C",
+       "content": "short",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "51a7806a-18de-5286-b3f7-86180c977ec7",
+       "label": "D",
+       "content": "frightening",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c6fdef2a-d567-5c26-a6bf-d51e4557ca1b",
+     "key": "eng-syn-07",
+     "stem": "Choose the option nearest in meaning to the word in bold.\n\nThe principal **commended** the prefects for their hard work.",
+     "image_url": null,
+     "explanation": "To *commend* someone is to praise them formally. Do not confuse *commend* with *command*.\n\n**Why the other options are wrong**\n\n- punished: *Punished* is nearly the opposite of *commended*.\n- commanded: *Commanded* (gave orders) looks like *commended* but means something different.\n- reminded: *Reminded* does not mean praised.",
+     "position": 3,
+     "options": [
+      {
+       "id": "e45902f4-3cea-588a-a8f3-916acede4b0b",
+       "label": "A",
+       "content": "punished",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0149b341-25a0-5c73-b73c-814ccec6579e",
+       "label": "B",
+       "content": "commanded",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "6b04c8fe-1dce-581b-a1d3-752810e8f0ff",
+       "label": "C",
+       "content": "praised",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "72e8c9a1-ec49-5e4f-8a1c-08e6981463db",
+       "label": "D",
+       "content": "reminded",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "dddf941f-f332-5a3f-b861-e5e7cddb78d2",
+     "key": "eng-ant-04",
+     "stem": "Choose the option most nearly opposite in meaning to the word in bold.\n\nThe trader's prices are always **reasonable**.",
+     "image_url": null,
+     "explanation": "*Reasonable* prices are fair and not too high. *Exorbitant* prices are far too high, so it is the opposite.\n\n**Why the other options are wrong**\n\n- fair: *Fair* is close in meaning to *reasonable*, not opposite.\n- fixed: *Fixed* prices do not change; they can still be reasonable.\n- low: Low prices are usually reasonable, so *low* is not the opposite.",
+     "position": 4,
+     "options": [
+      {
+       "id": "59416697-6d74-51a0-b0dc-799302684c0d",
+       "label": "A",
+       "content": "fair",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "654f9c2d-5773-50a4-acd9-3f83f96da4dc",
+       "label": "B",
+       "content": "fixed",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "413b6814-af7d-52fd-93b3-a8af76733c9f",
+       "label": "C",
+       "content": "low",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6945519d-c33c-5e0b-b903-14ef7977b1c2",
+       "label": "D",
+       "content": "exorbitant",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b76d8e05-deaf-53b9-8b46-9c40d3e1d304",
+     "key": "eng-ant-05",
+     "stem": "Choose the option most nearly opposite in meaning to the word in bold.\n\nThe patient's condition is **deteriorating**.",
+     "image_url": null,
+     "explanation": "To *deteriorate* is to become worse, so the opposite is to *improve*.\n\n**Why the other options are wrong**\n\n- worsening: *Worsening* means the same as *deteriorating*.\n- unchanged: *Unchanged* means neither better nor worse, not the opposite.\n- serious: *Serious* describes how bad the condition is, not which way it is changing.",
+     "position": 5,
+     "options": [
+      {
+       "id": "35165259-dc39-5c4d-8b38-8d31b5ff970b",
+       "label": "A",
+       "content": "improving",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "6c3accb3-eaa8-5d6d-9ac4-0d320c1030c8",
+       "label": "B",
+       "content": "worsening",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "cf395a66-98bf-5c4d-922b-3677048dc4ce",
+       "label": "C",
+       "content": "unchanged",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5198da04-6dc5-5273-a17d-a09aac4d7420",
+       "label": "D",
+       "content": "serious",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "770e3e5d-60de-5cc8-8312-0332fe9765ce",
+   "topic": "Article Writing",
+   "title": "Article Writing: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on article writing, each with an explanation and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 209,
+   "questions": [
+    {
+     "id": "757e2c2c-7bf4-5e87-9e94-0c632821491d",
+     "key": "eng-aw-08",
+     "stem": "In a WASSCE essay question, an article is usually written for",
+     "image_url": null,
+     "explanation": "An article is written for publication, so the reader is anyone who reads the magazine or newspaper. Keep that wide audience in mind when you choose your tone and examples.\n\n**Why the other options are wrong**\n\n- one named person, like a letter: A letter is written to one person or office; an article is for many readers.\n- the principal only, as a report: A report is written for the person who asked for it, with findings and recommendations.\n- an audience at a debate: An audience is addressed with a speech, not an article.",
+     "position": 1,
+     "options": [
+      {
+       "id": "ca915b8d-7f8d-55d4-bc0e-c06ebfa24913",
+       "label": "A",
+       "content": "one named person, like a letter",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0071c735-b652-5a70-97ff-29207a592e7e",
+       "label": "B",
+       "content": "a school magazine or a newspaper, read by many people",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "0beaf2c9-9bbe-5a77-acc9-5e0c5c593daf",
+       "label": "C",
+       "content": "the principal only, as a report",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "8741c216-75db-5302-b9c2-0549c0cf93ef",
+       "label": "D",
+       "content": "an audience at a debate",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "0eb759c4-3357-537c-b606-6505e984c947",
+     "key": "eng-aw-09",
+     "stem": "Which of the following is the best way to develop the body of an article?",
+     "image_url": null,
+     "explanation": "Each body paragraph should state one point, explain it and support it with an example, a fact or a local illustration, then link to the next point.\n\n**Why the other options are wrong**\n\n- All the points in one long paragraph: One long paragraph hides the points and loses marks for organisation.\n- A list of points with no explanation: Points without explanation earn few marks for content.\n- The title repeated at the start of each paragraph: Repeating the title adds nothing and wastes words.",
+     "position": 2,
+     "options": [
+      {
+       "id": "f25928f6-13ea-5cc5-82df-e79838f41b0f",
+       "label": "A",
+       "content": "All the points in one long paragraph",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "5001979f-f22a-53f4-a38a-a14d8bdc0419",
+       "label": "B",
+       "content": "A list of points with no explanation",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "d36560f5-0385-5d86-bb02-5d5f738a274d",
+       "label": "C",
+       "content": "One main point in each paragraph, explained and supported with examples",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "165ffd4b-77e5-5521-9e28-53b11f7780e2",
+       "label": "D",
+       "content": "The title repeated at the start of each paragraph",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "50a6bd97-ab8e-51f4-a2ec-6a6d23cc88ff",
+     "key": "eng-aw-10",
+     "stem": "Which of the following is NOT a feature of an article?",
+     "image_url": null,
+     "explanation": "A salutation (*Dear Sir*) belongs to a letter, and a vocative (*Mr Chairman*) to a speech. An article begins with its title and the writer's name, then goes straight into the opening paragraph.\n\n**Why the other options are wrong**\n\n- A title: An article needs a title, which tells the reader what it is about.\n- Paragraphs that each develop a point: Well-organised paragraphs are a key feature of an article.\n- A conclusion that sums up or calls for action: An article should end with a clear conclusion.",
+     "position": 3,
+     "options": [
+      {
+       "id": "458d9ae0-a1b0-5779-af22-d5340f1d3b03",
+       "label": "A",
+       "content": "A title",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1e904f2a-4158-510a-ab93-7676cb2a5177",
+       "label": "B",
+       "content": "Paragraphs that each develop a point",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1a432b9c-549e-574d-b5e3-7d77acb7e9b4",
+       "label": "C",
+       "content": "A conclusion that sums up or calls for action",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "0a7cd8c1-802a-5824-8698-de1d10ef6bad",
+       "label": "D",
+       "content": "A salutation such as *Dear Sir*",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "26c79710-f265-54fa-958f-39988948feec",
+     "key": "eng-aw-11",
+     "stem": "The opening paragraph of an article should",
+     "image_url": null,
+     "explanation": "Readers of a magazine can turn the page, so the opening has to make them want to read on: a question, a striking fact or a short story, followed by what the article is about.\n\n**Why the other options are wrong**\n\n- give the writer's address and the date: An address and a date belong to a letter.\n- thank the chairman and the audience: Thanking the chairman belongs to a speech.\n- list every point in full detail: The points are developed in the body, not all in the opening.",
+     "position": 4,
+     "options": [
+      {
+       "id": "1f2a487e-e7c3-5973-a5c7-21d53c5b896f",
+       "label": "A",
+       "content": "catch the reader's interest and introduce the topic",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "cf97dea7-572f-57e2-84fe-ddb01c0b243a",
+       "label": "B",
+       "content": "give the writer's address and the date",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "06b587bb-2e3e-5d3b-adf7-26509cecf561",
+       "label": "C",
+       "content": "thank the chairman and the audience",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "9862105a-83e2-5f7b-b438-8c1012ea3ab7",
+       "label": "D",
+       "content": "list every point in full detail",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "beb1db9a-fc2e-5559-8358-511e9212ffdf",
+     "key": "eng-aw-12",
+     "stem": "A candidate asked to write an article for the school magazine begins: *The Principal, staff and fellow students, I stand before you today...* The candidate has",
+     "image_url": null,
+     "explanation": "*The Principal, staff and fellow students* is a vocative, which belongs to a speech. Writing the wrong kind of text costs marks for format and content, so read the question carefully.\n\n**Why the other options are wrong**\n\n- written a good opening for an article: An article does not address people in front of the writer; it has a title and goes straight into the topic.\n- used the opening of a formal letter: A formal letter begins with addresses, a date and a salutation such as *Dear Sir*.\n- written the opening of a report: A report begins with a title and an introduction that states its purpose, not a greeting to an audience.",
+     "position": 5,
+     "options": [
+      {
+       "id": "f04ef785-1ff2-50aa-8e83-2674d73237b6",
+       "label": "A",
+       "content": "written a good opening for an article",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "e0092033-6b55-5f87-a43f-b58de73ed0e2",
+       "label": "B",
+       "content": "used the opening of a speech, not an article",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "b831efc4-abe2-5379-9acb-4929107b9d54",
+       "label": "C",
+       "content": "used the opening of a formal letter",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "f48ab7d5-23e0-5547-b00b-b95df3db9b0b",
+       "label": "D",
+       "content": "written the opening of a report",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "version": "04d892e2bc30"
+}

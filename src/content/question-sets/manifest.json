@@ -302,6 +302,25 @@
   "questions": 84
  },
  {
+  "name": "english_set7_p1",
+  "label": "English Language: practice set 2 for vowels, consonants, word stress, intonation, prepositions, nouns, pronouns, articles, synonyms and article writing",
+  "subject_slug": "english-language",
+  "version": "04d892e2bc30",
+  "papers": [
+   "e9de2995-1936-5888-b101-73fd0d9d2c2f",
+   "1ea6c435-7b31-5593-a901-f3461e71ad95",
+   "12e25fb8-4275-5380-b8ce-5d8b14ffd355",
+   "862430b0-4236-5916-ba9f-211d1ec6f183",
+   "7e4bce62-d2ce-5be1-ac94-1294926c55e6",
+   "39ecab23-0a64-52e7-9de0-9f35892fbb56",
+   "da1eec4b-72f1-567a-8d34-401ac5fd77cf",
+   "2e600315-7cb0-569e-8eec-1fee7062a19c",
+   "bf98e375-23c1-528c-81dd-0e7bedc78769",
+   "770e3e5d-60de-5cc8-8312-0332fe9765ce"
+  ],
+  "questions": 50
+ },
+ {
   "name": "physics_set1_p1",
   "label": "Physics: set 1 (foundations and mechanics)",
   "subject_slug": "physics",
