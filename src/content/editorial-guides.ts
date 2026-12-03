@@ -656,5 +656,214 @@ export const GUIDE_POSTS: BlogPost[] = [
     ],
     related: ['how-to-pass-wassce-chemistry', 'how-to-pass-wassce-mathematics'],
     action: { heading: 'Study WASSCE Physics topic by topic, with worked examples and practice.', label: 'Open Physics', href: '/wassce/physics' }
+  },
+  {
+    slug: 'how-to-pass-wassce-government',
+    seoTitle: 'How to Pass WASSCE Government: Papers, Essays and Topics',
+    title: 'How to Pass WASSCE Government in Sierra Leone: The Papers, the Essays and the Sierra Leone Topics',
+    description: 'How WASSCE Government is examined, how to write essays that earn marks, the Sierra Leone topics in Section B, and a revision plan for the whole syllabus.',
+    category: 'Study guides',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readMinutes: 8,
+    image: '/img/blog/wassce-government-classroom.webp',
+    imageAlt: 'Two senior secondary students in white and purple uniforms sitting at a desk in a full classroom, one holding a pen',
+    imageCredit: 'Tosin Olowoleni via Pexels',
+    imageSourceUrl: 'https://www.pexels.com/photo/34162712/',
+    ...PEXELS,
+    intro: 'Paper 2 carries 60 of the 100 marks in WASSCE Government, and all of it is essays. Candidates who know the content can still lose marks by writing answers that are thin, wander away from the question or give examples from the wrong country. This guide follows the WAEC Government syllabus and its examination scheme, and sets out the Sierra Leone part of Section B in full.',
+    sections: [
+      {
+        heading: 'How the examination is set',
+        paragraphs: ['There are two papers and you must take both. They are taken together at one sitting.'],
+        bullets: [
+          'Paper 1: 50 multiple-choice questions drawn from the whole syllabus. You answer all of them in 1 hour, for 40 marks.',
+          'Paper 2: a 2-hour essay paper worth 60 marks, in two sections.',
+          'Section A, Elements of Government: five questions; answer any two.',
+          'Section B, Political and Constitutional Developments in West Africa and International Relations: there is a set of five questions for each WAEC country. You answer two questions from the set for the country where you sit the examination, so in Sierra Leone you answer from the Sierra Leone set.'
+        ]
+      },
+      {
+        heading: 'Pace yourself',
+        bullets: [
+          'Paper 1: 60 minutes for 50 questions is just over a minute each. Answer every question.',
+          'Paper 2: you write four essays in 120 minutes, two from each section, so give each one about 30 minutes, including a few minutes to plan.',
+          'Read all five questions in a section before you choose. Pick the two where you can make the most separate points, not the two on your favourite topic.',
+          'Do not spend 50 minutes on your first essay. A fourth essay left half-finished costs more marks than a first essay that is slightly shorter.'
+        ]
+      },
+      {
+        heading: 'Write essays that earn marks',
+        paragraphs: ['Write so that the examiner can see each separate point: a clear statement, then an explanation. A long block of text with the points buried in it makes the examiner hunt for them, and points that cannot be found cannot be credited.'],
+        bullets: [
+          'Open by defining the key term in the question in one or two sentences, for example what a constitution, a pressure group or the rule of law is.',
+          'Give each point its own short paragraph: state the point in the first sentence, then explain it in two or three sentences.',
+          'Do what the question asks. If it asks for five functions, give five clear ones. If it asks you to distinguish between two things, compare them point by point rather than describing each one separately.',
+          'Use examples. In Section B every example should come from Sierra Leone; in Section A an example from Sierra Leone also shows the examiner that you understand the idea.',
+          'Watch the instruction word: “outline” wants short points, “explain” wants each point developed, and “assess” or “evaluate” wants strengths and weaknesses.',
+          'Do not copy the question out or write a long story of events. Narrative history earns little unless each fact answers the question.'
+        ]
+      },
+      {
+        heading: 'Section A: Elements of Government',
+        paragraphs: ['Section A tests the concepts and institutions of government in general. The syllabus lists ten areas:'],
+        bullets: [
+          'The meaning and scope of government, and the state: [meaning and nature of government](/wassce/government/meaning-and-nature-of-government), [state and sovereignty](/wassce/government/state-and-sovereignty).',
+          'Basic concepts such as power, authority, legitimacy, democracy and the ideologies: [democracy and other political ideologies](/wassce/government/democracy-and-other-political-ideologies).',
+          'Basic principles: [rule of law and separation of powers](/wassce/government/rule-of-law-and-separation-of-powers), fundamental human rights, constitutionalism, centralisation and decentralisation.',
+          '[Constitutions](/wassce/government/constitutions): sources, functions and types (written and unwritten, rigid and flexible).',
+          'The organs of government: [the executive](/wassce/government/the-executive), [the legislature](/wassce/government/the-legislature) and [the judiciary](/wassce/government/the-judiciary), including judicial independence.',
+          'Types of state structure and government: unitary, federal, confederal, presidential, parliamentary, monarchical and republican. See [systems of government](/wassce/government/systems-of-government) and [forms of government](/wassce/government/forms-of-government).',
+          '[Citizenship and fundamental human rights](/wassce/government/fundamental-human-rights-and-citizenship): how citizenship is acquired, and the rights and duties of citizens.',
+          '[Political parties and pressure groups](/wassce/government/political-parties-and-pressure-groups), and [public opinion and the mass media](/wassce/government/public-opinion-and-mass-media).',
+          '[Elections and electoral systems](/wassce/government/elections-and-electoral-systems), the franchise and the electoral management body.',
+          'Public administration: [the civil service](/wassce/government/public-administration-and-civil-service), [public corporations](/wassce/government/public-corporations) and [local government](/wassce/government/local-government-and-decentralization).'
+        ]
+      },
+      {
+        heading: 'Section B: the Sierra Leone topics',
+        paragraphs: ['For Sierra Leone candidates the syllabus names these topics. With only five questions in the set and two to answer, you cannot predict which will come up, so know every area well enough to write an essay on it.'],
+        bullets: [
+          'The pre-colonial political systems of the Mende and the Temne: [lesson](/wassce/government/pre-colonial-political-systems-of-the-mende-and-temne).',
+          'British colonial administration: the crown colony, the protectorate and indirect rule, and the impact of colonial rule: [lesson](/wassce/government/british-colonial-administration-in-sierra-leone).',
+          'Nationalism: its meaning, causes and effects, and the key nationalist leaders and movements: [lesson](/wassce/government/nationalism-and-the-road-to-independence).',
+          'Pre-independence constitutions, with their features, merits and demerits: the 1924 (Slater), 1947 (Stevenson) and 1951 (Beresford-Stooke) constitutions and the 1956 and 1958 constitutions: [lesson](/wassce/government/colonial-constitutions-of-sierra-leone).',
+          'Post-independence constitutions: the [1961 independence constitution](/wassce/government/independence-and-the-1961-constitution), the [1971 republican constitution](/wassce/government/republican-constitution-of-1971), and the [1978 and 1991 constitutions](/wassce/government/the-1978-and-1991-constitutions).',
+          'The major political parties: their formation, objectives, finance, achievements and failures: [lesson](/wassce/government/major-political-parties-in-sierra-leone).',
+          'Military rule: its causes, its effects and the military regimes: [lesson](/wassce/government/military-regimes-and-the-civil-war-in-sierra-leone).',
+          'The unitary system of government in Sierra Leone: its origin, structure, features and problems.',
+          'Sierra Leone’s foreign policy: its objectives, the factors that shape it, and its advantages and disadvantages.',
+          'International organisations: [the United Nations and the Commonwealth](/wassce/government/the-united-nations-and-the-commonwealth), and [the African Union, NEPAD and ECOWAS](/wassce/government/african-union-ecowas-and-regional-cooperation): their origins, aims, achievements and problems.'
+        ]
+      },
+      {
+        heading: 'A revision plan',
+        bullets: [
+          'First: the basic concepts and principles, constitutions and the three organs of government. Most of Section A, and many objectives, depend on them.',
+          'Second: the rest of Section A: state structures, citizenship, parties and pressure groups, elections, the civil service, public corporations and local government.',
+          'Third: Sierra Leone from the pre-colonial systems through colonial rule and nationalism to independence.',
+          'Fourth: the constitutions from 1924 to 1991. Make a table of each one’s main features, merits and demerits, and learn it.',
+          'Fifth: parties, military rule, foreign policy and the international organisations.',
+          'Every week: plan two essays in ten minutes each (a definition and five points with an example each) and write one in full in 30 minutes. Do a timed set of [Government practice questions](/wassce/government/questions) for the objectives.',
+          'In the last month: full papers under examination timing.'
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: 'How many questions do you answer in WASSCE Government Paper 2?',
+        answer: 'Four in 2 hours: any two of the five questions in Section A, and two of the five questions in the set for your country in Section B. The paper carries 60 marks.'
+      },
+      {
+        question: 'How many objective questions are in WASSCE Government Paper 1?',
+        answer: 'Fifty multiple-choice questions from the whole syllabus. You answer all of them in 1 hour, for 40 marks.'
+      },
+      {
+        question: 'Which Sierra Leone constitutions are in the WASSCE Government syllabus?',
+        answer: 'Before independence: the 1924, 1947 and 1951 constitutions, and the 1956 and 1958 constitutions. After independence: the 1961 independence constitution, the 1971 republican constitution, and the 1978 and 1991 constitutions.'
+      }
+    ],
+    sources: [
+      { label: 'WAEC Government syllabus and examination scheme (PDF, reproduced by waecsyllabus.com)', url: 'https://waecsyllabus.com/files/ssce/GOVERNMENT.pdf' },
+      { label: 'WAEC Government syllabus summary (waecsyllabus.com, an independent guide)', url: 'https://waecsyllabus.com/government/' }
+    ],
+    related: ['how-to-pass-wassce-english-language', 'wassce-exam-day-guide-sierra-leone'],
+    action: { heading: 'Study WASSCE Government topic by topic, with the Sierra Leone topics in full.', label: 'Open Government', href: '/wassce/government' }
+  },
+  {
+    slug: 'how-to-pass-wassce-financial-accounting',
+    seoTitle: 'How to Pass WASSCE Financial Accounting: Papers and Topics',
+    title: 'How to Pass WASSCE Financial Accounting: The Papers, the Layouts and the Topics for Sierra Leone',
+    description: 'How WASSCE Financial Accounting is examined, how to set out accounts the examiner can mark, which topics apply in Sierra Leone, and a revision plan.',
+    category: 'Study guides',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readMinutes: 8,
+    image: '/img/blog/wassce-accounting-classwork.webp',
+    imageAlt: 'Senior secondary students in white and purple uniforms working at their desks in a crowded classroom',
+    imageCredit: 'Tosin Olowoleni via Pexels',
+    imageSourceUrl: 'https://www.pexels.com/photo/34162716/',
+    ...PEXELS,
+    intro: 'Financial Accounting rewards steady practice. The double entry, the trial balance and the final accounts follow fixed rules, so a candidate who has set them out many times under time pressure knows exactly what to do in the examination hall. This guide follows the WAEC Financial Accounting syllabus and its examination scheme, and points out the topics that apply only to some countries.',
+    sections: [
+      {
+        heading: 'How the examination is set',
+        paragraphs: ['There are two papers and you must take both. They are taken together at one sitting.'],
+        bullets: [
+          'Paper 1: 50 multiple-choice questions. You answer all of them in 1 hour, for 25 marks.',
+          'Paper 2: 2½ hours, in two sections.',
+          'Section A, Theory of Financial Accounting: four essay questions; answer any two, for 15 marks each.',
+          'Section B, Financial Accounting Practice: five questions; answer any three, for 15 marks each.',
+          'Section B carries 45 of the 100 marks, more than Paper 1 (25) or Section A (30). The accounts you prepare in it do the most to decide your grade.'
+        ]
+      },
+      {
+        heading: 'Pace yourself',
+        bullets: [
+          'Paper 1: 60 minutes for 50 questions is just over a minute each. Some questions need a short calculation, so move on from any that take too long and come back.',
+          'Paper 2: 150 minutes for five answers. Give each Section A theory answer about 25 minutes and each Section B practice question about 33 minutes.',
+          'In Section B read all five questions first and choose the three whose figures you can follow from start to finish.',
+          'If an account will not balance, do not spend twenty minutes hunting for the error. Finish the layout, move on, and come back to it at the end if you have time.'
+        ]
+      },
+      {
+        heading: 'Which topics apply in Sierra Leone',
+        paragraphs: ['The syllabus has 17 topics, but not all of them are examined in every country.'],
+        bullets: [
+          'Miscellaneous accounts (joint venture, consignment, contract and hire purchase accounts) and the financial system (money, capital and insurance markets, and how companies raise funds) are examined in Nigeria, The Gambia, Sierra Leone and Liberia only. Sierra Leone candidates should study both.',
+          'Accounting for VAT, information technology in accounting, and the statement of cash flows are marked in the syllabus as available to candidates in Ghana only.',
+          'In partnership dissolution, the syllabus says no questions will be set on Garner v Murray or on piecemeal realisation.',
+          'For company accounts the syllabus says separate questions may be set to meet each country’s legal requirements, and that answers must meet the requirements of the candidate’s own country.'
+        ]
+      },
+      {
+        heading: 'Set out practice answers so the examiner can mark them',
+        paragraphs: ['Set out every answer so the examiner can follow it. If a final figure is wrong, a clear layout and labelled workings let the examiner see every entry you got right.'],
+        bullets: [
+          'Give every account and statement a full heading: the name of the business, the title of the statement and the date or period, for example “for the year ended 31 December”.',
+          'Use the standard layouts and keep to them: debit and credit sides for ledger accounts, and the usual order of items in the income statement and the statement of financial position.',
+          'Show your workings separately, number them (W1, W2 and so on) and refer to them beside the figures that use them.',
+          'Deal with each adjustment in the question one at a time and tick it off when it is done, so none is missed: accruals, prepayments, depreciation and allowances for doubtful debts.',
+          'Balance accounts with balance c/d and b/d, and write the date and the description against each entry.'
+        ]
+      },
+      {
+        heading: 'The theory questions',
+        paragraphs: ['Section A questions usually ask you to define a term and then state or explain a number of points. Answer with a short definition, then one point per line or paragraph, explained in a sentence or two. Topics that lend themselves to theory include the users of accounting information, the characteristics of accounting information, [accounting concepts](/wassce/financial-accounting/accounting-concepts-and-principles), [source documents](/wassce/financial-accounting/source-documents-and-books-of-original-entry), the uses of a [trial balance](/wassce/financial-accounting/the-trial-balance) and of [control accounts](/wassce/financial-accounting/control-accounts), the contents of a partnership agreement, the types of companies and shares, and [public sector accounting](/wassce/financial-accounting/public-sector-accounting).']
+      },
+      {
+        heading: 'A revision plan',
+        bullets: [
+          'First: the [accounting equation](/wassce/financial-accounting/the-accounting-equation), [double entry](/wassce/financial-accounting/double-entry-bookkeeping), [the ledger](/wassce/financial-accounting/the-ledger), [the cash book](/wassce/financial-accounting/the-cash-book) and [the trial balance](/wassce/financial-accounting/the-trial-balance). Everything else is built on them.',
+          'Second: [final accounts of a sole trader](/wassce/financial-accounting/final-accounts-of-sole-proprietorship) and [adjustments](/wassce/financial-accounting/adjustments-to-final-accounts), including depreciation by each method in the syllabus and allowances for doubtful debts.',
+          'Third: [bank reconciliation](/wassce/financial-accounting/bank-reconciliation), [correction of errors](/wassce/financial-accounting/errors-in-accounting) and the [suspense account](/wassce/financial-accounting/the-suspense-account), and [control accounts](/wassce/financial-accounting/control-accounts).',
+          'Fourth: [manufacturing accounts](/wassce/financial-accounting/manufacturing-accounts), [incomplete records](/wassce/financial-accounting/single-entry-and-incomplete-records) and [not-for-profit organisations](/wassce/financial-accounting/non-profit-organisation-accounts).',
+          'Fifth: [partnership accounts](/wassce/financial-accounting/partnership-accounts) and [company accounts](/wassce/financial-accounting/company-accounts), including simple ratios.',
+          'Sixth: [departmental](/wassce/financial-accounting/departmental-accounts) and [branch accounts](/wassce/financial-accounting/branch-accounts), [joint venture and consignment accounts](/wassce/financial-accounting/joint-venture-and-consignment-accounts), contract and hire purchase accounts, public sector accounting and the financial system.',
+          'Every week: one full Section B question in 33 minutes, marked against a model answer, and a timed set of [Financial Accounting practice questions](/wassce/financial-accounting/questions) for Paper 1.',
+          'In the last month: full papers under examination timing.'
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: 'How many questions do you answer in WASSCE Financial Accounting Paper 2?',
+        answer: 'Five in 2½ hours: any two of the four theory questions in Section A and any three of the five practice questions in Section B. Each question carries 15 marks.'
+      },
+      {
+        question: 'Is VAT in the WASSCE Financial Accounting syllabus for Sierra Leone?',
+        answer: 'No. The syllabus marks accounting for VAT, information technology in accounting and the statement of cash flows as available to candidates in Ghana only.'
+      },
+      {
+        question: 'How many marks is WASSCE Financial Accounting Paper 1?',
+        answer: 'Paper 1 has 50 multiple-choice questions, answered in 1 hour, for 25 marks.'
+      }
+    ],
+    sources: [
+      { label: 'WAEC Financial Accounting syllabus and examination scheme (PDF, reproduced by waecsyllabus.com)', url: 'https://waecsyllabus.com/download/ssce/FINANCIAL%20ACCOUNTS.pdf' },
+      { label: 'WAEC Financial Accounting syllabus summary (waecsyllabus.com, an independent guide)', url: 'https://waecsyllabus.com/financial-accounting/' }
+    ],
+    related: ['how-to-pass-wassce-mathematics', 'wassce-exam-day-guide-sierra-leone'],
+    action: { heading: 'Study WASSCE Financial Accounting topic by topic, with worked examples.', label: 'Open Financial Accounting', href: '/wassce/financial-accounting' }
   }
 ]
