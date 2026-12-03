@@ -353,6 +353,17 @@ SETS += [
         "sort_from": 160,
         "checked": "mixed",
     },
+    {
+        # Practice set 2: the topics whose pages show most in Google search.
+        "module": ROOT / "content/questions/chemistry/set5_p1.py",
+        "subject_slug": "chemistry",
+        "name": "chemistry_set5_p1",
+        "label": "Chemistry: practice set 2 for introduction, states of matter, electrolysis, halogens, formulas, aluminium, salts, titration, cells and alkynes",
+        "review": ROOT / "content/questions/chemistry/set5_p1.review.md",
+        "sort_from": 200,
+        "practice_set": 2,
+        "checked": "mixed",
+    },
 ]
 
 SETS += [

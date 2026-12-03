@@ -619,6 +619,25 @@
   "questions": 70
  },
  {
+  "name": "chemistry_set5_p1",
+  "label": "Chemistry: practice set 2 for introduction, states of matter, electrolysis, halogens, formulas, aluminium, salts, titration, cells and alkynes",
+  "subject_slug": "chemistry",
+  "version": "c710e83d9236",
+  "papers": [
+   "a61b91ca-837e-5bda-a030-11f415b23213",
+   "c38ca26e-09d1-5288-8114-6d687b34768a",
+   "434b5da7-7dc5-5e8e-a39f-165aee973fc7",
+   "9affafa0-1fe0-5b8d-aa98-0f15646ac4da",
+   "54156f6d-64bd-5a5f-9597-a506273c7948",
+   "08fe4cf7-4a1d-5fe3-9d80-4b4c7f36a7b3",
+   "58fbe7c1-da6e-5a51-bb7f-659d8320171d",
+   "be42e41a-8a5b-5630-807a-3ec8646889a4",
+   "9275269c-68c0-51ed-b6a3-c7ee13c06100",
+   "adf470dd-681b-5f26-9b71-ad3c3d14fd41"
+  ],
+  "questions": 50
+ },
+ {
   "name": "government_set1_p1",
   "label": "Government: set 1 (political concepts and the organs of government)",
   "subject_slug": "government",

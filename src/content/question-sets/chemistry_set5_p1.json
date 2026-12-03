@@ -1,0 +1,2008 @@
+{
+ "name": "chemistry_set5_p1",
+ "label": "Chemistry: practice set 2 for introduction, states of matter, electrolysis, halogens, formulas, aluminium, salts, titration, cells and alkynes",
+ "subject_slug": "chemistry",
+ "papers": [
+  {
+   "id": "a61b91ca-837e-5bda-a030-11f415b23213",
+   "topic": "Introduction to Chemistry",
+   "title": "Introduction to Chemistry: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on introduction to chemistry, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 200,
+   "questions": [
+    {
+     "id": "61c1d038-9a39-546b-87e0-40556d5d6ecb",
+     "key": "chem-in-06",
+     "stem": "Which of the following is a chemical change?",
+     "image_url": null,
+     "explanation": "A chemical change forms new substances and is not easily reversed: kerosene burns to carbon(IV) oxide and water, and heat is given out.\n\n**Why the other options are wrong**\n\n- Dissolving sugar in water: No new substance forms; the sugar is recovered by evaporating the water.\n- Boiling of water: Steam is still water; it condenses back to liquid on cooling.\n- Sublimation of iodine: Iodine vapour turns back into iodine crystals on cooling.",
+     "position": 1,
+     "options": [
+      {
+       "id": "e84bf366-1afa-5c24-9471-efc37cf9b5d4",
+       "label": "A",
+       "content": "Burning of kerosene",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "b60282bb-b027-51e3-a8ef-cddaa047cdce",
+       "label": "B",
+       "content": "Dissolving sugar in water",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1967e926-0dfb-5205-9a4b-884a017924b2",
+       "label": "C",
+       "content": "Boiling of water",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4dc0c907-5142-53cb-892b-f22418ed509e",
+       "label": "D",
+       "content": "Sublimation of iodine",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bf4c40b0-34a9-53ab-af40-be4d025a42ad",
+     "key": "chem-in-07",
+     "stem": "Which apparatus is used to add a variable volume of acid accurately during a titration?",
+     "image_url": null,
+     "explanation": "A burette is graduated in 0.1 cm³ divisions and has a tap, so the acid can be added drop by drop and the volume used read off accurately.\n\n**Why the other options are wrong**\n\n- Pipette: A pipette delivers one fixed volume, such as 25.0 cm³, not a variable one.\n- Measuring cylinder: A measuring cylinder is not accurate enough for a titration.\n- Volumetric flask: A volumetric flask makes up a solution to one fixed volume, such as 250 cm³.",
+     "position": 2,
+     "options": [
+      {
+       "id": "048de69e-6f68-5dfb-812e-ba21cf2a247e",
+       "label": "A",
+       "content": "Burette",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "88b91637-eb76-5dc7-85fa-11c0c404b99c",
+       "label": "B",
+       "content": "Pipette",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "57d11fe2-9086-546d-9e72-98385bcb45b7",
+       "label": "C",
+       "content": "Measuring cylinder",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "91098caa-ac45-5f1a-ba7b-db0a65762f19",
+       "label": "D",
+       "content": "Volumetric flask",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "f1f358dc-f12b-501d-8481-9840db879ed3",
+     "key": "chem-in-08",
+     "stem": "Concentrated acid splashes onto a student's hand in the laboratory. What should be done first?",
+     "image_url": null,
+     "explanation": "Running water dilutes the acid and washes it away quickly. Then report the accident to the teacher.\n\n**Why the other options are wrong**\n\n- Neutralise the acid with concentrated sodium hydroxide solution: A concentrated alkali also burns the skin, and the reaction gives out heat.\n- Wipe the hand with a dry cloth and carry on working: Acid left on the skin keeps burning it.\n- Cover the hand with a bandage at once: A bandage traps the acid against the skin.",
+     "position": 3,
+     "options": [
+      {
+       "id": "d7405d40-0e22-55e4-8a22-f68dbf05a341",
+       "label": "A",
+       "content": "Wash the hand under plenty of running water",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "e7225b40-7879-5b2b-9cdf-9bca1538f7b5",
+       "label": "B",
+       "content": "Neutralise the acid with concentrated sodium hydroxide solution",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "790ba898-63d0-579c-8ba6-ab0a350f2759",
+       "label": "C",
+       "content": "Wipe the hand with a dry cloth and carry on working",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "063ad7e0-4d41-5968-aaa3-0986d94a9467",
+       "label": "D",
+       "content": "Cover the hand with a bandage at once",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "60ff7a97-241d-53b4-833c-81be572d5831",
+     "key": "chem-in-09",
+     "stem": "In the scientific method, a hypothesis is",
+     "image_url": null,
+     "explanation": "A scientist observes something, suggests a hypothesis to explain it, and then designs an experiment to test whether the hypothesis is correct.\n\n**Why the other options are wrong**\n\n- a statement that many experiments have already shown to be true: That describes a law or a well-tested theory, not a hypothesis.\n- a record of what was seen during an experiment: That is an observation.\n- the final conclusion of an investigation: The conclusion comes after the hypothesis has been tested.",
+     "position": 4,
+     "options": [
+      {
+       "id": "ee0eff79-1237-5f59-91b5-b1469d3a1aa5",
+       "label": "A",
+       "content": "a statement that many experiments have already shown to be true",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1114c0fa-00d0-5501-ab3d-86c177aae153",
+       "label": "B",
+       "content": "a record of what was seen during an experiment",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "310b376f-8eac-5f5c-8039-3a1036a6ead2",
+       "label": "C",
+       "content": "the final conclusion of an investigation",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a2aa2ad2-656c-534f-b90d-ef9edeb03ac9",
+       "label": "D",
+       "content": "a possible explanation of an observation that can be tested by experiment",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "493fa722-bc3c-5747-9c77-9aef7742fc80",
+     "key": "chem-in-10",
+     "stem": "When the air hole of a Bunsen burner is fully open, the flame is",
+     "image_url": null,
+     "explanation": "With the air hole open, enough air mixes with the gas for complete combustion, giving a hot, blue, non-luminous flame that does not leave soot.\n\n**Why the other options are wrong**\n\n- luminous, yellow and hotter: A luminous flame forms when the air hole is closed, and it is the cooler flame.\n- luminous, yellow and cooler: That is the flame with the air hole closed.\n- non-luminous, blue and cooler: The non-luminous flame is the hotter one.",
+     "position": 5,
+     "options": [
+      {
+       "id": "cef6704e-42f2-595f-b72b-9b5c3bd38c94",
+       "label": "A",
+       "content": "non-luminous, blue and hotter",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "a0e866be-bac9-5cc5-9c5f-5d94e0377613",
+       "label": "B",
+       "content": "luminous, yellow and hotter",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "804fe383-563c-5de1-ba3a-d77fe00425c3",
+       "label": "C",
+       "content": "luminous, yellow and cooler",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "472f74d1-9e2d-5301-9ba9-45a171016bc1",
+       "label": "D",
+       "content": "non-luminous, blue and cooler",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c38ca26e-09d1-5288-8114-6d687b34768a",
+   "topic": "States of Matter",
+   "title": "States of Matter: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on states of matter, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 201,
+   "questions": [
+    {
+     "id": "7e5c2341-08c8-5b8c-9efb-efffd6c9ab07",
+     "key": "chem-sm-06",
+     "stem": "Under the same conditions, a gas X diffuses at half the rate of oxygen (O₂ = 32). What is the relative molecular mass of X?",
+     "image_url": null,
+     "explanation": "Graham's law: $\\dfrac{r_X}{r_{O_2}} = \\sqrt{\\dfrac{M_{O_2}}{M_X}}$, so $\\dfrac{1}{2} = \\sqrt{\\dfrac{32}{M_X}}$, $\\dfrac{1}{4} = \\dfrac{32}{M_X}$ and $M_X = 128$\n\n**Why the other options are wrong**\n\n- 64: You doubled 32; the rate depends on the square root of the molar mass, so the mass goes up four times.\n- 16: You halved 32; a slower gas is heavier, not lighter.\n- 8: You divided by 4; a slower gas must be heavier than oxygen.",
+     "position": 1,
+     "options": [
+      {
+       "id": "21b5c2c4-c3d8-5f94-b502-4acf233b73d9",
+       "label": "A",
+       "content": "8",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8cba4186-c0f0-56ae-9c14-d3e7b2b1e904",
+       "label": "B",
+       "content": "16",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "45f9c705-7922-53a9-be89-9a6bd48a16b0",
+       "label": "C",
+       "content": "64",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "be82bcaa-0cb3-542f-8e90-ef3ce31d84b3",
+       "label": "D",
+       "content": "128",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "0319f198-fe6a-5a28-82d6-03f241655166",
+     "key": "chem-sm-07",
+     "stem": "Which of the following describes the particles in a liquid?",
+     "image_url": null,
+     "explanation": "Liquid particles are almost as close as in a solid, but they move past each other, so a liquid flows and takes the shape of its container.\n\n**Why the other options are wrong**\n\n- Close together in a fixed, regular pattern, vibrating about fixed positions: That describes a solid.\n- Far apart, moving randomly and quickly in all directions: That describes a gas.\n- Far apart and arranged in regular rows: Particles that are far apart are not held in regular rows.",
+     "position": 2,
+     "options": [
+      {
+       "id": "004c5036-2b84-5494-a0d7-bdc44b33994c",
+       "label": "A",
+       "content": "Close together in a fixed, regular pattern, vibrating about fixed positions",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "95683e4e-f977-57e2-bb5b-2e9404acdd94",
+       "label": "B",
+       "content": "Far apart, moving randomly and quickly in all directions",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "62636912-5cf2-54a6-86d3-a88885737835",
+       "label": "C",
+       "content": "Far apart and arranged in regular rows",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4f4d5ca0-0f7d-5beb-a82a-bcb15d88d4fb",
+       "label": "D",
+       "content": "Close together, irregularly arranged and able to slide past one another",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "faed63d4-2dca-5c9f-9579-33d8b77b205d",
+     "key": "chem-sm-08",
+     "stem": "Wet clothes dry faster on a windy day because",
+     "image_url": null,
+     "explanation": "Evaporation happens at the surface. Wind removes the vapour above the clothes, so fewer molecules return to the cloth and evaporation is faster.\n\n**Why the other options are wrong**\n\n- the wind raises the boiling point of the water: Wind does not change the boiling point; drying is evaporation, not boiling.\n- the wind cools the clothes: Cooling would slow evaporation, not speed it up.\n- the wind pushes the water molecules deeper into the cloth: Moving air removes water molecules from the surface.",
+     "position": 3,
+     "options": [
+      {
+       "id": "b96411ca-e42e-59c8-9bab-c80af82261a5",
+       "label": "A",
+       "content": "the wind carries away the water vapour near the clothes, so more water molecules escape",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "4720b964-e530-513b-819c-56f9707c8bca",
+       "label": "B",
+       "content": "the wind raises the boiling point of the water",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "3cbf60a3-f6e4-5d7d-b85d-ff11f8e48369",
+       "label": "C",
+       "content": "the wind cools the clothes",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "40d0b591-d620-50da-930a-27a267178a3b",
+       "label": "D",
+       "content": "the wind pushes the water molecules deeper into the cloth",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bbae8496-cdb3-5681-9462-1b33ed3b0662",
+     "key": "chem-sm-09",
+     "stem": "Which of the following gases diffuses fastest under the same conditions?",
+     "image_url": null,
+     "explanation": "By Graham's law the rate of diffusion is inversely proportional to the square root of the molar mass, so the lightest gas, methane, is the fastest.\n\n**Why the other options are wrong**\n\n- Oxygen, O₂ (Mᵣ = 32): Oxygen is twice as heavy as methane, so it diffuses more slowly.\n- Carbon(IV) oxide, CO₂ (Mᵣ = 44): Carbon(IV) oxide is heavier still.\n- Sulphur(IV) oxide, SO₂ (Mᵣ = 64): Sulphur(IV) oxide is the heaviest, so it is the slowest.",
+     "position": 4,
+     "options": [
+      {
+       "id": "edd4e95e-0576-513e-b078-5d8aec82f7ef",
+       "label": "A",
+       "content": "Oxygen, O₂ (Mᵣ = 32)",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "12b6c232-e952-59df-a2cd-6a540f6df237",
+       "label": "B",
+       "content": "Methane, CH₄ (Mᵣ = 16)",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "07d65cba-d6b1-5966-bb3c-b9359c00fbca",
+       "label": "C",
+       "content": "Carbon(IV) oxide, CO₂ (Mᵣ = 44)",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7b967386-6f80-5db8-ba17-0ac6cbbef4b3",
+       "label": "D",
+       "content": "Sulphur(IV) oxide, SO₂ (Mᵣ = 64)",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c48752cf-f39f-59ea-acde-26bc37e4fcb4",
+     "key": "chem-sm-10",
+     "stem": "A pure solid melts at a sharp, fixed temperature. An impure sample of the same solid",
+     "image_url": null,
+     "explanation": "Impurities lower the melting point and make the solid melt over a range of temperatures. A sharp melting point is a test of purity.\n\n**Why the other options are wrong**\n\n- melts at a sharp temperature above the melting point of the pure solid: Impurities lower the melting point; they do not raise it.\n- does not melt at all: An impure solid still melts, but less sharply.\n- melts at exactly the same temperature as the pure solid: Impurities change the melting point; that is how purity is tested.",
+     "position": 5,
+     "options": [
+      {
+       "id": "ecd938d1-7d77-5a31-b9c9-328380c4778a",
+       "label": "A",
+       "content": "melts at a sharp temperature above the melting point of the pure solid",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "c54ffa75-5111-52ec-94eb-22ddfa53c034",
+       "label": "B",
+       "content": "does not melt at all",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "26f4fd65-6053-51a6-b789-d62f7f666b35",
+       "label": "C",
+       "content": "melts at exactly the same temperature as the pure solid",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a55bd8e9-6051-5272-a890-f1e8b25b664c",
+       "label": "D",
+       "content": "melts over a range of temperatures, below the melting point of the pure solid",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "434b5da7-7dc5-5e8e-a39f-165aee973fc7",
+   "topic": "Electrolysis",
+   "title": "Electrolysis: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on electrolysis, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 202,
+   "questions": [
+    {
+     "id": "035f7f74-d9a4-5c4a-823a-abc6e4aa4287",
+     "key": "chem-el-06",
+     "stem": "What quantity of electricity is needed to deposit 5.4 g of silver from silver nitrate solution? Ag⁺ + e⁻ → Ag (Ag = 108; F = 96 500 C/mol)",
+     "image_url": null,
+     "explanation": "Moles Ag $= \\dfrac{5.4}{108} = 0.05$; one electron per ion, so $Q = 0.05 \\times 96\\,500 = 4825$ C\n\n**Why the other options are wrong**\n\n- 9650 C: You used two electrons per silver ion; Ag⁺ needs only one.\n- 2412.5 C: You divided by 2; one mole of electrons deposits one mole of silver.\n- 521,100 C: You multiplied the mass by F without first changing it to moles.",
+     "position": 1,
+     "options": [
+      {
+       "id": "2409c2b5-29ad-5d6c-ae36-64a3d0d0ecab",
+       "label": "A",
+       "content": "2412.5 C",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "10c92d46-a63d-59a2-910b-1aa0179cb0d2",
+       "label": "B",
+       "content": "4825 C",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "a98f9fb2-4814-5149-bc02-8c13230cd16d",
+       "label": "C",
+       "content": "9650 C",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a205fc74-285e-518a-82c7-427287eb58ff",
+       "label": "D",
+       "content": "521,100 C",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7ced710a-e068-5b67-ae07-f3af89fc379a",
+     "key": "chem-el-07",
+     "stem": "A current of 2.0 A is passed through copper(II) sulphate solution for 1930 s. What mass of copper is deposited at the cathode? (Cu = 64; F = 96 500 C/mol)",
+     "image_url": null,
+     "explanation": "$Q = It = 2.0 \\times 1930 = 3860$ C; moles of electrons $= \\dfrac{3860}{96\\,500} = 0.04$; Cu²⁺ + 2e⁻ → Cu, so moles Cu $= 0.02$; mass $= 0.02 \\times 64 = 1.28$ g\n\n**Why the other options are wrong**\n\n- 2.56 g: You used one electron per copper ion; Cu²⁺ needs two.\n- 0.64 g: You divided the moles of electrons by 4 instead of 2.\n- 0.02 g: That is the number of moles of copper, not its mass.",
+     "position": 2,
+     "options": [
+      {
+       "id": "8d15cd68-9dc3-57fa-ba19-8f78ec9e4b12",
+       "label": "A",
+       "content": "0.02 g",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b0ed57f1-8920-5045-8650-c8fc2280844a",
+       "label": "B",
+       "content": "0.64 g",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "d88702ad-e150-5496-8657-cbf918ebc905",
+       "label": "C",
+       "content": "1.28 g",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "9bc3c18a-029a-5941-b110-05a92b350006",
+       "label": "D",
+       "content": "2.56 g",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d4e6f7e4-7b5a-59eb-bf6d-ac943d611344",
+     "key": "chem-el-08",
+     "stem": "During the electrolysis of copper(II) sulphate solution using copper electrodes, the blue colour of the solution",
+     "image_url": null,
+     "explanation": "Anode: Cu → Cu²⁺ + 2e⁻. Cathode: Cu²⁺ + 2e⁻ → Cu. The concentration of Cu²⁺ ions, and so the colour, does not change. This is the basis of copper purification.\n\n**Why the other options are wrong**\n\n- fades, because copper ions are discharged at the cathode and not replaced: That happens with inert carbon or platinum electrodes, not copper ones.\n- deepens, because more copper ions are produced than are discharged: The anode adds copper ions at the same rate as the cathode removes them.\n- turns green, because sulphate ions are discharged at the anode: Sulphate ions are not discharged; the copper anode dissolves instead.",
+     "position": 3,
+     "options": [
+      {
+       "id": "87cc1b00-5929-5bdc-a87e-224b4ac7a549",
+       "label": "A",
+       "content": "stays the same, because copper dissolves from the anode as fast as it is deposited on the cathode",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "18b2d646-ba37-5120-bded-f24eb6e8d955",
+       "label": "B",
+       "content": "fades, because copper ions are discharged at the cathode and not replaced",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "a0d0a826-7070-5996-ac49-b72f023c282d",
+       "label": "C",
+       "content": "deepens, because more copper ions are produced than are discharged",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5f045a23-726b-50f3-95e7-338518abb427",
+       "label": "D",
+       "content": "turns green, because sulphate ions are discharged at the anode",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "06015aa0-3862-540c-9ddb-33474014441b",
+     "key": "chem-el-09",
+     "stem": "Which of the following is a non-electrolyte?",
+     "image_url": null,
+     "explanation": "Glucose is a covalent compound that does not ionise in water, so its solution has no free ions and does not conduct electricity.\n\n**Why the other options are wrong**\n\n- Molten lead(II) bromide: Molten ionic compounds have mobile ions and conduct.\n- Dilute sulphuric acid: The acid ionises in water, so it conducts.\n- Sodium chloride solution: Dissolved Na⁺ and Cl⁻ ions carry the current.",
+     "position": 4,
+     "options": [
+      {
+       "id": "b089dd35-084e-5eaa-a701-fa2ec2224145",
+       "label": "A",
+       "content": "Molten lead(II) bromide",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d240d27c-599f-58bc-b77b-dc36b06d12ce",
+       "label": "B",
+       "content": "Glucose solution",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "91688f34-aeba-50a4-9375-80fc13cb693b",
+       "label": "C",
+       "content": "Dilute sulphuric acid",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5f1cabc3-a28f-567d-8f6b-0f8f3daa75ee",
+       "label": "D",
+       "content": "Sodium chloride solution",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "241260fb-3523-544a-80ec-88607b425586",
+     "key": "chem-el-10",
+     "stem": "To electroplate an iron spoon with silver, the spoon should be made",
+     "image_url": null,
+     "explanation": "Silver ions gain electrons and are deposited at the cathode: Ag⁺ + e⁻ → Ag. A silver anode dissolves to replace the ions used up.\n\n**Why the other options are wrong**\n\n- the anode, in a solution of a silver salt: The anode dissolves; the spoon must be where the silver is deposited.\n- the cathode, in a solution of an iron salt: Iron, not silver, would then be deposited.\n- the anode, in a solution of an iron salt: Neither the electrode nor the electrolyte is right.",
+     "position": 5,
+     "options": [
+      {
+       "id": "88a8914c-1e21-5e18-87b0-d392b5ab66c6",
+       "label": "A",
+       "content": "the anode, in a solution of a silver salt",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f73e8110-d9e6-5740-83c1-594d996a094e",
+       "label": "B",
+       "content": "the cathode, in a solution of an iron salt",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "cc24b088-3386-5078-ae80-73ffa6073179",
+       "label": "C",
+       "content": "the anode, in a solution of an iron salt",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a70dd181-fdac-52fb-8f27-61f075087366",
+       "label": "D",
+       "content": "the cathode, in a solution of a silver salt",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9affafa0-1fe0-5b8d-aa98-0f15646ac4da",
+   "topic": "The Halogens",
+   "title": "The Halogens: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on the halogens, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 203,
+   "questions": [
+    {
+     "id": "89832f97-2f63-594c-9f33-8c9ab6dc6080",
+     "key": "chem-ha-06",
+     "stem": "Which halogen is a liquid at room temperature?",
+     "image_url": null,
+     "explanation": "Going down group VII the molecules get larger and the forces between them stronger: fluorine and chlorine are gases, bromine is a red-brown liquid and iodine is a solid.\n\n**Why the other options are wrong**\n\n- Chlorine: Chlorine is a greenish-yellow gas.\n- Iodine: Iodine is a dark grey-black solid.\n- Fluorine: Fluorine is a pale yellow gas.",
+     "position": 1,
+     "options": [
+      {
+       "id": "72e8c5e5-0cf0-5167-83b0-74f0aad0f4b6",
+       "label": "A",
+       "content": "Bromine",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "be1c3f89-c0f9-51d6-b8ea-f6fbcbcb4c28",
+       "label": "B",
+       "content": "Chlorine",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "98827855-e1a0-5cf1-a4a9-308e959a25db",
+       "label": "C",
+       "content": "Iodine",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "9c91b810-f539-508d-8b2e-e67250262856",
+       "label": "D",
+       "content": "Fluorine",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b9db77e9-4f81-5dfb-b732-fa859e4c1aa3",
+     "key": "chem-ha-07",
+     "stem": "Chlorine is added to the public water supply because it",
+     "image_url": null,
+     "explanation": "Chlorine reacts with water to form chloric(I) acid, HOCl, which kills micro-organisms, so the water is safe to drink.\n\n**Why the other options are wrong**\n\n- removes the hardness of the water: Chlorine does not remove calcium or magnesium ions.\n- makes suspended particles settle: That is done by coagulation with alum, before chlorination.\n- adds fluoride to protect teeth: Chlorine is not a source of fluoride.",
+     "position": 2,
+     "options": [
+      {
+       "id": "ec5242d9-e18e-58fc-af75-a13a866b59a1",
+       "label": "A",
+       "content": "removes the hardness of the water",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d9881915-9b64-53e7-afab-bff1352c9df8",
+       "label": "B",
+       "content": "kills bacteria and other germs in the water",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "beb71798-dea6-5beb-8939-acc95554729e",
+       "label": "C",
+       "content": "makes suspended particles settle",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c9b0f014-9394-5bb9-bd0a-8746706c7764",
+       "label": "D",
+       "content": "adds fluoride to protect teeth",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4ded01db-ef78-5b38-bfdb-efadb50eb561",
+     "key": "chem-ha-08",
+     "stem": "A solution of hydrogen chloride in methylbenzene (toluene) does not turn blue litmus red, but a solution of hydrogen chloride in water does. This is because",
+     "image_url": null,
+     "explanation": "Acidity needs hydrogen ions. In water, HCl ionises: HCl → H⁺ + Cl⁻. In methylbenzene it stays as covalent HCl molecules.\n\n**Why the other options are wrong**\n\n- methylbenzene reacts with hydrogen chloride and destroys it: Methylbenzene does not react with hydrogen chloride.\n- hydrogen chloride does not dissolve in methylbenzene: It does dissolve, but as molecules, not ions.\n- methylbenzene is an alkali that neutralises the acid: Methylbenzene is a neutral hydrocarbon solvent.",
+     "position": 3,
+     "options": [
+      {
+       "id": "f19b1801-d391-5cae-bde9-ddbbd5cdce3c",
+       "label": "A",
+       "content": "methylbenzene reacts with hydrogen chloride and destroys it",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "63d5c626-085e-5fd9-93f3-f9d1257088f3",
+       "label": "B",
+       "content": "hydrogen chloride does not dissolve in methylbenzene",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ef198620-3f33-5df2-80af-5cf3f4ae23bb",
+       "label": "C",
+       "content": "hydrogen chloride does not ionise in methylbenzene, so no hydrogen ions are present",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "3bb877b3-8a6b-5eca-941a-ce5a11d7ee42",
+       "label": "D",
+       "content": "methylbenzene is an alkali that neutralises the acid",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "034c0c43-3f0d-52fd-9083-e1eb9c3023ad",
+     "key": "chem-ha-09",
+     "stem": "Which of the following reactions will NOT take place?",
+     "image_url": null,
+     "explanation": "A halogen displaces a less reactive halogen from its salts. Iodine is less reactive than bromine, so it cannot displace bromine from potassium bromide.\n\n**Why the other options are wrong**\n\n- Cl₂ + 2KBr → 2KCl + Br₂: Chlorine is more reactive than bromine, so it displaces bromine.\n- Cl₂ + 2KI → 2KCl + I₂: Chlorine is more reactive than iodine, so it displaces iodine.\n- Br₂ + 2KI → 2KBr + I₂: Bromine is more reactive than iodine, so it displaces iodine.",
+     "position": 4,
+     "options": [
+      {
+       "id": "214ab716-c050-5fe9-9c2c-5bc2f322ea43",
+       "label": "A",
+       "content": "Cl₂ + 2KBr → 2KCl + Br₂",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "38fd4436-ba37-5bd4-8bc6-883dd5ae6f18",
+       "label": "B",
+       "content": "Cl₂ + 2KI → 2KCl + I₂",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "58aa0c25-ee64-5451-bde9-3f28152d7801",
+       "label": "C",
+       "content": "Br₂ + 2KI → 2KBr + I₂",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "49454f8f-d774-58e4-a280-307a073f60bc",
+       "label": "D",
+       "content": "I₂ + 2KBr → 2KI + Br₂",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "5bcda442-13ed-569b-b9ed-afd22f638ebb",
+     "key": "chem-ha-10",
+     "stem": "What volume of chlorine at s.t.p. is produced when 8.7 g of manganese(IV) oxide reacts completely with excess concentrated hydrochloric acid? MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ (MnO₂ = 87)",
+     "image_url": null,
+     "explanation": "Moles MnO₂ $= \\dfrac{8.7}{87} = 0.1$; ratio MnO₂ : Cl₂ $= 1 : 1$, so 0.1 mol Cl₂; volume $= 0.1 \\times 22.4 = 2.24$ dm³\n\n**Why the other options are wrong**\n\n- 8.96 dm³: You used the 4 from 4HCl; 1 mol MnO₂ gives 1 mol Cl₂.\n- 4.48 dm³: You used the 2 from 2H₂O; 1 mol MnO₂ gives 1 mol Cl₂.\n- 0.1 dm³: That is the number of moles of chlorine, not its volume.",
+     "position": 5,
+     "options": [
+      {
+       "id": "3a25fe75-f1f0-5a8e-adc4-7b1a120c27bb",
+       "label": "A",
+       "content": "0.1 dm³",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0b7db29d-c688-50c7-8863-49ad08fe052a",
+       "label": "B",
+       "content": "2.24 dm³",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "1e9f7097-55f3-50f9-b7ac-b96036b51a2d",
+       "label": "C",
+       "content": "4.48 dm³",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "3d9ca08f-f4e3-5c37-bdbb-d4a5a0ee16b1",
+       "label": "D",
+       "content": "8.96 dm³",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "54156f6d-64bd-5a5f-9597-a506273c7948",
+   "topic": "Empirical and Molecular Formulas",
+   "title": "Empirical and Molecular Formulas: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on empirical and molecular formulas, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 204,
+   "questions": [
+    {
+     "id": "7cc8fff5-deb3-5f92-b497-6d20c514987c",
+     "key": "chem-ef-06",
+     "stem": "An oxide of sulphur contains 40% sulphur by mass. What is its empirical formula? (S = 32, O = 16)",
+     "image_url": null,
+     "explanation": "S: $\\dfrac{40}{32} = 1.25$; O: $\\dfrac{60}{16} = 3.75$. Divide by 1.25: S = 1, O = 3, so the empirical formula is SO₃.\n\n**Why the other options are wrong**\n\n- SO₂: SO₂ contains 50% sulphur by mass.\n- SO: That would need equal numbers of moles; here O is three times S.\n- S₂O₃: The mole ratio is 1 : 3, not 2 : 3.",
+     "position": 1,
+     "options": [
+      {
+       "id": "f8292133-b32b-56de-8553-6e1fcca2c71a",
+       "label": "A",
+       "content": "SO₃",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "40c3bc12-a1f1-5035-850b-5516b36816d8",
+       "label": "B",
+       "content": "SO₂",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fad346cf-0d90-5734-b97f-802b1f985096",
+       "label": "C",
+       "content": "SO",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a920110d-dc5e-5714-97e0-a5ae34257530",
+       "label": "D",
+       "content": "S₂O₃",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bf32592c-9abf-51de-9328-e4690cfbef6b",
+     "key": "chem-ef-07",
+     "stem": "What is the percentage by mass of water in copper(II) sulphate crystals, CuSO₄·5H₂O? (CuSO₄·5H₂O = 250, H₂O = 18)",
+     "image_url": null,
+     "explanation": "Mass of water $= 5 \\times 18 = 90$; percentage $= \\dfrac{90}{250} \\times 100 = 36\\%$\n\n**Why the other options are wrong**\n\n- 7.2%: You counted only one molecule of water; there are five.\n- 56.25%: You divided by the mass of anhydrous CuSO₄ (160) instead of the crystals (250).\n- 64%: That is the percentage of anhydrous CuSO₄, not of water.",
+     "position": 2,
+     "options": [
+      {
+       "id": "7863aa80-fdc8-527f-b6fc-c01fde70e1cc",
+       "label": "A",
+       "content": "7.2%",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "5ef0ab3d-aba4-5226-a2e5-59994d689239",
+       "label": "B",
+       "content": "36%",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "e2aa464e-bbcb-54c0-8263-130409aa60a4",
+       "label": "C",
+       "content": "56.25%",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "cb3617c1-fcbd-5625-ab7b-2737aeb2b45f",
+       "label": "D",
+       "content": "64%",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "68ffe56c-8aa7-5995-ab37-4fce096c7041",
+     "key": "chem-ef-08",
+     "stem": "A compound has the empirical formula CH₂O and a relative molecular mass of 180. What is its molecular formula? (C = 12, H = 1, O = 16)",
+     "image_url": null,
+     "explanation": "Mᵣ of CH₂O $= 12 + 2 + 16 = 30$; $n = \\dfrac{180}{30} = 6$, so the molecular formula is (CH₂O)₆ = C₆H₁₂O₆, glucose.\n\n**Why the other options are wrong**\n\n- C₃H₆O₃: That has Mᵣ = 90, half of 180.\n- C₂H₄O₂: That has Mᵣ = 60.\n- C₁₂H₂₂O₁₁: That is sucrose (Mᵣ = 342), and it is not a multiple of CH₂O.",
+     "position": 3,
+     "options": [
+      {
+       "id": "2d3279f5-4d97-5d5d-a68f-8bdca896fa27",
+       "label": "A",
+       "content": "C₃H₆O₃",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "e9d00af1-9378-5a70-ad81-0b5871c3ac28",
+       "label": "B",
+       "content": "C₆H₁₂O₆",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "fe3bc4db-6d02-5541-ac1b-efb3eaa4d634",
+       "label": "C",
+       "content": "C₂H₄O₂",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a5924a87-857f-5d66-98ef-6e42547950c5",
+       "label": "D",
+       "content": "C₁₂H₂₂O₁₁",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a67b4efc-dffb-5801-b906-49918a1fadc1",
+     "key": "chem-ef-09",
+     "stem": "2.4 g of magnesium burns in air to give 4.0 g of magnesium oxide. What is the empirical formula of the oxide? (Mg = 24, O = 16)",
+     "image_url": null,
+     "explanation": "Mass of oxygen $= 4.0 - 2.4 = 1.6$ g. Mg: $\\dfrac{2.4}{24} = 0.1$ mol; O: $\\dfrac{1.6}{16} = 0.1$ mol. Ratio 1 : 1, so MgO.\n\n**Why the other options are wrong**\n\n- Mg₂O: You divided the mass of oxygen by 32, the mass of an O₂ molecule; use the atomic mass, 16.\n- MgO₂: That would need 0.2 mol (3.2 g) of oxygen, not 1.6 g.\n- Mg₂O₃: A 2 : 3 ratio would need 2.4 g of oxygen, not 1.6 g.",
+     "position": 4,
+     "options": [
+      {
+       "id": "4cea5424-18f6-5397-af3e-37be7774bf0f",
+       "label": "A",
+       "content": "Mg₂O",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "55ed52f9-3abc-5dbb-98e4-e3dbbf01f721",
+       "label": "B",
+       "content": "MgO₂",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "36966435-9857-543f-ae7f-5f20ae64e3fc",
+       "label": "C",
+       "content": "MgO",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "6cf174eb-3717-5b27-89c5-5c0da487e9c4",
+       "label": "D",
+       "content": "Mg₂O₃",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "fc1c7019-3acc-52c8-9c7f-0c8d236eb90a",
+     "key": "chem-ef-10",
+     "stem": "24.6 g of hydrated magnesium sulphate, MgSO₄·xH₂O, loses 12.6 g of water when heated to constant mass. What is the value of x? (MgSO₄ = 120, H₂O = 18)",
+     "image_url": null,
+     "explanation": "Mass of MgSO₄ $= 24.6 - 12.6 = 12.0$ g $= \\dfrac{12.0}{120} = 0.1$ mol; water $= \\dfrac{12.6}{18} = 0.7$ mol; $x = \\dfrac{0.7}{0.1} = 7$\n\n**Why the other options are wrong**\n\n- 0.7: That is the number of moles of water; divide it by the moles of MgSO₄ (0.1).\n- 12.6: That is the mass of water lost, not the number of water molecules.\n- 3.5: You used 36 as the molar mass of water.",
+     "position": 5,
+     "options": [
+      {
+       "id": "b054b607-4e86-5bdc-b1a3-31fa6445286e",
+       "label": "A",
+       "content": "0.7",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "08e1f951-6054-534e-811b-572c1ed9bc77",
+       "label": "B",
+       "content": "3.5",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "61d4c3a7-5b91-56b6-976b-fd8ed014f70e",
+       "label": "C",
+       "content": "7",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "25523154-acb1-5b6f-ad12-97ba328f6a24",
+       "label": "D",
+       "content": "12.6",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08fe4cf7-4a1d-5fe3-9d80-4b4c7f36a7b3",
+   "topic": "Aluminium and Group III Metals",
+   "title": "Aluminium and Group III Metals: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on aluminium and group iii metals, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 205,
+   "questions": [
+    {
+     "id": "874416c5-e1c0-5dc8-a521-768f163eb787",
+     "key": "chem-al-06",
+     "stem": "Before electrolysis, bauxite is purified by dissolving it in",
+     "image_url": null,
+     "explanation": "Aluminium oxide is amphoteric, so it dissolves in sodium hydroxide solution; the basic iron(III) oxide does not and is filtered off. Pure aluminium oxide is then recovered.\n\n**Why the other options are wrong**\n\n- dilute hydrochloric acid, in which only aluminium oxide dissolves: Iron(III) oxide, the main impurity, also dissolves in acid.\n- water, in which aluminium oxide dissolves: Aluminium oxide is insoluble in water.\n- molten cryolite, in which the impurities dissolve: Cryolite is the solvent for the electrolysis stage, after purification.",
+     "position": 1,
+     "options": [
+      {
+       "id": "cbece523-d898-5136-91cd-5e6a2ba79de4",
+       "label": "A",
+       "content": "dilute hydrochloric acid, in which only aluminium oxide dissolves",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8f982e3b-3646-5afc-be01-917a145cfa32",
+       "label": "B",
+       "content": "water, in which aluminium oxide dissolves",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "55037fb4-aaea-5c1c-a169-c1ed2968a801",
+       "label": "C",
+       "content": "molten cryolite, in which the impurities dissolve",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c2343966-5485-5485-901a-c31eb0ca2532",
+       "label": "D",
+       "content": "sodium hydroxide solution, in which the amphoteric aluminium oxide dissolves",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "9b5cb1fb-945d-5e40-a82d-c90d8b7c0178",
+     "key": "chem-al-07",
+     "stem": "In the electrolytic extraction of aluminium, the carbon anodes must be replaced from time to time because",
+     "image_url": null,
+     "explanation": "Oxide ions are discharged at the anode: 2O²⁻ → O₂ + 4e⁻. At about 950 °C the oxygen reacts with the carbon anodes to form carbon(IV) oxide, so they wear away.\n\n**Why the other options are wrong**\n\n- aluminium is deposited on them: Aluminium is deposited at the cathode.\n- they dissolve in the molten cryolite: Carbon does not dissolve in cryolite.\n- they are reduced by the aluminium: The anodes are oxidised, not reduced.",
+     "position": 2,
+     "options": [
+      {
+       "id": "eeffb473-a28a-5df2-ba1b-6e267a083ae5",
+       "label": "A",
+       "content": "the oxygen formed at them burns them away as carbon(IV) oxide",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "9d1249d5-f59c-5430-8b1a-c814487160f0",
+       "label": "B",
+       "content": "aluminium is deposited on them",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ed5eea27-1a5d-516f-a765-facb3729882c",
+       "label": "C",
+       "content": "they dissolve in the molten cryolite",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "d4c76423-c164-5533-80d8-091fcd734beb",
+       "label": "D",
+       "content": "they are reduced by the aluminium",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "169d1d6d-8648-510f-8c87-7b7631a48fed",
+     "key": "chem-al-08",
+     "stem": "Aluminium is used for overhead electric cables mainly because it",
+     "image_url": null,
+     "explanation": "Aluminium is a good conductor and much lighter than copper, so the cables need fewer supporting pylons. Its oxide layer also protects it from corrosion.\n\n**Why the other options are wrong**\n\n- is the best conductor of electricity of all metals: Silver and copper conduct better; aluminium is chosen for its lightness.\n- has a high density, which makes the cables strong: Aluminium has a low density.\n- does not conduct heat: Aluminium is a good conductor of heat.",
+     "position": 3,
+     "options": [
+      {
+       "id": "b39a6b2c-6762-5a3d-9bb9-47844695c803",
+       "label": "A",
+       "content": "is the best conductor of electricity of all metals",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1c2d656a-bc16-572b-91ac-7e97d3eaf67c",
+       "label": "B",
+       "content": "conducts electricity well and has a low density",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "edcf7f37-2e67-5956-9a19-8abf7edd7b2d",
+       "label": "C",
+       "content": "has a high density, which makes the cables strong",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5eea0f77-4b8e-58e0-b002-240a79907aec",
+       "label": "D",
+       "content": "does not conduct heat",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7c339d66-6ed3-5f98-b40e-7dfccc5d5546",
+     "key": "chem-al-09",
+     "stem": "What mass of aluminium can be obtained from 102 kg of pure aluminium oxide, Al₂O₃? (Al = 27, O = 16)",
+     "image_url": null,
+     "explanation": "Mᵣ of Al₂O₃ $= 2(27) + 3(16) = 102$. Mass of Al $= \\dfrac{54}{102} \\times 102 = 54$ kg\n\n**Why the other options are wrong**\n\n- 27 kg: You took one aluminium atom per formula unit; Al₂O₃ has two.\n- 48 kg: That is the mass of oxygen in the oxide.\n- 108 kg: You counted four aluminium atoms; Al₂O₃ has two.",
+     "position": 4,
+     "options": [
+      {
+       "id": "f7eb173d-a572-5848-9b33-7961d8394aac",
+       "label": "A",
+       "content": "27 kg",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "75bbf4bc-96c0-5710-8127-3b795afcc3fc",
+       "label": "B",
+       "content": "48 kg",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "eb0ba011-5eeb-5600-84db-2a9c45804e16",
+       "label": "C",
+       "content": "54 kg",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "e552ffb9-dd92-5530-b3f1-2669e60b4a4b",
+       "label": "D",
+       "content": "108 kg",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "e952010a-64df-509b-a2bc-57983f8f21fe",
+     "key": "chem-al-10",
+     "stem": "Alum, K₂SO₄·Al₂(SO₄)₃·24H₂O, is used in water treatment to",
+     "image_url": null,
+     "explanation": "Alum causes coagulation: the aluminium ions make suspended clay particles clump into larger flocs that settle and can be filtered off. Alum is a double salt.\n\n**Why the other options are wrong**\n\n- kill bacteria in the water: Germs are killed by chlorination, not by alum.\n- remove permanent hardness: Alum does not remove calcium or magnesium sulphates.\n- make the water slightly alkaline: Alum is acidic in solution.",
+     "position": 5,
+     "options": [
+      {
+       "id": "2a928de5-bc60-5569-9c3a-9266766cb5ce",
+       "label": "A",
+       "content": "kill bacteria in the water",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3a4397b9-ad12-5ef1-aa52-ba5107a2b367",
+       "label": "B",
+       "content": "remove permanent hardness",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "bc4201c5-edde-5640-8531-23fac0744d4a",
+       "label": "C",
+       "content": "make fine suspended particles clump together and settle",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "ed1b90c4-1a9d-5389-8928-4a29ea1ddc73",
+       "label": "D",
+       "content": "make the water slightly alkaline",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "58fbe7c1-da6e-5a51-bb7f-659d8320171d",
+   "topic": "Salts and Their Preparation",
+   "title": "Salts and Their Preparation: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on salts and their preparation, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 206,
+   "questions": [
+    {
+     "id": "28e4e07e-fb5e-5dd4-9779-0a206af97959",
+     "key": "chem-sa-06",
+     "stem": "Which of the following salts is insoluble in water?",
+     "image_url": null,
+     "explanation": "Most sulphates are soluble, but barium, lead(II) and calcium sulphates are not. Barium sulphate is made by precipitation.\n\n**Why the other options are wrong**\n\n- Sodium carbonate: All sodium salts are soluble.\n- Potassium nitrate: All potassium salts and all nitrates are soluble.\n- Ammonium chloride: All ammonium salts are soluble.",
+     "position": 1,
+     "options": [
+      {
+       "id": "aef22c80-f486-5c88-a4ce-c1b5d8cbeb6b",
+       "label": "A",
+       "content": "Sodium carbonate",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6c3a085f-dd10-5e63-bd32-904496332ef9",
+       "label": "B",
+       "content": "Potassium nitrate",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0c13222d-66e3-5a0c-92d9-df6072bbaa73",
+       "label": "C",
+       "content": "Ammonium chloride",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "63b32bfd-e186-59c7-a9f2-4e645fc95c67",
+       "label": "D",
+       "content": "Barium sulphate",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "9661b946-93a3-580c-b188-0eb3e7c36b53",
+     "key": "chem-sa-07",
+     "stem": "Washing soda crystals, Na₂CO₃·10H₂O, left in the open lose some of their water of crystallisation and become a white powder. This is",
+     "image_url": null,
+     "explanation": "An efflorescent substance gives up its water of crystallisation to the air, so the crystals crumble into powder.\n\n**Why the other options are wrong**\n\n- deliquescence: A deliquescent substance absorbs water from the air and dissolves in it.\n- hygroscopy: A hygroscopic substance absorbs water from the air without dissolving.\n- sublimation: Sublimation is a direct change from solid to gas.",
+     "position": 2,
+     "options": [
+      {
+       "id": "5bc8573b-7806-50c1-b486-b4916797f511",
+       "label": "A",
+       "content": "efflorescence",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "930878b8-744b-5837-9f83-c3c2f3ba5b42",
+       "label": "B",
+       "content": "deliquescence",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "27caf67a-36da-5f3e-a665-95f0b35a3686",
+       "label": "C",
+       "content": "hygroscopy",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "e9a660b9-8fec-5fdc-a54c-6bceb533a5bc",
+       "label": "D",
+       "content": "sublimation",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "734efd8d-5c84-5768-a370-ea9f4f37a040",
+     "key": "chem-sa-08",
+     "stem": "Which pair of solutions gives a white precipitate of silver chloride when mixed?",
+     "image_url": null,
+     "explanation": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s). An insoluble salt is made by mixing a solution containing its cation with one containing its anion.\n\n**Why the other options are wrong**\n\n- Silver nitrate and sodium nitrate: There are no chloride ions to form silver chloride.\n- Sodium chloride and potassium nitrate: There are no silver ions to form silver chloride.\n- Silver nitrate and potassium nitrate: Neither solution contains chloride ions.",
+     "position": 3,
+     "options": [
+      {
+       "id": "d20ffc2b-f2ff-55d5-a57c-afe2b0d59d6f",
+       "label": "A",
+       "content": "Silver nitrate and sodium nitrate",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3332802a-758d-584a-9db4-09d18bdf40c2",
+       "label": "B",
+       "content": "Silver nitrate and sodium chloride",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "03593d1e-4b67-5338-b3d9-927468b07df1",
+       "label": "C",
+       "content": "Sodium chloride and potassium nitrate",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "ed41a217-1c78-571d-a866-c7a0199afb8f",
+       "label": "D",
+       "content": "Silver nitrate and potassium nitrate",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4292d4b8-b85b-5f16-921a-5bd67a04c437",
+     "key": "chem-sa-09",
+     "stem": "Zinc sulphate crystals are made from excess zinc and dilute sulphuric acid. After the excess zinc is filtered off, the filtrate should be",
+     "image_url": null,
+     "explanation": "Concentrating the solution to its crystallisation point and then cooling it gives crystals of ZnSO₄·7H₂O, which are dried between filter papers.\n\n**Why the other options are wrong**\n\n- evaporated to dryness: That drives off the water of crystallisation and gives a powder, not crystals.\n- filtered a second time: The excess zinc has already been removed.\n- mixed with more dilute sulphuric acid: Extra acid would contaminate the salt.",
+     "position": 4,
+     "options": [
+      {
+       "id": "c2c5d0f1-d2d4-56a7-aff0-dffdb03e9aaf",
+       "label": "A",
+       "content": "evaporated to dryness",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b865ffc8-675a-5ea8-a42f-4097b094e248",
+       "label": "B",
+       "content": "filtered a second time",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "db876ec5-15cb-5930-b366-1d7db51a40e2",
+       "label": "C",
+       "content": "heated to concentrate it, then left to cool so that crystals form",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "c3e4846c-f137-53d9-8441-80ca310af61c",
+       "label": "D",
+       "content": "mixed with more dilute sulphuric acid",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "00c6268b-444e-538b-b6c1-c3783eeb1b28",
+     "key": "chem-sa-10",
+     "stem": "What mass of sodium chloride is formed when 20 g of sodium hydroxide is completely neutralised by hydrochloric acid? NaOH + HCl → NaCl + H₂O (NaOH = 40, NaCl = 58.5)",
+     "image_url": null,
+     "explanation": "Moles NaOH $= \\dfrac{20}{40} = 0.5$; ratio 1 : 1, so 0.5 mol NaCl; mass $= 0.5 \\times 58.5 = 29.25$ g\n\n**Why the other options are wrong**\n\n- 58.5 g: You assumed 1 mol of NaOH; 20 g is only 0.5 mol.\n- 0.5 g: That is the number of moles of sodium chloride, not its mass.\n- 20 g: The mass of salt is not equal to the mass of NaOH; work through moles.",
+     "position": 5,
+     "options": [
+      {
+       "id": "f963e8ed-0045-56be-9fc2-1277d8f1ebf9",
+       "label": "A",
+       "content": "0.5 g",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f2119518-30b9-58a7-adac-31b2f02a4093",
+       "label": "B",
+       "content": "20 g",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "e96eabcf-1f65-57df-ab1b-63944eeb628a",
+       "label": "C",
+       "content": "29.25 g",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "d34ad2de-d27d-5263-b12e-5675752c60af",
+       "label": "D",
+       "content": "58.5 g",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "be42e41a-8a5b-5630-807a-3ec8646889a4",
+   "topic": "Acid-Base Titration",
+   "title": "Acid-Base Titration: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on acid-base titration, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 207,
+   "questions": [
+    {
+     "id": "7f4cbef9-b2c4-56bb-8c17-387ae23b631f",
+     "key": "chem-ti-06",
+     "stem": "What volume of 0.20 mol/dm³ sodium hydroxide solution exactly neutralises 25.0 cm³ of 0.10 mol/dm³ sulphuric acid? H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+     "image_url": null,
+     "explanation": "Moles H₂SO₄ $= 0.10 \\times \\dfrac{25.0}{1000} = 0.0025$; moles NaOH $= 2 \\times 0.0025 = 0.005$; volume $= \\dfrac{0.005}{0.20} = 0.025$ dm³ $= 25.0$ cm³\n\n**Why the other options are wrong**\n\n- 12.5 cm³: You used a 1 : 1 ratio; 1 mol H₂SO₄ needs 2 mol NaOH.\n- 50 cm³: You used 0.10 mol/dm³ as the concentration of the sodium hydroxide.\n- 6.25 cm³: You divided by 2 instead of multiplying by 2.",
+     "position": 1,
+     "options": [
+      {
+       "id": "05337a08-76fb-582d-9846-93e4076dbdfb",
+       "label": "A",
+       "content": "6.25 cm³",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f9800ad1-b413-58e5-bb36-f62f5b28664d",
+       "label": "B",
+       "content": "12.5 cm³",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0fbe5b47-1cb3-51fe-8073-2c5a7ef8b536",
+       "label": "C",
+       "content": "25 cm³",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "553d6362-eda8-5667-86ef-611b2f0787f6",
+       "label": "D",
+       "content": "50 cm³",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "0a700885-894f-56c1-aba6-28a0a27df13f",
+     "key": "chem-ti-07",
+     "stem": "Before a burette is filled with the acid for a titration, it should be rinsed with",
+     "image_url": null,
+     "explanation": "Rinsing with the acid removes any water or other liquid, so the acid's concentration is not changed. The pipette is likewise rinsed with the solution it will measure.\n\n**Why the other options are wrong**\n\n- distilled water only: Water left in the burette would dilute the acid.\n- the alkali to be used in the titration: Alkali left in the burette would react with the acid.\n- ethanol: Ethanol would contaminate the acid.",
+     "position": 2,
+     "options": [
+      {
+       "id": "d2b083a7-d5c4-569d-af4b-80b75167b84f",
+       "label": "A",
+       "content": "distilled water only",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "29683d2b-d35c-5f2f-9ef3-b8f43cf98206",
+       "label": "B",
+       "content": "the alkali to be used in the titration",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ab0315b0-2ad9-58ba-8b31-6343a82a486e",
+       "label": "C",
+       "content": "ethanol",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "770e291c-3893-5059-9416-70f03aba6578",
+       "label": "D",
+       "content": "a little of the acid it is going to hold",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "8aa7271c-e72b-543c-a3f7-ea305832e067",
+     "key": "chem-ti-08",
+     "stem": "The end point of a titration is",
+     "image_url": null,
+     "explanation": "At the end point the indicator changes colour, showing that the acid and alkali have exactly reacted. Add the solution drop by drop near the end point.\n\n**Why the other options are wrong**\n\n- the point at which all the acid in the burette has run out: The burette is not emptied; you stop at the colour change.\n- the first reading on the burette: That is the initial reading.\n- the volume of solution delivered by the pipette: That is the aliquot, usually 25.0 cm³.",
+     "position": 3,
+     "options": [
+      {
+       "id": "e883814a-8e8b-5299-a497-67782f040884",
+       "label": "A",
+       "content": "the point at which the indicator just changes colour",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "55a49f45-bd60-590f-bcbd-f500b524306f",
+       "label": "B",
+       "content": "the point at which all the acid in the burette has run out",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "7cacf866-3b08-5290-8fde-6f5f8f4177a0",
+       "label": "C",
+       "content": "the first reading on the burette",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "8eeb7fc1-ec7f-588f-822e-a586decaf989",
+       "label": "D",
+       "content": "the volume of solution delivered by the pipette",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a5fa5549-c635-5785-a7e2-1c8719ef505c",
+     "key": "chem-ti-09",
+     "stem": "What mass of sodium hydroxide is dissolved in 250 cm³ of a 0.20 mol/dm³ solution? (NaOH = 40)",
+     "image_url": null,
+     "explanation": "Moles $= 0.20 \\times \\dfrac{250}{1000} = 0.05$; mass $= 0.05 \\times 40 = 2.0$ g\n\n**Why the other options are wrong**\n\n- 8 g: That is the mass in 1 dm³; the volume is only 250 cm³ (0.25 dm³).\n- 2000 g: You used 250 instead of 0.25 dm³.\n- 0.05 g: That is the number of moles, not the mass.",
+     "position": 4,
+     "options": [
+      {
+       "id": "1ae3acf4-bcc6-5d82-b812-2adc9055c076",
+       "label": "A",
+       "content": "0.05 g",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8d11f0d9-ab0b-53da-8f5b-302b51064f34",
+       "label": "B",
+       "content": "2 g",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "6386e6bc-aa56-5d6d-b481-efe559ed6718",
+       "label": "C",
+       "content": "8 g",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "07441593-690e-5128-a7c5-33977b2c7392",
+       "label": "D",
+       "content": "2000 g",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "30124e95-13c5-5f74-a40e-be7ebdc3a223",
+     "key": "chem-ti-10",
+     "stem": "Which indicator is most suitable for titrating ammonia solution with dilute hydrochloric acid?",
+     "image_url": null,
+     "explanation": "For a strong acid and a weak base the solution at the end point is slightly acidic, and methyl orange changes colour in that range (about pH 3 to 4.5).\n\n**Why the other options are wrong**\n\n- Phenolphthalein: Phenolphthalein suits a weak acid with a strong alkali, not a weak alkali with a strong acid.\n- Litmus: Litmus changes colour gradually, so the end point is not sharp.\n- Universal indicator: Universal indicator shows a range of colours, not one sharp change.",
+     "position": 5,
+     "options": [
+      {
+       "id": "d77cf08e-51bc-5ee2-84b8-508ca170edb0",
+       "label": "A",
+       "content": "Phenolphthalein",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3ae82c3a-ae87-568d-8ec5-ce8dde0e2b17",
+       "label": "B",
+       "content": "Methyl orange",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "671c4faf-6daa-598c-8f52-3780c456532a",
+       "label": "C",
+       "content": "Litmus",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "ad91de63-88d9-5b9a-ae1d-bf3fee26854d",
+       "label": "D",
+       "content": "Universal indicator",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9275269c-68c0-51ed-b6a3-c7ee13c06100",
+   "topic": "Electrochemical Cells",
+   "title": "Electrochemical Cells: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on electrochemical cells, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 208,
+   "questions": [
+    {
+     "id": "d164a6bc-4924-58d5-95e2-23468c6a61df",
+     "key": "chem-ce-06",
+     "stem": "E° for Mg²⁺/Mg is −2.37 V and for Cu²⁺/Cu is +0.34 V. What is the e.m.f. of a cell made from the two half-cells?",
+     "image_url": null,
+     "explanation": "E°cell $= E°_{\\text{Cu}} - E°_{\\text{Mg}} = +0.34 - (-2.37) = 2.71$ V\n\n**Why the other options are wrong**\n\n- 2.03 V: You subtracted 0.34 from 2.37; the cell e.m.f. is the difference of the signed values.\n- −2.71 V: E°cell = E°(positive electrode) − E°(negative electrode) is positive for a working cell.\n- −2.03 V: You added the two electrode potentials.",
+     "position": 1,
+     "options": [
+      {
+       "id": "1806650f-1e22-54a4-abe7-cc13de0ce222",
+       "label": "A",
+       "content": "−2.71 V",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "681e6133-b680-5894-8a96-d779386e062a",
+       "label": "B",
+       "content": "−2.03 V",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "871e0c16-cc98-584a-8b4a-1804addd42eb",
+       "label": "C",
+       "content": "2.03 V",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "dc250b9f-a78a-5914-82b9-90e4280fc7a8",
+       "label": "D",
+       "content": "2.71 V",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "31570b63-a3ea-52dd-9a01-8f49a695db87",
+     "key": "chem-ce-07",
+     "stem": "In a cell made from zinc and copper half-cells, oxidation takes place at",
+     "image_url": null,
+     "explanation": "Zinc is more reactive, so it loses electrons: Zn → Zn²⁺ + 2e⁻ (oxidation). The electrons make zinc the negative pole; Cu²⁺ ions gain them at the copper electrode.\n\n**Why the other options are wrong**\n\n- the copper electrode, which is the negative pole: Copper is the positive pole, where reduction takes place.\n- the zinc electrode, which is the positive pole: Zinc loses electrons, so it is the negative pole.\n- the copper electrode, which is the positive pole: Reduction, not oxidation, takes place at the copper electrode.",
+     "position": 2,
+     "options": [
+      {
+       "id": "5a06cfab-8ccb-584f-b11b-56875f44a1f4",
+       "label": "A",
+       "content": "the copper electrode, which is the negative pole",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b8e37b49-c4bb-53ed-8ab3-81925fbf30d2",
+       "label": "B",
+       "content": "the zinc electrode, which is the positive pole",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fad6bfb7-00c8-5067-9373-e2136fe5bf0b",
+       "label": "C",
+       "content": "the zinc electrode, which is the negative pole",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "d7cf14ef-e377-5d3d-8c23-a872d8a689cf",
+       "label": "D",
+       "content": "the copper electrode, which is the positive pole",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "9f86a2d5-41cd-5172-98b9-e50d28eb57ed",
+     "key": "chem-ce-08",
+     "stem": "Underground iron pipes are given sacrificial protection by",
+     "image_url": null,
+     "explanation": "Magnesium is more reactive than iron, so it corrodes instead of the iron. The magnesium blocks are replaced when they have worn away.\n\n**Why the other options are wrong**\n\n- connecting blocks of copper to them: Copper is less reactive than iron, so the iron would corrode faster.\n- painting them: Painting is barrier protection, not sacrificial protection.\n- connecting them to the positive terminal of a d.c. supply: That makes the iron an anode, so it corrodes faster.",
+     "position": 3,
+     "options": [
+      {
+       "id": "48564921-fa07-549d-8f36-3d966a45cb0e",
+       "label": "A",
+       "content": "connecting blocks of copper to them",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1bb4325d-2f02-5f9d-8241-411f056b3a9c",
+       "label": "B",
+       "content": "painting them",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "89348cb9-0a16-5a2f-b1eb-1f0f8903a3e5",
+       "label": "C",
+       "content": "connecting them to the positive terminal of a d.c. supply",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "64e6d8f9-7c06-540c-a361-0c0167ba0c74",
+       "label": "D",
+       "content": "connecting blocks of magnesium to them",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "5062bdf0-0d36-5f7c-b381-b699138893e1",
+     "key": "chem-ce-09",
+     "stem": "For iron to rust, it must be in contact with",
+     "image_url": null,
+     "explanation": "Rust is hydrated iron(III) oxide, Fe₂O₃·xH₂O. Both water and oxygen are needed; salt speeds up rusting.\n\n**Why the other options are wrong**\n\n- water only: Iron in boiled water under a layer of oil, with no oxygen, does not rust.\n- oxygen only: Iron in dry air, with no water, does not rust.\n- carbon(IV) oxide only: Carbon(IV) oxide alone does not make iron rust.",
+     "position": 4,
+     "options": [
+      {
+       "id": "7286397e-1536-59a0-85b2-1b7a99ce3878",
+       "label": "A",
+       "content": "both water and oxygen",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "c5ea15de-84f8-50e6-a9df-a10a96646b6e",
+       "label": "B",
+       "content": "water only",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "21b7c1c8-045f-5eee-9ce9-b067364e8ef1",
+       "label": "C",
+       "content": "oxygen only",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "d5288247-fe72-56fb-b763-fb0642dbcf1b",
+       "label": "D",
+       "content": "carbon(IV) oxide only",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "02b85c11-9c95-5abd-b6b5-bfbac8a0f3fb",
+     "key": "chem-ce-10",
+     "stem": "The lead-acid accumulator used in cars differs from the dry Leclanché cell because it",
+     "image_url": null,
+     "explanation": "The accumulator is a secondary cell: its reactions can be reversed by recharging. The dry cell is a primary cell and is thrown away when used up.\n\n**Why the other options are wrong**\n\n- has no electrolyte: Its electrolyte is dilute sulphuric acid.\n- uses zinc as its negative electrode: Zinc is the negative electrode of the dry cell; the accumulator uses lead.\n- produces electricity without a chemical reaction: Every cell produces electricity from a chemical reaction.",
+     "position": 5,
+     "options": [
+      {
+       "id": "63206a46-4677-54c5-904e-6a99d06b5cdf",
+       "label": "A",
+       "content": "has no electrolyte",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0773492f-b0d7-5aee-a156-cee35d1d058c",
+       "label": "B",
+       "content": "can be recharged by passing a current through it in the opposite direction",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "1ea2d612-7d0d-59eb-9e90-0d1683939145",
+       "label": "C",
+       "content": "uses zinc as its negative electrode",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6e3e879d-fd24-5a6b-8527-6e94c06302f1",
+       "label": "D",
+       "content": "produces electricity without a chemical reaction",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adf470dd-681b-5f26-9b71-ad3c3d14fd41",
+   "topic": "Alkynes",
+   "title": "Alkynes: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on alkynes, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 209,
+   "questions": [
+    {
+     "id": "e23254f7-235b-59e9-988a-c1505702fc1c",
+     "key": "chem-ky-06",
+     "stem": "The general formula of the alkynes is",
+     "image_url": null,
+     "explanation": "Each alkyne has one C≡C triple bond, so it has four hydrogen atoms fewer than the alkane with the same number of carbons: ethyne is C₂H₂, propyne C₃H₄.\n\n**Why the other options are wrong**\n\n- CₙH₂ₙ₊₂: That is the general formula of the alkanes.\n- CₙH₂ₙ: That is the general formula of the alkenes.\n- CₙH₂ₙ₊₁OH: That is the general formula of the alkanols.",
+     "position": 1,
+     "options": [
+      {
+       "id": "4a62d9b2-89c7-52e5-83fd-4c6850892cb9",
+       "label": "A",
+       "content": "CₙH₂ₙ₊₂",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "a2927e3c-c288-5fd3-9690-2629bba9c58b",
+       "label": "B",
+       "content": "CₙH₂ₙ",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0743efcf-42d6-561f-97f7-854bea0a3761",
+       "label": "C",
+       "content": "CₙH₂ₙ₋₂",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "206f2c0a-f56c-55b9-a765-072f8fea71e8",
+       "label": "D",
+       "content": "CₙH₂ₙ₊₁OH",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "66babbbf-3271-524f-9980-860860e2ee16",
+     "key": "chem-ky-07",
+     "stem": "When ethyne is bubbled into bromine water, the bromine water",
+     "image_url": null,
+     "explanation": "Ethyne is unsaturated, so bromine adds across the C≡C bond and the orange colour disappears. This is a test for unsaturation.\n\n**Why the other options are wrong**\n\n- turns blue-black: Blue-black is the colour of starch with iodine.\n- stays orange, because ethyne is saturated: Ethyne is unsaturated; it has a triple bond.\n- gives a white precipitate: No precipitate forms; the addition product is colourless.",
+     "position": 2,
+     "options": [
+      {
+       "id": "95e3f2f3-ef91-54af-a24b-e2bc716d8198",
+       "label": "A",
+       "content": "turns blue-black",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6e030e04-31d4-5f50-800a-c3ffe5b84630",
+       "label": "B",
+       "content": "stays orange, because ethyne is saturated",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "90f8173b-5441-5d2a-85cc-fb2e02a20b0b",
+       "label": "C",
+       "content": "gives a white precipitate",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6d69cc41-1bea-534b-8615-85cfa735e741",
+       "label": "D",
+       "content": "is decolourised, because bromine adds across the triple bond",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a448e151-f8bb-57e4-8a5c-10d57569d994",
+     "key": "chem-ky-08",
+     "stem": "Ethyne burns in air with a very smoky flame because",
+     "image_url": null,
+     "explanation": "There is not enough oxygen in air to burn all the carbon, so unburnt carbon appears as soot. In pure oxygen ethyne burns completely with a very hot flame.\n\n**Why the other options are wrong**\n\n- it contains oxygen atoms: Ethyne, C₂H₂, contains no oxygen.\n- it is a saturated hydrocarbon: Ethyne is unsaturated.\n- it has a low percentage of carbon: Ethyne is about 92% carbon by mass, which is high.",
+     "position": 3,
+     "options": [
+      {
+       "id": "5398ce42-887e-5617-8667-81303aa83404",
+       "label": "A",
+       "content": "it has a high percentage of carbon, so combustion in air is incomplete",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "4cbf9534-570a-53f8-9ba4-536edcfa2cc4",
+       "label": "B",
+       "content": "it contains oxygen atoms",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "4043e395-e335-5d20-ba4b-39dd34988257",
+       "label": "C",
+       "content": "it is a saturated hydrocarbon",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "e84d65c4-b982-58ab-a707-5bb363d95e15",
+       "label": "D",
+       "content": "it has a low percentage of carbon",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "647c0f5f-b3fc-5677-98ac-040f84f3a760",
+     "key": "chem-ky-09",
+     "stem": "What volume of oxygen is needed to burn 20 cm³ of ethyne completely? 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O (all volumes at the same temperature and pressure)",
+     "image_url": null,
+     "explanation": "By Gay-Lussac's law, volumes react in the ratio of the coefficients: ethyne : oxygen $= 2 : 5$, so oxygen $= 20 \\times \\dfrac{5}{2} = 50$ cm³\n\n**Why the other options are wrong**\n\n- 100 cm³: You multiplied by 5 but did not divide by the 2 in 2C₂H₂.\n- 40 cm³: That is the volume of carbon(IV) oxide formed.\n- 8 cm³: You inverted the ratio: oxygen is 5/2 of the ethyne, not 2/5.",
+     "position": 4,
+     "options": [
+      {
+       "id": "9efcdbc8-1bd0-5c86-9b26-46796dc1d259",
+       "label": "A",
+       "content": "8 cm³",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "c195dfb7-ca26-5361-b1c7-af35ee786c7f",
+       "label": "B",
+       "content": "40 cm³",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "58c51867-be12-55e5-8c0f-fc9261bb67da",
+       "label": "C",
+       "content": "50 cm³",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "883c10ee-8520-51d9-9929-f468a81fc459",
+       "label": "D",
+       "content": "100 cm³",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "abdb702e-5950-5cc2-b8a9-e74dc7f06530",
+     "key": "chem-ky-10",
+     "stem": "One mole of ethyne reacts with one mole of hydrogen chloride. The product is",
+     "image_url": null,
+     "explanation": "HC≡CH + HCl → CH₂=CHCl. Chloroethene is the monomer that is polymerised to make PVC.\n\n**Why the other options are wrong**\n\n- 1,1-dichloroethane: That forms when a second mole of hydrogen chloride adds.\n- chloroethane: Chloroethane forms from ethene and hydrogen chloride.\n- ethene: Ethene forms when ethyne adds hydrogen, not hydrogen chloride.",
+     "position": 5,
+     "options": [
+      {
+       "id": "d23268b0-85c8-5a3a-a556-d46df1b9cf2f",
+       "label": "A",
+       "content": "1,1-dichloroethane",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "851137f6-cf30-589a-b334-9df5bf766732",
+       "label": "B",
+       "content": "chloroethene (vinyl chloride)",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "5d3d4d20-8fc5-5eb5-aafd-5965c95c2271",
+       "label": "C",
+       "content": "chloroethane",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "82e00b9e-76f3-5334-8d59-efecd4283ab8",
+       "label": "D",
+       "content": "ethene",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "version": "c710e83d9236"
+}
