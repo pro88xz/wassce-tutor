@@ -127,6 +127,16 @@ SETS = [
         "practice_set": 2,
     },
     {
+        # Practice set 3: the topics whose question pages already show in Google search.
+        "module": ROOT / "content/questions/mathematics/set11_p1.py",
+        "subject_slug": "mathematics",
+        "name": "maths_set11_p1",
+        "label": "Mathematics: practice set 3 for indices, bases, surds, sequences, quadratics, variation, bearings, elevation, graphs and construction",
+        "review": ROOT / "content/questions/mathematics/set11_p1.review.md",
+        "sort_from": 300,
+        "practice_set": 3,
+    },
+    {
         "module": ROOT / "content/questions/english-language/set1_p1.py",
         "subject_slug": "english-language",
         "name": "english_set1_p1",

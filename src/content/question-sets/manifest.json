@@ -182,6 +182,25 @@
   "questions": 30
  },
  {
+  "name": "maths_set11_p1",
+  "label": "Mathematics: practice set 3 for indices, bases, surds, sequences, quadratics, variation, bearings, elevation, graphs and construction",
+  "subject_slug": "mathematics",
+  "version": "110487a15f29",
+  "papers": [
+   "a37b9606-1ab2-5faf-b34d-1ff5ae83255b",
+   "15cf19e8-3688-53f3-acbb-65f88f7dc5c7",
+   "86c67fed-39b0-570e-ac1e-89206585465a",
+   "83f4635d-e004-549b-98c7-3fa17608ce4f",
+   "dba42643-6c22-57cd-bb2f-23601cb13242",
+   "824bc33c-1586-512d-883a-405fa317bd9e",
+   "a5026585-7691-534c-8911-0a86d1f2ca6b",
+   "3d4e572c-822e-5055-bb7a-edbe6642ab91",
+   "475c4d73-7406-5354-83ed-20d4663b8ddd",
+   "1d1c24b6-dcdf-5899-8438-6d65f17f53c8"
+  ],
+  "questions": 50
+ },
+ {
   "name": "english_set1_p1",
   "label": "English Language: set 1 (grammar)",
   "subject_slug": "english-language",

@@ -1,0 +1,2008 @@
+{
+ "name": "maths_set11_p1",
+ "label": "Mathematics: practice set 3 for indices, bases, surds, sequences, quadratics, variation, bearings, elevation, graphs and construction",
+ "subject_slug": "mathematics",
+ "papers": [
+  {
+   "id": "a37b9606-1ab2-5faf-b34d-1ff5ae83255b",
+   "topic": "Indices",
+   "title": "Indices: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on indices, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 300,
+   "questions": [
+    {
+     "id": "74dc536c-d02a-5d23-bf5f-be9e4b841f54",
+     "key": "maths-indices-11",
+     "stem": "Evaluate $\\left(\\dfrac{1}{27}\\right)^{-\\frac{2}{3}}$.",
+     "image_url": null,
+     "explanation": "A negative index means the reciprocal: $\\left(\\dfrac{1}{27}\\right)^{-\\frac{2}{3}} = 27^{\\frac{2}{3}}$.\n\n$27^{\\frac{2}{3}} = \\left(\\sqrt[3]{27}\\right)^{2} = 3^{2} = 9$\n\n**Why the other options are wrong**\n\n- $-9$: A negative index does not make the answer negative. It means take the reciprocal.\n- $\\dfrac{1}{9}$: You ignored the minus sign in the index. $\\left(\\dfrac{1}{27}\\right)^{-\\frac{2}{3}} = 27^{\\frac{2}{3}}$.\n- $18$: You multiplied 27 by $\\dfrac{2}{3}$. A fractional index means a root and a power, not a product.",
+     "position": 1,
+     "options": [
+      {
+       "id": "812b2434-e3bb-568d-b357-14b5f617841b",
+       "label": "A",
+       "content": "$-9$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "84644377-7931-58cb-8fec-bbed6ea85647",
+       "label": "B",
+       "content": "$\\dfrac{1}{9}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "c9b2fd5b-2a59-51aa-96b1-84d4e2488e40",
+       "label": "C",
+       "content": "$9$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "0d31339b-b25e-5616-a41b-bcc13ee15530",
+       "label": "D",
+       "content": "$18$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "681207e7-30b5-5883-a0e4-828ad19a13e5",
+     "key": "maths-indices-12",
+     "stem": "Solve $2^{x} \\times 4^{x+1} = 32$.",
+     "image_url": null,
+     "explanation": "Write everything as a power of 2: $4^{x+1} = 2^{2x+2}$ and $32 = 2^{5}$.\n\n$2^{x} \\times 2^{2x+2} = 2^{3x+2} = 2^{5}$, so $3x + 2 = 5$ and $x = 1$.\n\nCheck: $2^{1} \\times 4^{2} = 2 \\times 16 = 32$. ✓\n\n**Why the other options are wrong**\n\n- $x = \\dfrac{4}{3}$: You wrote $4^{x+1}$ as $2^{2x+1}$. Every term in the index doubles: $2^{2(x+1)} = 2^{2x+2}$.\n- $x = \\dfrac{3}{2}$: You wrote $4^{x+1}$ as $2^{x+2}$. Changing the base from 4 to 2 doubles the whole index.\n- $x = 2$: You added the indices $x + (x + 1) = 5$ without first writing 4 as $2^{2}$. Indices can be added only when the bases are the same.",
+     "position": 2,
+     "options": [
+      {
+       "id": "2314cb0f-2916-5f50-a1fc-9c2311f93a34",
+       "label": "A",
+       "content": "$x = 1$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "001141f1-36e0-5f24-9183-b6b948376123",
+       "label": "B",
+       "content": "$x = \\dfrac{4}{3}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "d7ba6693-5318-5a1a-b4a2-c57e381d92da",
+       "label": "C",
+       "content": "$x = \\dfrac{3}{2}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b29686c6-4998-5d1d-a997-e57345bbec7e",
+       "label": "D",
+       "content": "$x = 2$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "be29dcf0-0e90-5ebe-889d-e9cc7a38b441",
+     "key": "maths-indices-13",
+     "stem": "Without using a calculator, evaluate $\\dfrac{6.4 \\times 10^{5}}{1.6 \\times 10^{-2}}$, giving your answer in standard form.",
+     "image_url": null,
+     "explanation": "Divide the numbers and the powers of ten separately:\n\n$6.4 \\div 1.6 = 4$ and $10^{5} \\div 10^{-2} = 10^{5 - (-2)} = 10^{7}$\n\nAnswer: $4 \\times 10^{7}$\n\n**Why the other options are wrong**\n\n- $4 \\times 10^{3}$: You worked out $5 + (-2) = 3$. When dividing, subtract the indices: $5 - (-2) = 7$.\n- $4 \\times 10^{-7}$: You subtracted the wrong way round, $-2 - 5$. Take the bottom index from the top one.\n- $2.5 \\times 10^{6}$: You divided 1.6 by 6.4. Divide the top number by the bottom one: $6.4 \\div 1.6 = 4$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "9052f85a-4225-52fb-9119-9172af8fe103",
+       "label": "A",
+       "content": "$4 \\times 10^{-7}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "77d16712-c9c6-540a-9962-650a9ab901f7",
+       "label": "B",
+       "content": "$4 \\times 10^{3}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "79676676-71b7-5b4d-ab8f-4b99a29dade5",
+       "label": "C",
+       "content": "$2.5 \\times 10^{6}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "863d3b35-0937-50dd-8d29-950a3e9f2f2a",
+       "label": "D",
+       "content": "$4 \\times 10^{7}$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "8c36111c-b33b-5491-b472-13c645e7f130",
+     "key": "maths-indices-14",
+     "stem": "Simplify $\\dfrac{5^{n+1} - 5^{n}}{5^{n-1}}$.",
+     "image_url": null,
+     "explanation": "Divide each term of the numerator by $5^{n-1}$:\n\n$\\dfrac{5^{n+1}}{5^{n-1}} = 5^{2} = 25$ and $\\dfrac{5^{n}}{5^{n-1}} = 5^{1} = 5$\n\nSo the expression is $25 - 5 = 20$, whatever the value of $n$.\n\n**Why the other options are wrong**\n\n- $4$: You took out $5^{n}$ to get $5^{n}(5 - 1)$, then cancelled $5^{n}$ against $5^{n-1}$ as if they were equal. $\\dfrac{5^{n}}{5^{n-1}} = 5$, so the answer is $4 \\times 5$.\n- $25$: You divided only $5^{n+1}$ by $5^{n-1}$ and dropped the $-5^{n}$ term.\n- $30$: You added the two terms. The numerator is $5^{n+1} - 5^{n}$, so $25 - 5$.",
+     "position": 4,
+     "options": [
+      {
+       "id": "f1280303-3c59-5eb4-92ea-982bc8351cd1",
+       "label": "A",
+       "content": "$4$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0d7f9342-2218-556f-911d-69a3bea52234",
+       "label": "B",
+       "content": "$20$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "162f47b3-5db0-5d82-8f40-306f9343e22f",
+       "label": "C",
+       "content": "$25$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "5a469554-6d53-5df1-986e-c3433d661aeb",
+       "label": "D",
+       "content": "$30$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "113b5d9f-5494-554f-8821-670cdea60d62",
+     "key": "maths-indices-15",
+     "stem": "If $9^{x} = \\dfrac{1}{27}$, find $x$.",
+     "image_url": null,
+     "explanation": "Write both sides as powers of 3: $9^{x} = 3^{2x}$ and $\\dfrac{1}{27} = 3^{-3}$.\n\nSo $2x = -3$ and $x = -\\dfrac{3}{2}$.\n\nCheck: $9^{-\\frac{3}{2}} = \\dfrac{1}{(\\sqrt{9})^{3}} = \\dfrac{1}{27}$. ✓\n\n**Why the other options are wrong**\n\n- $x = \\dfrac{3}{2}$: $\\dfrac{1}{27} = 3^{-3}$, with a negative index. You lost the minus sign.\n- $x = -3$: You compared $x$ with $-3$ without writing 9 as $3^{2}$. Both sides must have the same base: $3^{2x} = 3^{-3}$.\n- $x = -\\dfrac{2}{3}$: From $2x = -3$, divide by 2: $x = -\\dfrac{3}{2}$, not $-\\dfrac{2}{3}$.",
+     "position": 5,
+     "options": [
+      {
+       "id": "7834b63a-edd9-5e4f-b705-6f92a2a6ea73",
+       "label": "A",
+       "content": "$x = -\\dfrac{3}{2}$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "35a708d7-14b8-5ee3-b968-367148cf096b",
+       "label": "B",
+       "content": "$x = \\dfrac{3}{2}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "441f940c-5f96-558c-9bf6-85423feccda7",
+       "label": "C",
+       "content": "$x = -3$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a12f1eed-bfa0-561a-823f-b9c4da4711de",
+       "label": "D",
+       "content": "$x = -\\dfrac{2}{3}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15cf19e8-3688-53f3-acbb-65f88f7dc5c7",
+   "topic": "Number Bases",
+   "title": "Number Bases: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on number bases, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 301,
+   "questions": [
+    {
+     "id": "64f39e29-4f6d-5f7c-b00c-d6c5827610b0",
+     "key": "maths-bases-11",
+     "stem": "Convert $312_{\\text{four}}$ to a number in base ten.",
+     "image_url": null,
+     "explanation": "Place values in base four, from the right: $4^{0} = 1$, $4^{1} = 4$, $4^{2} = 16$.\n\n$312_{\\text{four}} = 3 \\times 16 + 1 \\times 4 + 2 \\times 1 = 48 + 4 + 2 = 54$\n\n**Why the other options are wrong**\n\n- $39$: You gave the place values the wrong way round, from left to right as $1, 4, 16$. The units digit is on the right.\n- $60$: You multiplied the units digit by 4 as well. The units column is worth $4^{0} = 1$.\n- $24$: You multiplied every digit by 4. The place values are powers of 4: 16, 4 and 1.",
+     "position": 1,
+     "options": [
+      {
+       "id": "f604db63-d506-5b21-9353-cb79b9c66466",
+       "label": "A",
+       "content": "$24$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3bc61d10-07fb-5ef9-991d-2b5a73df06b4",
+       "label": "B",
+       "content": "$39$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ac473d08-2c13-52c3-9241-e970f8aa717c",
+       "label": "C",
+       "content": "$54$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "7150df67-bf2e-5865-9a5f-d6d9255c220f",
+       "label": "D",
+       "content": "$60$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bdcfaac4-cf23-58f9-849c-95af5a3af630",
+     "key": "maths-bases-12",
+     "stem": "Convert $100_{\\text{ten}}$ to a number in base six.",
+     "image_url": null,
+     "explanation": "Divide by 6 repeatedly and note the remainders:\n\n$100 \\div 6 = 16$ remainder $4$\n\n$16 \\div 6 = 2$ remainder $4$\n\n$2 \\div 6 = 0$ remainder $2$\n\nRead the remainders upwards: $244_{\\text{six}}$. Check: $2 \\times 36 + 4 \\times 6 + 4 = 100$. ✓\n\n**Why the other options are wrong**\n\n- $442_{\\text{six}}$: You read the remainders from the top down. Read them from the last division upwards.\n- $164_{\\text{six}}$: You divided by 6 once and wrote the quotient 16 in front of the remainder 4. Keep dividing until the quotient is 0.\n- $400_{\\text{six}}$: 400 is 100 written in base five ($4 \\times 25$). Divide by 6, not 5.",
+     "position": 2,
+     "options": [
+      {
+       "id": "0aca616c-db45-5aef-8269-d695e32b2451",
+       "label": "A",
+       "content": "$244_{\\text{six}}$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "41880f5e-1e11-55cf-bbe9-e8b405908f10",
+       "label": "B",
+       "content": "$442_{\\text{six}}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0cd2a05a-565e-578c-a519-1eabe636c2a2",
+       "label": "C",
+       "content": "$164_{\\text{six}}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "04e6c67c-b628-5840-9fc2-094618627798",
+       "label": "D",
+       "content": "$400_{\\text{six}}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "f7ff8679-d98a-5a46-a94e-4584fbf865dc",
+     "key": "maths-bases-13",
+     "stem": "Evaluate $110_{\\text{two}} \\times 11_{\\text{two}}$, leaving your answer in base two.",
+     "image_url": null,
+     "explanation": "Multiply as in base ten, but carry in twos:\n\n$110 \\times 1 = 110$\n\n$110 \\times 1$, shifted one place: $1100$\n\n$110 + 1100 = 10010_{\\text{two}}$\n\nCheck in base ten: $6 \\times 3 = 18 = 16 + 2$. ✓\n\n**Why the other options are wrong**\n\n- $1210_{\\text{two}}$: You multiplied as in base ten. The digit 2 cannot appear in base two: carry it.\n- $1001_{\\text{two}}$: You added the numbers instead of multiplying them.\n- $1100_{\\text{two}}$: You did not shift the second row one place to the left, so you added $110 + 110$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "ab305947-19bf-539a-a247-cd7e5b7d510c",
+       "label": "A",
+       "content": "$10010_{\\text{two}}$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "d04815a1-e21f-599b-aa2a-ded250afe150",
+       "label": "B",
+       "content": "$1210_{\\text{two}}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "6c25f191-4d21-5b4d-9fd2-da7186020439",
+       "label": "C",
+       "content": "$1001_{\\text{two}}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "eaee2f2c-ab60-5974-9024-d8d30127cf69",
+       "label": "D",
+       "content": "$1100_{\\text{two}}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ac7774a3-f695-52ee-9374-f62fa02b5272",
+     "key": "maths-bases-14",
+     "stem": "Which of the following is the greatest?",
+     "image_url": null,
+     "explanation": "Convert each number to base ten:\n\n$1101_{\\text{two}} = 8 + 4 + 0 + 1 = 13$\n\n$22_{\\text{five}} = 10 + 2 = 12$\n\n$16_{\\text{eight}} = 8 + 6 = 14$\n\n$102_{\\text{three}} = 9 + 0 + 2 = 11$\n\nThe greatest is $16_{\\text{eight}}$.\n\n**Why the other options are wrong**\n\n- $1101_{\\text{two}}$: $1101_{\\text{two}} = 8 + 4 + 1 = 13$, less than $16_{\\text{eight}} = 14$.\n- $22_{\\text{five}}$: $22_{\\text{five}} = 2 \\times 5 + 2 = 12$, less than 14.\n- $102_{\\text{three}}$: $102_{\\text{three}} = 9 + 0 + 2 = 11$, less than 14.",
+     "position": 4,
+     "options": [
+      {
+       "id": "3f1726d2-696d-55f9-9d9b-b08d3bf66c70",
+       "label": "A",
+       "content": "$16_{\\text{eight}}$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "531af4da-ae5a-5aee-9b7c-86c0e88f609d",
+       "label": "B",
+       "content": "$1101_{\\text{two}}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "cd372dfa-6c36-5c44-a39c-8e6e922fdff7",
+       "label": "C",
+       "content": "$22_{\\text{five}}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "ac6706c6-812f-5786-995f-8b621a66af06",
+       "label": "D",
+       "content": "$102_{\\text{three}}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "12432a1f-70e9-5211-8ca9-3ae814b67b91",
+     "key": "maths-bases-15",
+     "stem": "Evaluate $1101_{\\text{two}} - 111_{\\text{two}}$, leaving your answer in base two.",
+     "image_url": null,
+     "explanation": "Units: $1 - 1 = 0$.\n\nTwos: $0 - 1$ is not possible, so borrow 2 from the fours (which drops to 0): $2 - 1 = 1$.\n\nFours: $0 - 1$ is not possible, so borrow 2 from the eights (which drops to 0): $2 - 1 = 1$.\n\nEights: $0 - 0 = 0$.\n\nAnswer: $0110 = 110_{\\text{two}}$. Check in base ten: $13 - 7 = 6$. ✓\n\n**Why the other options are wrong**\n\n- $990_{\\text{two}}$: You subtracted as in base ten. Only the digits 0 and 1 appear in base two.\n- $1010_{\\text{two}}$: In the twos column you borrowed but did not reduce the fours column after lending, so it stayed 1.\n- $1110_{\\text{two}}$: You borrowed from the eights column for the fours but did not reduce the eights to 0.",
+     "position": 5,
+     "options": [
+      {
+       "id": "bf57bd9f-9e3c-57d5-bcd7-c9f8f8fbe9af",
+       "label": "A",
+       "content": "$110_{\\text{two}}$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "60c8ed3c-1598-54c9-ac65-a0ec676c01dd",
+       "label": "B",
+       "content": "$990_{\\text{two}}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "a2f4f3a5-4f90-557e-a09e-161443144d9e",
+       "label": "C",
+       "content": "$1010_{\\text{two}}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "9946ae86-d691-5213-afc2-56b2d5693059",
+       "label": "D",
+       "content": "$1110_{\\text{two}}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "86c67fed-39b0-570e-ac1e-89206585465a",
+   "topic": "Surds",
+   "title": "Surds: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on surds, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 302,
+   "questions": [
+    {
+     "id": "696f52bc-5534-5e28-8cfb-bca1a5cfdd6a",
+     "key": "maths-surds-11",
+     "stem": "Simplify $\\dfrac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{8}}$.",
+     "image_url": null,
+     "explanation": "$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{8} = 2\\sqrt{2}$.\n\n$\\dfrac{5\\sqrt{2} + 3\\sqrt{2}}{2\\sqrt{2}} = \\dfrac{8\\sqrt{2}}{2\\sqrt{2}} = 4$\n\n**Why the other options are wrong**\n\n- $4\\sqrt{2}$: You took $\\sqrt{8} = 2$. In fact $\\sqrt{8} = 2\\sqrt{2}$.\n- $2$: You took $\\sqrt{8} = 4\\sqrt{2}$. Only the square root of 4 comes out: $\\sqrt{8} = \\sqrt{4}\\sqrt{2} = 2\\sqrt{2}$.\n- $\\dfrac{\\sqrt{34}}{2}$: You added under the root: $\\sqrt{50} + \\sqrt{18} \\neq \\sqrt{68}$. Simplify each surd first.",
+     "position": 1,
+     "options": [
+      {
+       "id": "42cfac16-0e1a-5c01-be66-2924ce896343",
+       "label": "A",
+       "content": "$2$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "2c522db3-a219-5fdc-92aa-84015fa8974d",
+       "label": "B",
+       "content": "$\\dfrac{\\sqrt{34}}{2}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "f3a2adb2-2a20-5ee0-a48a-b997597f103c",
+       "label": "C",
+       "content": "$4$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "19b839b8-1481-534e-b61a-e50fa5a6d1b0",
+       "label": "D",
+       "content": "$4\\sqrt{2}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4ab28540-6f46-5fc3-9ed1-1a0f22a5cfa4",
+     "key": "maths-surds-12",
+     "stem": "Rationalise $\\dfrac{\\sqrt{3}}{\\sqrt{3} - 1}$.",
+     "image_url": null,
+     "explanation": "Multiply the top and bottom by the conjugate, $\\sqrt{3} + 1$:\n\n$\\dfrac{\\sqrt{3}(\\sqrt{3} + 1)}{(\\sqrt{3} - 1)(\\sqrt{3} + 1)} = \\dfrac{3 + \\sqrt{3}}{3 - 1} = \\dfrac{3 + \\sqrt{3}}{2}$\n\n**Why the other options are wrong**\n\n- $\\dfrac{3 + \\sqrt{3}}{4}$: The new denominator is $(\\sqrt{3})^{2} - 1^{2} = 3 - 1$. You added instead of subtracting.\n- $-\\dfrac{3 + \\sqrt{3}}{2}$: You worked out the denominator as $1 - 3$. It is $(\\sqrt{3})^{2} - 1^{2} = 2$.\n- $3 + \\sqrt{3}$: You multiplied the top by $\\sqrt{3} + 1$ but forgot to divide by the new denominator, 2.",
+     "position": 2,
+     "options": [
+      {
+       "id": "959b27c8-8c25-5dd4-acf7-8bbdc0ab41a4",
+       "label": "A",
+       "content": "$-\\dfrac{3 + \\sqrt{3}}{2}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3565f609-7665-5eae-a5b1-a581c482e9c3",
+       "label": "B",
+       "content": "$\\dfrac{3 + \\sqrt{3}}{4}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "4ba47f1f-6bf1-5fd8-a517-7f573cc1df4a",
+       "label": "C",
+       "content": "$\\dfrac{3 + \\sqrt{3}}{2}$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "8ec2d30c-1c92-5a5e-be85-fa845483baa0",
+       "label": "D",
+       "content": "$3 + \\sqrt{3}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a5181ba9-4142-51fb-87e3-fe80996a4287",
+     "key": "maths-surds-13",
+     "stem": "Simplify $2\\sqrt{3} \\times 3\\sqrt{6}$.",
+     "image_url": null,
+     "explanation": "Multiply the whole numbers and the surds separately:\n\n$2 \\times 3 = 6$ and $\\sqrt{3} \\times \\sqrt{6} = \\sqrt{18} = 3\\sqrt{2}$\n\nSo $6 \\times 3\\sqrt{2} = 18\\sqrt{2}$\n\n**Why the other options are wrong**\n\n- $15\\sqrt{2}$: You added the whole numbers, $2 + 3$. Multiply them: $2 \\times 3 = 6$.\n- $18$: You added the numbers under the roots, $\\sqrt{3 + 6} = \\sqrt{9}$. Multiply them: $\\sqrt{3 \\times 6} = \\sqrt{18}$.\n- $6\\sqrt{2}$: You simplified $\\sqrt{18}$ to $\\sqrt{2}$ and dropped the 3. $\\sqrt{18} = \\sqrt{9}\\sqrt{2} = 3\\sqrt{2}$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "c3e06fd3-3699-5264-922c-3e2dcabcfec3",
+       "label": "A",
+       "content": "$6\\sqrt{2}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "7f0859f9-aa17-5aeb-a3c6-90cb4597454c",
+       "label": "B",
+       "content": "$18$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "03b49808-8249-51ae-a661-82c34989b8ee",
+       "label": "C",
+       "content": "$15\\sqrt{2}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "cd5c7923-df6c-5fc0-9173-c843671722ba",
+       "label": "D",
+       "content": "$18\\sqrt{2}$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "9e00754f-dcdc-5d57-9159-adcbdcbd147a",
+     "key": "maths-surds-14",
+     "stem": "Simplify $\\sqrt{48} - \\dfrac{6}{\\sqrt{3}}$.",
+     "image_url": null,
+     "explanation": "$\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$\n\n$\\dfrac{6}{\\sqrt{3}} = \\dfrac{6\\sqrt{3}}{3} = 2\\sqrt{3}$\n\n$4\\sqrt{3} - 2\\sqrt{3} = 2\\sqrt{3}$\n\n**Why the other options are wrong**\n\n- $-2\\sqrt{3}$: You wrote $\\dfrac{6}{\\sqrt{3}} = 6\\sqrt{3}$, forgetting to divide by 3 after rationalising.\n- $6\\sqrt{3}$: You added the two surds. The question subtracts them.\n- $6$: You subtracted under one root, $\\sqrt{48 - 12} = \\sqrt{36}$. Surds can be subtracted only once they are like terms.",
+     "position": 4,
+     "options": [
+      {
+       "id": "eac853c0-f8c8-5e55-b974-474542f004ec",
+       "label": "A",
+       "content": "$-2\\sqrt{3}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "03fe9142-3405-5380-9048-c98052c89a42",
+       "label": "B",
+       "content": "$2\\sqrt{3}$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "ed1638a6-e2b0-5a7a-8c37-5f5a5c97330e",
+       "label": "C",
+       "content": "$6$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "350d581e-5ed0-5e9d-bce0-04ae9126fe8a",
+       "label": "D",
+       "content": "$6\\sqrt{3}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "1f06519a-33ea-56a5-9063-af0c26377dc6",
+     "key": "maths-surds-15",
+     "stem": "The two shorter sides of a right-angled triangle are $\\sqrt{5}$ cm and $\\sqrt{11}$ cm long. Find the length of the hypotenuse.",
+     "image_url": null,
+     "explanation": "By Pythagoras, hypotenuse$^{2} = (\\sqrt{5})^{2} + (\\sqrt{11})^{2} = 5 + 11 = 16$.\n\nHypotenuse $= \\sqrt{16} = 4$ cm\n\n**Why the other options are wrong**\n\n- $\\sqrt{5} + \\sqrt{11}$ cm: You added the two sides. Use Pythagoras: add their squares.\n- $16$ cm: 16 is the hypotenuse squared. Take its square root.\n- $\\sqrt{55}$ cm: You multiplied the sides. Pythagoras adds their squares.",
+     "position": 5,
+     "options": [
+      {
+       "id": "e9bb3446-2b4a-5425-8361-e967cfad38b6",
+       "label": "A",
+       "content": "$4$ cm",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "5f4a7b00-acef-5035-a2a8-ac1801e3cfbd",
+       "label": "B",
+       "content": "$\\sqrt{5} + \\sqrt{11}$ cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "a22f20de-af57-5db1-bd07-52a056a0de01",
+       "label": "C",
+       "content": "$\\sqrt{55}$ cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "08b84d0e-5295-59e5-95a9-a1b9cf45099b",
+       "label": "D",
+       "content": "$16$ cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "83f4635d-e004-549b-98c7-3fa17608ce4f",
+   "topic": "Sequences and Series",
+   "title": "Sequences and Series: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on sequences and series, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 303,
+   "questions": [
+    {
+     "id": "21c8da92-5abd-5870-8244-1e2aa90e7632",
+     "key": "maths-sequences-11",
+     "stem": "The fifth term of an A.P. is 18 and the common difference is 4. Find the first term.",
+     "image_url": null,
+     "explanation": "$U_{5} = a + 4d$, so $a + 4 \\times 4 = 18$ and $a = 18 - 16 = 2$.\n\nCheck: $2, 6, 10, 14, 18$. ✓\n\n**Why the other options are wrong**\n\n- $14$: You went back one step only, $18 - 4$. From the 5th term to the 1st is 4 steps.\n- $-2$: You used $U_{5} = a + 5d$. The $n$th term is $a + (n - 1)d$, so $U_{5} = a + 4d$.\n- $22$: You added the common difference. Going back towards the first term, subtract it.",
+     "position": 1,
+     "options": [
+      {
+       "id": "47872837-e641-51ac-a033-c7d8fb4de5c9",
+       "label": "A",
+       "content": "$-2$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f31a6510-e594-5468-82fa-69f3adbed6f0",
+       "label": "B",
+       "content": "$2$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "ac7176db-ecf1-59be-8300-0113c26af990",
+       "label": "C",
+       "content": "$14$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6606c1f0-5f35-5307-ae11-11bf3fbd5e5d",
+       "label": "D",
+       "content": "$22$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6c6c5b04-40b6-5872-ba7f-e48ee0cc3f12",
+     "key": "maths-sequences-12",
+     "stem": "Find the sum of the A.P. $3 + 7 + 11 + \\cdots + 79$.",
+     "image_url": null,
+     "explanation": "First find the number of terms: $3 + 4(n - 1) = 79 \\Rightarrow 4(n - 1) = 76 \\Rightarrow n = 20$.\n\n$S_{20} = \\dfrac{20}{2}(3 + 79) = 10 \\times 82 = 820$\n\n**Why the other options are wrong**\n\n- $779$: You counted 19 terms. From $3 + 4(n - 1) = 79$, $n = 20$.\n- $1640$: You forgot to halve: $S_{n} = \\dfrac{n}{2}(a + l)$.\n- $760$: You subtracted the first term from the last. The formula adds them: $\\dfrac{n}{2}(a + l)$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "71cc5f8f-d0af-55a2-9c1e-88ef170b5aec",
+       "label": "A",
+       "content": "$760$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f5f2b52f-f743-5743-a0aa-3b10ae4b791c",
+       "label": "B",
+       "content": "$779$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "582044a0-5fd0-5e38-980a-52c0b66dc125",
+       "label": "C",
+       "content": "$820$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "f9169ece-cbc8-5fe9-abca-c2651808af5f",
+       "label": "D",
+       "content": "$1640$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d0a777db-e8df-5c93-9752-15c0dd7787f1",
+     "key": "maths-sequences-13",
+     "stem": "Find the sixth term of the G.P. $81, 27, 9, \\ldots$",
+     "image_url": null,
+     "explanation": "$a = 81$ and $r = \\dfrac{27}{81} = \\dfrac{1}{3}$.\n\n$U_{6} = ar^{5} = 81 \\times \\dfrac{1}{243} = \\dfrac{1}{3}$\n\nCheck by continuing: $81, 27, 9, 3, 1, \\dfrac{1}{3}$. ✓\n\n**Why the other options are wrong**\n\n- $1$: 1 is the fifth term. The $n$th term is $ar^{n-1}$, so the sixth term is $81 \\times \\left(\\dfrac{1}{3}\\right)^{5}$.\n- $\\dfrac{1}{9}$: You used the power $n = 6$. The power is $n - 1 = 5$.\n- $-189$: You treated it as an A.P. with $d = -54$. Each term is a third of the one before, so it is a G.P.",
+     "position": 3,
+     "options": [
+      {
+       "id": "b08422e1-7bbf-5634-859e-982000b462f8",
+       "label": "A",
+       "content": "$-189$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "71fa7125-8b82-5126-9abc-179686b2050c",
+       "label": "B",
+       "content": "$\\dfrac{1}{9}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "369ac660-8434-5c1f-9d25-ce179f024480",
+       "label": "C",
+       "content": "$\\dfrac{1}{3}$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "b5a07153-e3ba-5784-8e62-6f7f740963b9",
+       "label": "D",
+       "content": "$1$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b88fafcc-78d3-53d7-a8f7-f0984f44848a",
+     "key": "maths-sequences-14",
+     "stem": "The second and fifth terms of a G.P. are $-6$ and $48$. Find the first term.",
+     "image_url": null,
+     "explanation": "$ar = -6$ and $ar^{4} = 48$. Dividing, $r^{3} = \\dfrac{48}{-6} = -8$, so $r = -2$.\n\n$a = \\dfrac{-6}{-2} = 3$\n\nCheck: $3, -6, 12, -24, 48$. ✓\n\n**Why the other options are wrong**\n\n- $-3$: You took $r = 2$. $r^{3} = \\dfrac{48}{-6} = -8$, so $r = -2$.\n- $12$: You multiplied the second term by $r$. To go back from the second term to the first, divide by $r$.\n- $\\dfrac{9}{4}$: From $r^{3} = -8$ you divided by 3. Take the cube root: $r = -2$.",
+     "position": 4,
+     "options": [
+      {
+       "id": "6ef14088-b2b0-5cca-a6f9-09bf0f3bba0d",
+       "label": "A",
+       "content": "$-3$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "ebb6a42e-3542-5882-a077-c75a1ab064d9",
+       "label": "B",
+       "content": "$\\dfrac{9}{4}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2bc17074-6f46-5e68-9fa8-26b22f740b93",
+       "label": "C",
+       "content": "$3$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "e9487370-0d3f-5b53-b07f-dc46a255caea",
+       "label": "D",
+       "content": "$12$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "27f510ff-9568-576d-a0ab-9623f8e7d018",
+     "key": "maths-sequences-15",
+     "stem": "A clerk in Bo earns Le 3,000 a month in her first year. Her monthly pay rises by Le 250 every year. What is her monthly pay in her tenth year?",
+     "image_url": null,
+     "explanation": "Her pay forms an A.P. with $a = 3000$ and $d = 250$.\n\n$U_{10} = a + 9d = 3000 + 9 \\times 250 = 3000 + 2250 = 5250$\n\nHer monthly pay in the tenth year is Le 5,250.\n\n**Why the other options are wrong**\n\n- Le 5,500: You added 10 rises. By the tenth year there have been 9 rises: $a + 9d$.\n- Le 41,250: You found the sum of the first ten terms. The question asks for one term, the tenth.\n- Le 5,000: You counted 8 rises. From year 1 to year 10 there are 9.",
+     "position": 5,
+     "options": [
+      {
+       "id": "8631630f-40d1-5508-9122-8bc748ace14d",
+       "label": "A",
+       "content": "Le 5,000",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "4bf96772-ec8c-59d0-af41-b9d934e8a815",
+       "label": "B",
+       "content": "Le 5,250",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "45923cf7-8d13-507d-9565-8f7c967eb152",
+       "label": "C",
+       "content": "Le 5,500",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "49e642f3-ed31-5c3d-ae34-dac2c050e760",
+       "label": "D",
+       "content": "Le 41,250",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dba42643-6c22-57cd-bb2f-23601cb13242",
+   "topic": "Quadratic Equations",
+   "title": "Quadratic Equations: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on quadratic equations, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 304,
+   "questions": [
+    {
+     "id": "869966f5-137e-5e7f-889b-21e1e34ebb04",
+     "key": "maths-quadratics-11",
+     "stem": "Find the value of $k$ for which $x^{2} - 8x + k = 0$ has equal roots.",
+     "image_url": null,
+     "explanation": "Equal roots when $b^{2} - 4ac = 0$. Here $a = 1$, $b = -8$, $c = k$:\n\n$(-8)^{2} - 4 \\times 1 \\times k = 0 \\Rightarrow 64 = 4k \\Rightarrow k = 16$\n\nCheck: $x^{2} - 8x + 16 = (x - 4)^{2}$. ✓\n\n**Why the other options are wrong**\n\n- $8$: Equal roots need $b^{2} = 4ac$, not $k = b$. Here $64 = 4k$.\n- $64$: You found $b^{2} = 64$ but did not divide by $4a = 4$.\n- $-16$: You wrote $b^{2} + 4ac = 0$. For equal roots, $b^{2} - 4ac = 0$.",
+     "position": 1,
+     "options": [
+      {
+       "id": "421c3357-8397-5d8d-b459-462863e7300a",
+       "label": "A",
+       "content": "$-16$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "58cbcb07-422e-5438-a88a-7ffa4b6b4237",
+       "label": "B",
+       "content": "$8$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "62d9bba4-635c-5b3e-8073-2c81173ded3d",
+       "label": "C",
+       "content": "$16$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "a41006ff-c4af-57aa-81e8-23f2641f7f9a",
+       "label": "D",
+       "content": "$64$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c6b969de-aa5e-5c5c-babf-3ae898e998de",
+     "key": "maths-quadratics-12",
+     "stem": "Which value of $x$ satisfies both $x^{2} - 5x + 6 = 0$ and $x^{2} - 9 = 0$?",
+     "image_url": null,
+     "explanation": "$x^{2} - 5x + 6 = (x - 2)(x - 3) = 0$ gives $x = 2$ or $3$.\n\n$x^{2} - 9 = (x - 3)(x + 3) = 0$ gives $x = 3$ or $-3$.\n\nThe value in both lists is $x = 3$.\n\n**Why the other options are wrong**\n\n- $2$: $x = 2$ solves the first equation only: $2^{2} - 9 = -5 \\neq 0$.\n- $-3$: $x = -3$ solves the second equation only: $9 + 15 + 6 = 30 \\neq 0$.\n- $-2$: You factorised the first equation as $(x + 2)(x + 3)$. The signs must give $-5x$: $(x - 2)(x - 3)$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "7309c6f4-675d-5405-aeb4-f24ba5dc2b40",
+       "label": "A",
+       "content": "$-3$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "4a0723d6-edd9-5056-9f1f-fa9604999d16",
+       "label": "B",
+       "content": "$-2$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "fe55721b-24df-5ddc-a157-e21bd3670b13",
+       "label": "C",
+       "content": "$2$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7bea224e-61cf-54f6-8a16-694b7aef4b8f",
+       "label": "D",
+       "content": "$3$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "74fc5ea5-281f-575e-b27a-e06e07c3e424",
+     "key": "maths-quadratics-13",
+     "stem": "Solve $x^{2} - 4x - 1 = 0$, leaving your answer in surd form.",
+     "image_url": null,
+     "explanation": "Use the formula with $a = 1$, $b = -4$, $c = -1$:\n\n$x = \\dfrac{4 \\pm \\sqrt{16 + 4}}{2} = \\dfrac{4 \\pm \\sqrt{20}}{2} = \\dfrac{4 \\pm 2\\sqrt{5}}{2} = 2 \\pm \\sqrt{5}$\n\n**Why the other options are wrong**\n\n- $x = -2 \\pm \\sqrt{5}$: The formula starts with $-b$. Here $b = -4$, so $-b = 4$.\n- $x = 2 \\pm \\sqrt{3}$: You worked out $b^{2} - 4ac$ as $16 - 4$. With $c = -1$, $-4ac = +4$, so it is $16 + 4 = 20$.\n- $x = 2 \\pm 2\\sqrt{5}$: In $\\dfrac{4 \\pm 2\\sqrt{5}}{2}$ you divided only the 4 by 2. Divide both terms.",
+     "position": 3,
+     "options": [
+      {
+       "id": "4d09039c-231c-5e4c-82c6-70a3e0191001",
+       "label": "A",
+       "content": "$x = -2 \\pm \\sqrt{5}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "7ef27895-cce8-5f40-9a10-0ad03e9f46dc",
+       "label": "B",
+       "content": "$x = 2 \\pm \\sqrt{3}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "be7307b9-05f0-5d99-96ff-54d7dd858480",
+       "label": "C",
+       "content": "$x = 2 \\pm 2\\sqrt{5}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "8ec15310-bc60-5828-9091-6a2a0dbb2962",
+       "label": "D",
+       "content": "$x = 2 \\pm \\sqrt{5}$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a74c02bb-482a-506c-9b9c-40c5f9d9edda",
+     "key": "maths-quadratics-14",
+     "stem": "The sum of a positive number and its square is 42. Find the number.",
+     "image_url": null,
+     "explanation": "Let the number be $x$: $x^{2} + x = 42$, so $x^{2} + x - 42 = 0$.\n\n$(x + 7)(x - 6) = 0$, so $x = -7$ or $x = 6$.\n\nThe number is positive, so $x = 6$. Check: $6 + 36 = 42$. ✓\n\n**Why the other options are wrong**\n\n- $7$: From $(x + 7)(x - 6) = 0$ the roots are $-7$ and $6$. You took the sign of $x + 7$ as the root.\n- $21$: You treated $x^{2} + x$ as $2x$. The square of a number is not twice the number.\n- $\\sqrt{42}$: You left out the number itself and solved $x^{2} = 42$.",
+     "position": 4,
+     "options": [
+      {
+       "id": "34087098-565c-54aa-b8c7-7367944e543e",
+       "label": "A",
+       "content": "$6$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "0cdd79bf-693f-5bc9-af6b-c96bcb40d35a",
+       "label": "B",
+       "content": "$\\sqrt{42}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "63b20ae1-b6b2-54a5-9aa5-92dfb6d8518c",
+       "label": "C",
+       "content": "$7$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "75d0a0b9-ba13-52e7-a154-b8b298520a19",
+       "label": "D",
+       "content": "$21$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b9a26f70-89e7-570d-ada3-cd776adac737",
+     "key": "maths-quadratics-15",
+     "stem": "Solve $(x - 2)(x + 5) = 8$.",
+     "image_url": null,
+     "explanation": "Expand: $x^{2} + 3x - 10 = 8$, so $x^{2} + 3x - 18 = 0$.\n\n$(x + 6)(x - 3) = 0$, so $x = -6$ or $x = 3$.\n\nCheck: $(3 - 2)(3 + 5) = 8$ ✓ and $(-6 - 2)(-6 + 5) = (-8)(-1) = 8$. ✓\n\n**Why the other options are wrong**\n\n- $x = 2$ or $x = -5$: You set each bracket to zero, but the right-hand side is 8, not 0. Expand and rearrange first.\n- $x = 10$ or $x = 3$: You set each bracket equal to 8. Only a product equal to zero lets you split it into brackets.\n- $x = -3$ or $x = 6$: The signs are reversed. From $(x + 6)(x - 3) = 0$: $x = -6$ or $x = 3$.",
+     "position": 5,
+     "options": [
+      {
+       "id": "4ab085d0-2c16-5c1d-95dd-301be5c1817c",
+       "label": "A",
+       "content": "$x = 3$ or $x = -6$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "79bb1c58-936c-5e20-bc2f-8d31039c6008",
+       "label": "B",
+       "content": "$x = 2$ or $x = -5$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "3649e3ee-b882-5118-bda6-f21287bbc61e",
+       "label": "C",
+       "content": "$x = 10$ or $x = 3$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4b04bfa7-0e63-50b0-a6ad-29ad19a80db2",
+       "label": "D",
+       "content": "$x = -3$ or $x = 6$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "824bc33c-1586-512d-883a-405fa317bd9e",
+   "topic": "Variation",
+   "title": "Variation: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on variation, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 305,
+   "questions": [
+    {
+     "id": "c2a09f0c-2564-5758-82fc-91b6c2ba5276",
+     "key": "maths-variation-11",
+     "stem": "$P$ varies inversely as the square root of $Q$. If $P = 6$ when $Q = 4$, find $P$ when $Q = 9$.",
+     "image_url": null,
+     "explanation": "$P = \\dfrac{k}{\\sqrt{Q}}$. When $Q = 4$, $6 = \\dfrac{k}{2}$, so $k = 12$.\n\nWhen $Q = 9$: $P = \\dfrac{12}{\\sqrt{9}} = \\dfrac{12}{3} = 4$\n\n**Why the other options are wrong**\n\n- $9$: You used direct variation, $P = k\\sqrt{Q}$. As $Q$ grows, $P$ must fall.\n- $\\dfrac{8}{3}$: You made $P$ vary inversely as $Q$, not $\\sqrt{Q}$.\n- $\\dfrac{27}{2}$: You used $P = kQ$, direct variation with $Q$ itself.",
+     "position": 1,
+     "options": [
+      {
+       "id": "64032da3-722d-57bc-b148-a70db2e1fdfa",
+       "label": "A",
+       "content": "$\\dfrac{8}{3}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "81ad80f0-4043-528d-b512-47e34954bfa5",
+       "label": "B",
+       "content": "$4$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "5853f0cb-0f89-5fb0-beb5-493fbafada99",
+       "label": "C",
+       "content": "$9$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "8945445d-51e0-5afd-88c4-c2c52809fa21",
+       "label": "D",
+       "content": "$\\dfrac{27}{2}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "336c3261-2b3d-5509-bf9d-dc0dfa1c8794",
+     "key": "maths-variation-12",
+     "stem": "$y$ varies directly as $x^{2}$. If $x$ is increased by 10%, by what percentage does $y$ increase?",
+     "image_url": null,
+     "explanation": "$y = kx^{2}$. If $x$ becomes $1.1x$, then $y$ becomes $k(1.1x)^{2} = 1.21kx^{2}$.\n\nSo $y$ is multiplied by 1.21, an increase of $21\\%$.\n\n**Why the other options are wrong**\n\n- $10\\%$: That would be true if $y$ varied as $x$. Here $y$ varies as $x^{2}$, so the factor is squared.\n- $20\\%$: You doubled the 10%. The factor $1.1$ is squared: $1.1^{2} = 1.21$.\n- $1\\%$: You squared 10% on its own, $0.1^{2} = 0.01$. Square the whole factor, $1.1$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "35ca6db5-e233-5e96-8def-a999064b0a77",
+       "label": "A",
+       "content": "$1\\%$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d10b4614-dd37-5fd3-be2f-91adb409773b",
+       "label": "B",
+       "content": "$10\\%$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "73c84dda-678d-5c1b-b102-2e03bf11c334",
+       "label": "C",
+       "content": "$20\\%$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "20577518-4fc0-5c9a-83c4-efcebadc697f",
+       "label": "D",
+       "content": "$21\\%$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bd07d0be-ddf5-5902-96b1-9d60985430f0",
+     "key": "maths-variation-13",
+     "stem": "The table shows pairs of values of $x$ and $y$: when $x = 2$, $y = 24$; when $x = 4$, $y = 12$; when $x = 6$, $y = 8$. Which statement fits the table?",
+     "image_url": null,
+     "explanation": "Test $xy$: $2 \\times 24 = 48$, $4 \\times 12 = 48$, $6 \\times 8 = 48$.\n\nThe product is constant, so $y = \\dfrac{48}{x}$: $y$ varies inversely as $x$.\n\n**Why the other options are wrong**\n\n- $y$ varies directly as $x$: $y$ falls as $x$ rises, so the variation cannot be direct.\n- $y$ varies inversely as $x^{2}$: Test $x^{2}y$: $4 \\times 24 = 96$ but $16 \\times 12 = 192$. It is not constant.\n- $y$ varies directly as $x^{2}$: $y$ falls as $x$ rises, so the variation cannot be direct.",
+     "position": 3,
+     "options": [
+      {
+       "id": "d356c4f4-9709-51c3-ad5e-60d083de3b82",
+       "label": "A",
+       "content": "$y$ varies directly as $x$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d0ec432b-83d9-58ae-8aa9-fe9de9658e0c",
+       "label": "B",
+       "content": "$y$ varies inversely as $x$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "12df8a6b-eee8-5ef9-aa47-fff0d6abc445",
+       "label": "C",
+       "content": "$y$ varies inversely as $x^{2}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "3e8c198d-eac5-5871-9790-c4a5846f478e",
+       "label": "D",
+       "content": "$y$ varies directly as $x^{2}$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "fc087b52-9b11-5f7f-8574-80f8d229a84f",
+     "key": "maths-variation-14",
+     "stem": "The time $T$ taken to dig a trench varies directly as its length $L$ and inversely as the number of workers $N$. 4 workers dig a 30 m trench in 6 hours. How long would 5 workers take to dig a 50 m trench?",
+     "image_url": null,
+     "explanation": "$T = \\dfrac{kL}{N}$. From $6 = \\dfrac{k \\times 30}{4}$, $k = \\dfrac{24}{30} = 0.8$.\n\n$T = \\dfrac{0.8 \\times 50}{5} = \\dfrac{40}{5} = 8$ hours\n\n**Why the other options are wrong**\n\n- $12.5$ hours: You made $T$ vary directly as $N$. More workers should take less time.\n- $10$ hours: You ignored the change in the number of workers and scaled only by the length.\n- $4.5$ hours: You made $T$ vary inversely as $L$ and directly as $N$, the wrong way round.",
+     "position": 4,
+     "options": [
+      {
+       "id": "16b3f003-b4ac-53a1-ae3d-1fc5ec12a25d",
+       "label": "A",
+       "content": "$4.5$ hours",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "7678a6da-ff01-5ed5-a3da-eef94e4287d4",
+       "label": "B",
+       "content": "$8$ hours",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "f6ecab9a-b4cf-5657-aefa-65cedb0c2847",
+       "label": "C",
+       "content": "$10$ hours",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "e668b4f9-abd9-5c7e-9332-e53793bb801f",
+       "label": "D",
+       "content": "$12.5$ hours",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b2d0e68e-2f3c-545b-898a-f681db380159",
+     "key": "maths-variation-15",
+     "stem": "$y$ varies inversely as $x$, and $y = 4$ when $x = 5$. Find the equation connecting $y$ and $x$.",
+     "image_url": null,
+     "explanation": "$y = \\dfrac{k}{x}$, so $k = xy = 5 \\times 4 = 20$.\n\nThe equation is $y = \\dfrac{20}{x}$. Check: $x = 5$ gives $y = 4$. ✓\n\n**Why the other options are wrong**\n\n- $y = \\dfrac{4x}{5}$: That is direct variation, $y = kx$. Inverse variation is $y = \\dfrac{k}{x}$.\n- $y = \\dfrac{x}{20}$: You put $x$ on top. In inverse variation $x$ is in the denominator.\n- $y = \\dfrac{4}{5x}$: You found $k = \\dfrac{y}{x} = \\dfrac{4}{5}$. For inverse variation $k = xy = 20$.",
+     "position": 5,
+     "options": [
+      {
+       "id": "9d670cf7-d9a6-58eb-a5ec-415ed081e89a",
+       "label": "A",
+       "content": "$y = \\dfrac{4x}{5}$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "42ba9589-64ac-5dbc-ac82-87df8a46794c",
+       "label": "B",
+       "content": "$y = \\dfrac{x}{20}$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "5e967f0d-b035-52bf-a01d-5c558cca8217",
+       "label": "C",
+       "content": "$y = \\dfrac{4}{5x}$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b8161cec-2361-5951-949b-42efd5682c4e",
+       "label": "D",
+       "content": "$y = \\dfrac{20}{x}$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a5026585-7691-534c-8911-0a86d1f2ca6b",
+   "topic": "Bearings",
+   "title": "Bearings: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on bearings, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 306,
+   "questions": [
+    {
+     "id": "d63d7f11-f99c-55ad-aa1e-bd9a2aa2108d",
+     "key": "maths-bearings-11",
+     "stem": "Express the three-figure bearing 250° as a compass bearing.",
+     "image_url": null,
+     "explanation": "250° lies between 180° (south) and 270° (west), so the direction is south-west.\n\nThe angle from south is $250° - 180° = 70°$, so the compass bearing is S 70° W.\n\n**Why the other options are wrong**\n\n- S 20° W: 20° is the angle from due west. A compass bearing measures from north or south.\n- S 70° E: 250° is past 180°, so it is on the west side, not the east.\n- N 70° W: Between 180° and 270° the direction is south-west, not north-west.",
+     "position": 1,
+     "options": [
+      {
+       "id": "dc36b094-124c-5384-b93b-8c167db3716a",
+       "label": "A",
+       "content": "S 70° W",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "cb471c5d-41be-5b82-be7d-7329166a5f49",
+       "label": "B",
+       "content": "S 20° W",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "3e9670ef-5503-511c-b3b3-aded0f746f4f",
+       "label": "C",
+       "content": "S 70° E",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "996a6974-8b77-550d-bb08-e3ce0b51db30",
+       "label": "D",
+       "content": "N 70° W",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "85e103e1-44c3-57be-bef3-b8a1be616eb9",
+     "key": "maths-bearings-12",
+     "stem": "A ship sails 20 km from a port on a bearing of 060°. How far east of the port is it, correct to one decimal place?",
+     "image_url": null,
+     "explanation": "The bearing is measured from north, so the angle between the ship's path and north is 60°.\n\nEast distance $= 20 \\sin 60° = 20 \\times 0.866 = 17.32 \\approx 17.3$ km\n\n**Why the other options are wrong**\n\n- $10.0$ km: $20\\cos 60°$ is the distance north. East uses $\\sin$ of the bearing.\n- $34.6$ km: You used $\\tan 60°$. The 20 km is the hypotenuse, so use $\\sin$.\n- $11.5$ km: You divided by $\\tan 60°$. The east distance is $20 \\sin 60°$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "fa043ce5-c4c0-5003-b59b-0c43d00410f7",
+       "label": "A",
+       "content": "$10.0$ km",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "8395cd22-a818-5905-acc5-52c5826d8b30",
+       "label": "B",
+       "content": "$11.5$ km",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "c43ebf6e-07b4-5478-8ab6-f10eb3185036",
+       "label": "C",
+       "content": "$17.3$ km",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "1c953ebe-d88b-5902-9595-65b544506621",
+       "label": "D",
+       "content": "$34.6$ km",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ebd649c0-b91c-5222-bd11-939a6faa1fc3",
+     "key": "maths-bearings-13",
+     "stem": "From a point $P$, the bearing of $A$ is 320° and the bearing of $B$ is 050°. Find the smaller angle $APB$.",
+     "image_url": null,
+     "explanation": "$PA$ is $360° - 320° = 40°$ west of north, and $PB$ is $50°$ east of north.\n\nAngle $APB = 40° + 50° = 90°$\n\n**Why the other options are wrong**\n\n- $270°$: $320° - 50° = 270°$ is the larger (reflex) angle, measured the long way round.\n- $10°$: You found $360° - 320° = 40°$, then subtracted it from 50°. The two angles are on opposite sides of north, so add them.\n- $50°$: 50° is only the angle between north and $PB$. Add the angle between $PA$ and north.",
+     "position": 3,
+     "options": [
+      {
+       "id": "9962c6be-2759-5744-961e-75ad8b81f11e",
+       "label": "A",
+       "content": "$10°$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "4c15e034-575d-51d2-8635-b287c5b100c7",
+       "label": "B",
+       "content": "$50°$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "dfd7aa5a-19f9-53df-ab54-55fbcdbea861",
+       "label": "C",
+       "content": "$90°$",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "e2fa9b44-6729-5c79-91df-785752be9712",
+       "label": "D",
+       "content": "$270°$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "bf5127dc-1132-5608-b00e-ad2e768feac1",
+     "key": "maths-bearings-14",
+     "stem": "Two boats leave a harbour at the same time. One sails due east at 12 km/h and the other due south at 16 km/h. How far apart are they after 2 hours?",
+     "image_url": null,
+     "explanation": "After 2 hours: east $12 \\times 2 = 24$ km and south $16 \\times 2 = 32$ km.\n\nEast and south are at right angles: distance $= \\sqrt{24^{2} + 32^{2}} = \\sqrt{576 + 1024} = \\sqrt{1600} = 40$ km\n\n**Why the other options are wrong**\n\n- $20$ km: 20 km is their distance apart after 1 hour. Use the distances after 2 hours: 24 km and 32 km.\n- $56$ km: You added the distances. They sail at right angles, so use Pythagoras.\n- $8$ km: You subtracted the distances. They sail at right angles, so use Pythagoras.",
+     "position": 4,
+     "options": [
+      {
+       "id": "e1af9d57-1ed4-55ba-a8cd-fa8e50b02d5c",
+       "label": "A",
+       "content": "$8$ km",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "3b3cc3e5-c3da-5575-a988-8f93527317a7",
+       "label": "B",
+       "content": "$20$ km",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "83d7e0c4-5281-5866-bd7c-537f74a05bbd",
+       "label": "C",
+       "content": "$40$ km",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "8c7c8d0c-c2da-5d87-8dc5-47c08fbad8cc",
+       "label": "D",
+       "content": "$56$ km",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "2c120af1-31d4-5496-a897-8ddaf4b6e0c4",
+     "key": "maths-bearings-15",
+     "stem": "Village $Q$ is 8 km due west of village $P$. Village $R$ is 8 km due north of $Q$. Find the bearing of $R$ from $P$.",
+     "image_url": null,
+     "explanation": "From $P$, $R$ is 8 km west and 8 km north, so it is exactly north-west.\n\nNorth-west is 45° short of north, measured clockwise: bearing $= 360° - 45° = 315°$\n\n**Why the other options are wrong**\n\n- $045°$: 045° points north-east. $R$ is north and west of $P$, so the direction is north-west.\n- $135°$: 135° is the bearing of $P$ from $R$, the back bearing.\n- $225°$: 225° points south-west. $R$ is north of $P$, not south.",
+     "position": 5,
+     "options": [
+      {
+       "id": "b0253d21-8bbd-5535-9c30-80ed46be9d37",
+       "label": "A",
+       "content": "$045°$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "892513f3-d564-5ad3-9043-4fdfdc4e8af6",
+       "label": "B",
+       "content": "$135°$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "625e93f7-5b07-5b1e-a431-56089f92bc33",
+       "label": "C",
+       "content": "$225°$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "331f7212-dbc3-5198-b545-34ac8d6f20b4",
+       "label": "D",
+       "content": "$315°$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d4e572c-822e-5055-bb7a-edbe6642ab91",
+   "topic": "Angles of Elevation and Depression",
+   "title": "Angles of Elevation and Depression: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on angles of elevation and depression, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 307,
+   "questions": [
+    {
+     "id": "3a11960c-e8f5-5b71-ad0b-0fc89061fd7f",
+     "key": "maths-elevation-11",
+     "stem": "A tower is 50 m high. From a point on level ground, the angle of elevation of its top is 35°. How far is the point from the foot of the tower, to the nearest metre?",
+     "image_url": null,
+     "explanation": "$\\tan 35° = \\dfrac{\\text{height}}{\\text{distance}}$, so distance $= \\dfrac{50}{\\tan 35°} = \\dfrac{50}{0.7002} = 71.4 \\approx 71$ m\n\n**Why the other options are wrong**\n\n- $35$ m: You multiplied by $\\tan 35°$. The height is opposite the angle, so distance $= \\dfrac{50}{\\tan 35°}$.\n- $87$ m: You used $\\sin 35°$, which gives the line of sight from the point to the top.\n- $61$ m: You used $\\cos 35°$. Height and ground distance are opposite and adjacent, so use $\\tan$.",
+     "position": 1,
+     "options": [
+      {
+       "id": "9cd4f894-0989-52aa-8bbc-f13f3e4e1711",
+       "label": "A",
+       "content": "$35$ m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1a454f1c-b991-5896-b834-6274840fdea2",
+       "label": "B",
+       "content": "$61$ m",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "44645373-cd23-5a69-be8c-b0ad9dff59a5",
+       "label": "C",
+       "content": "$71$ m",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "d0228eb9-0b6b-5880-986b-bf60936eab0b",
+       "label": "D",
+       "content": "$87$ m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "3349dbb2-4354-53a0-a3c1-f26fc272d1cf",
+     "key": "maths-elevation-12",
+     "stem": "From the top of a building 24 m high, the angle of depression of a point on the level ground is 60°. How far is the point from the foot of the building, correct to one decimal place?",
+     "image_url": null,
+     "explanation": "The angle of depression from the top equals the angle of elevation from the point: 60°.\n\n$\\tan 60° = \\dfrac{24}{d}$, so $d = \\dfrac{24}{1.732} = 13.86 \\approx 13.9$ m\n\n**Why the other options are wrong**\n\n- $41.6$ m: You multiplied by $\\tan 60°$. Distance $= \\dfrac{24}{\\tan 60°}$.\n- $27.7$ m: $\\dfrac{24}{\\sin 60°}$ is the line of sight from the top of the building to the point.\n- $12.0$ m: You used $24\\cos 60°$. The 24 m is the height, opposite the angle at the point.",
+     "position": 2,
+     "options": [
+      {
+       "id": "96c19bc8-f70f-5df0-8c80-f0370a0a54f5",
+       "label": "A",
+       "content": "$12.0$ m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "63f42155-0bd8-5dc5-beaf-c52c86e74aa9",
+       "label": "B",
+       "content": "$13.9$ m",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "696f74f8-b0bc-58e4-b9c7-a376bca0aff0",
+       "label": "C",
+       "content": "$27.7$ m",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "64878ee2-a9dd-5cb2-96dd-daa55dff6603",
+       "label": "D",
+       "content": "$41.6$ m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "24ea6b02-2182-576d-b772-8e444c94c4a2",
+     "key": "maths-elevation-13",
+     "stem": "$A$ and $B$ are on level ground on opposite sides of a vertical tower 30 m high, in line with its foot. The angles of elevation of the top of the tower from $A$ and $B$ are 30° and 45°. Find $|AB|$, correct to one decimal place.",
+     "image_url": null,
+     "explanation": "Distance from $A$: $\\dfrac{30}{\\tan 30°} = 51.96$ m. Distance from $B$: $\\dfrac{30}{\\tan 45°} = 30$ m.\n\nThey are on opposite sides, so $|AB| = 51.96 + 30 = 81.96 \\approx 82.0$ m\n\n**Why the other options are wrong**\n\n- $22.0$ m: You subtracted, as if $A$ and $B$ were on the same side. On opposite sides, add the distances.\n- $52.0$ m: 52.0 m is only the distance from $A$ to the tower. Add the distance from $B$.\n- $47.3$ m: You multiplied by the tangents. Each distance is $\\dfrac{30}{\\tan\\theta}$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "46a7a49e-5bc5-5902-a346-e846f8e429e9",
+       "label": "A",
+       "content": "$22.0$ m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6d20f92d-851e-5038-9750-819d41f11f5d",
+       "label": "B",
+       "content": "$47.3$ m",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "5cb5a7d7-017d-5104-beac-b0bee1ea06b3",
+       "label": "C",
+       "content": "$52.0$ m",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "55d8be66-f8cb-5b71-a970-00984d3b7152",
+       "label": "D",
+       "content": "$82.0$ m",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c20efc2b-d4e8-5af8-97bc-09f736aac653",
+     "key": "maths-elevation-14",
+     "stem": "A ramp rises 2.4 m over a horizontal distance of 7 m. Find the angle the ramp makes with the horizontal, correct to the nearest degree.",
+     "image_url": null,
+     "explanation": "The rise is opposite the angle and the horizontal distance is adjacent:\n\n$\\tan\\theta = \\dfrac{2.4}{7} = 0.3429$, so $\\theta = 18.9° \\approx 19°$\n\n**Why the other options are wrong**\n\n- $20°$: You used $\\sin$, treating 7 m as the sloping length. 7 m is the horizontal distance, so use $\\tan$.\n- $71°$: You used $\\tan\\theta = \\dfrac{7}{2.4}$, which gives the angle with the vertical.\n- $70°$: You used $\\cos\\theta = \\dfrac{2.4}{7}$. The rise is opposite the angle and the 7 m is adjacent.",
+     "position": 4,
+     "options": [
+      {
+       "id": "aa6b5c40-712e-5973-b0e8-5f26d52f53ae",
+       "label": "A",
+       "content": "$19°$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "91c8f738-b844-5509-af2c-2fc69e14f70c",
+       "label": "B",
+       "content": "$20°$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "657dfa92-4990-512f-b745-cacc6d4ac54f",
+       "label": "C",
+       "content": "$70°$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "af3794ea-bfaf-526a-a5b7-f3c5cad0bfb1",
+       "label": "D",
+       "content": "$71°$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "24559a1c-25f1-51e4-b6ba-bc68985e0dcc",
+     "key": "maths-elevation-15",
+     "stem": "From the top of a tower 20 m high, the angles of depression of the top and the foot of a shorter building on the same level ground are 30° and 60°. Find the height of the building, to the nearest metre.",
+     "image_url": null,
+     "explanation": "Horizontal distance: $d = \\dfrac{20}{\\tan 60°} = 11.55$ m.\n\nThe top of the building is below the top of the tower by $d \\tan 30° = 11.55 \\times 0.5774 = 6.67$ m.\n\nHeight of the building $= 20 - 6.67 = 13.33 \\approx 13$ m\n\n**Why the other options are wrong**\n\n- $7$ m: 6.7 m is how far the top of the building is below the top of the tower. Subtract it from 20 m.\n- $8$ m: You subtracted the horizontal distance (11.5 m) from the height. Use the distance to find the drop to the top of the building first.\n- $27$ m: You added the drop to the tower's height. The building is shorter, so subtract.",
+     "position": 5,
+     "options": [
+      {
+       "id": "8aab12bd-db09-54cf-be29-2feefef1e416",
+       "label": "A",
+       "content": "$7$ m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d6f595cf-22df-57a4-8d56-b3f289c68c80",
+       "label": "B",
+       "content": "$8$ m",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "cc72d642-9159-5969-88e5-fe37f2053fde",
+       "label": "C",
+       "content": "$13$ m",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "a559cfb5-5af8-5181-aa35-77d35655da85",
+       "label": "D",
+       "content": "$27$ m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "475c4d73-7406-5354-83ed-20d4663b8ddd",
+   "topic": "Graphs of Linear and Quadratic Functions",
+   "title": "Graphs of Linear and Quadratic Functions: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on graphs of linear and quadratic functions, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 308,
+   "questions": [
+    {
+     "id": "30e6e8b6-6dab-5671-9c8f-8b968a5fb2b4",
+     "key": "maths-graphs-11",
+     "stem": "Which of these lines is parallel to $y = 3x - 4$?",
+     "image_url": null,
+     "explanation": "Lines are parallel when their gradients are equal. $y = 3x - 4$ has gradient 3.\n\nOf the options, only $y = 3x + 2$ has gradient 3. It crosses the $y$-axis at 2 instead of $-4$.\n\n**Why the other options are wrong**\n\n- $y = -3x + 2$: Parallel lines have the same gradient, 3, not $-3$.\n- $y = -\\dfrac{1}{3}x - 4$: A gradient of $-\\dfrac{1}{3}$ makes the line perpendicular to $y = 3x - 4$, not parallel.\n- $y = 4x - 3$: Parallel lines share the gradient (the number in front of $x$), not the constant.",
+     "position": 1,
+     "options": [
+      {
+       "id": "18ce0f30-ccbf-544e-9312-dd3060f200ba",
+       "label": "A",
+       "content": "$y = -3x + 2$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "caea589c-80ae-5145-90ad-72f9bbf05255",
+       "label": "B",
+       "content": "$y = 3x + 2$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "62315cda-3e00-5b4e-8006-cc7b6b57c1d4",
+       "label": "C",
+       "content": "$y = -\\dfrac{1}{3}x - 4$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7b7a23d9-dc9a-5fee-b33b-99d289a329a0",
+       "label": "D",
+       "content": "$y = 4x - 3$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "2c0f4567-2588-5aad-8bec-39a6a3d8e8a8",
+     "key": "maths-graphs-12",
+     "stem": "In a table of values for $y = x^{2} - 3x$, what is the value of $y$ when $x = -2$?",
+     "image_url": null,
+     "explanation": "$y = (-2)^{2} - 3(-2) = 4 + 6 = 10$\n\n**Why the other options are wrong**\n\n- $2$: You took $(-2)^{2}$ as $-4$. The square of a negative number is positive.\n- $-2$: You took $-3 \\times (-2)$ as $-6$. A negative times a negative is positive.\n- $-10$: You made both sign slips: $(-2)^{2} = 4$ and $-3 \\times (-2) = +6$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "58f90c17-c19e-5b89-bd35-3ea39f472eba",
+       "label": "A",
+       "content": "$-10$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f1c2b6cf-98df-5264-838d-347be773d6ed",
+       "label": "B",
+       "content": "$-2$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "10c89c0c-de98-5428-8dac-7a6bc277b184",
+       "label": "C",
+       "content": "$2$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "34488890-f778-57bf-b5ee-1e56c4d61c66",
+       "label": "D",
+       "content": "$10$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4d7594b4-ccf9-5507-bda0-30093efde6ec",
+     "key": "maths-graphs-13",
+     "stem": "For what values of $x$ is $x^{2} - 2x - 3$ negative?",
+     "image_url": null,
+     "explanation": "$x^{2} - 2x - 3 = (x + 1)(x - 3)$, so the curve $y = x^{2} - 2x - 3$ cuts the $x$-axis at $x = -1$ and $x = 3$.\n\nThe curve is U-shaped, so it is below the $x$-axis between its roots: $-1 < x < 3$.\n\nCheck with $x = 0$: $0 - 0 - 3 = -3$, negative. ✓\n\n**Why the other options are wrong**\n\n- $x < -1$ or $x > 3$: Those are the values where the curve is above the $x$-axis (positive). The U-shaped curve dips below the axis between its roots.\n- $-3 < x < 1$: The roots are $-1$ and $3$, from $(x + 1)(x - 3) = 0$. You reversed the signs.\n- $-1 \\leq x \\leq 3$: At $x = -1$ and $x = 3$ the expression is 0, which is not negative, so the end points are left out.",
+     "position": 3,
+     "options": [
+      {
+       "id": "d39c6ce7-8109-5b83-8e49-4876ec4009c7",
+       "label": "A",
+       "content": "$x < -1$ or $x > 3$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "78a860fe-7526-5ae9-8188-b37e08dbe63c",
+       "label": "B",
+       "content": "$-3 < x < 1$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "f7ce8120-0e69-563b-bbae-395dbb7cf5c8",
+       "label": "C",
+       "content": "$-1 \\leq x \\leq 3$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a001d648-8b23-57af-bda5-3fc102a72020",
+       "label": "D",
+       "content": "$-1 < x < 3$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ee1b8538-1f92-50c1-bc5b-bc7b67446fb9",
+     "key": "maths-graphs-14",
+     "stem": "Find the maximum value of $y = 5 + 4x - x^{2}$.",
+     "image_url": null,
+     "explanation": "The turning point is at $x = -\\dfrac{b}{2a} = -\\dfrac{4}{2(-1)} = 2$.\n\n$y = 5 + 4(2) - 2^{2} = 5 + 8 - 4 = 9$\n\nThe coefficient of $x^{2}$ is negative, so the curve is n-shaped and this is a maximum.\n\n**Why the other options are wrong**\n\n- $2$: $x = 2$ is where the maximum occurs. Substitute it to find the maximum value of $y$.\n- $5$: 5 is where the curve cuts the $y$-axis ($x = 0$), not its highest point.\n- $-7$: You used $x = -2$. The turning point is at $x = -\\dfrac{b}{2a} = -\\dfrac{4}{2 \\times (-1)} = 2$.",
+     "position": 4,
+     "options": [
+      {
+       "id": "8bd14325-ec90-5413-804a-bc4ba686908f",
+       "label": "A",
+       "content": "$-7$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1a6ac071-f455-5b52-b70d-b895443ddff9",
+       "label": "B",
+       "content": "$2$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "59c80b42-ead2-5772-bcc2-d73c4c7e5d65",
+       "label": "C",
+       "content": "$5$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "49e93643-e411-5170-86a1-614795d97f00",
+       "label": "D",
+       "content": "$9$",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "200d2e8b-787e-50df-9249-cc270ada95e2",
+     "key": "maths-graphs-15",
+     "stem": "A straight line passes through the points $(0, 3)$ and $(2, 7)$. Find its equation.",
+     "image_url": null,
+     "explanation": "Gradient $m = \\dfrac{7 - 3}{2 - 0} = 2$. The line passes through $(0, 3)$, so $c = 3$.\n\n$y = 2x + 3$. Check with $(2, 7)$: $2(2) + 3 = 7$. ✓\n\n**Why the other options are wrong**\n\n- $y = 3x + 2$: You swapped the gradient and the intercept. The gradient is $\\dfrac{7 - 3}{2 - 0} = 2$; the line cuts the $y$-axis at 3.\n- $y = \\dfrac{1}{2}x + 3$: You divided the change in $x$ by the change in $y$. Gradient $= \\dfrac{\\text{change in } y}{\\text{change in } x}$.\n- $y = 2x + 7$: The intercept is the $y$-value when $x = 0$, which is 3, not 7.",
+     "position": 5,
+     "options": [
+      {
+       "id": "fc13a582-60ac-5d6e-82b6-e74215e3497e",
+       "label": "A",
+       "content": "$y = 2x + 3$",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "17d9a285-acbf-5476-9522-e856915724d6",
+       "label": "B",
+       "content": "$y = 3x + 2$",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "b84542d0-d6a5-5921-837b-074a012e3f74",
+       "label": "C",
+       "content": "$y = \\dfrac{1}{2}x + 3$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "9137c121-5c23-50bf-9571-5169440c5c4a",
+       "label": "D",
+       "content": "$y = 2x + 7$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1d1c24b6-dcdf-5899-8438-6d65f17f53c8",
+   "topic": "Construction",
+   "title": "Construction: practice set 3",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on construction, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 309,
+   "questions": [
+    {
+     "id": "676b29fb-28d4-542d-9465-1ccb3bb2b1e0",
+     "key": "maths-construction-11",
+     "stem": "Angles of 90° and 120° are constructed at the same point on the same line. Which angle is obtained by bisecting the angle between their arms and adding it to 90°?",
+     "image_url": null,
+     "explanation": "The gap between the 90° and 120° arms is 30°. Bisecting it gives 15°.\n\n$90° + 15° = 105°$. This is how a 105° angle is usually constructed.\n\n**Why the other options are wrong**\n\n- 30°: 30° is the angle between the arms. Bisect it (15°) and add the result to 90°.\n- 210°: You added 90° and 120°. The construction bisects the gap between them.\n- 15°: 15° is half the gap between the arms. Add it to 90°.",
+     "position": 1,
+     "options": [
+      {
+       "id": "8433105f-0214-5b36-8699-9cf92507492f",
+       "label": "A",
+       "content": "15°",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "16a118ca-22a2-5842-860f-f2a0f79ad0ee",
+       "label": "B",
+       "content": "30°",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "030ef84d-d5d8-5528-8afc-8cdb2bc734cc",
+       "label": "C",
+       "content": "105°",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "24aa5d41-443c-5562-9cdf-ddbc2e714876",
+       "label": "D",
+       "content": "210°",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "61fc94bf-a8fa-5617-8fff-2ec9e5363a23",
+     "key": "maths-construction-12",
+     "stem": "A triangle $ABC$ is constructed with $|AB| = 8$ cm, $\\angle ABC = 90°$ and $|BC| = 6$ cm. What length should $|AC|$ measure?",
+     "image_url": null,
+     "explanation": "The right angle is at $B$, so $AC$ is the hypotenuse.\n\n$|AC| = \\sqrt{8^{2} + 6^{2}} = \\sqrt{100} = 10$ cm. Measuring your construction should give about 10 cm.\n\n**Why the other options are wrong**\n\n- $14$ cm: You added the two sides. Use Pythagoras for the hypotenuse.\n- $2$ cm: You subtracted the two sides. Use Pythagoras for the hypotenuse.\n- $5.3$ cm: You subtracted the squares. $AC$ is the hypotenuse (opposite the right angle), so add them.",
+     "position": 2,
+     "options": [
+      {
+       "id": "ac950a6a-36f4-5d00-b9e2-e4a57f2ceebf",
+       "label": "A",
+       "content": "$2$ cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "25544f98-4237-552f-bd81-019424106507",
+       "label": "B",
+       "content": "$5.3$ cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "4d197123-7a18-5cf4-8c73-608088fdae00",
+       "label": "C",
+       "content": "$10$ cm",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "ab6b770f-6aa6-5005-aed2-fb7ce7d26693",
+       "label": "D",
+       "content": "$14$ cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "08558cd0-b00f-5641-a5e2-3fae476c63e9",
+     "key": "maths-construction-13",
+     "stem": "To construct the perpendicular from a point $P$ to a line $AB$ (with $P$ not on the line), what is the first step?",
+     "image_url": null,
+     "explanation": "1. With centre $P$, draw an arc cutting $AB$ at two points, $X$ and $Y$.\n2. With centres $X$ and $Y$ and equal radii, draw arcs that meet on the other side of $AB$, at $Q$.\n3. Join $PQ$. It is perpendicular to $AB$.\n\n**Why the other options are wrong**\n\n- Draw a line from $P$ to the mid-point of $AB$: The line to the mid-point is not perpendicular to $AB$ unless $P$ happens to be directly above it.\n- Measure 90° at $P$ with a protractor: A construction uses only a ruler and a pair of compasses. A protractor is not allowed.\n- With centre $A$, draw an arc through $P$: An arc centred at $A$ alone cannot fix the foot of the perpendicular. Start with an arc centred at $P$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "99aec72c-dc53-59bd-9706-57465377c457",
+       "label": "A",
+       "content": "Draw a line from $P$ to the mid-point of $AB$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6f7e3ef6-056d-54ba-b723-61fa30b28e15",
+       "label": "B",
+       "content": "With centre $P$, draw an arc that cuts $AB$ at two points",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "a3d492e3-7e54-5686-874f-b5b290034505",
+       "label": "C",
+       "content": "Measure 90° at $P$ with a protractor",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "286fbd94-e152-54e6-a9bf-75f7d0206056",
+       "label": "D",
+       "content": "With centre $A$, draw an arc through $P$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7effc52a-d251-5e0c-b8d6-b179db3f7f3b",
+     "key": "maths-construction-14",
+     "stem": "A regular hexagon is constructed inside a circle of radius 4 cm by stepping the compasses round the circle. What should the compasses be set to?",
+     "image_url": null,
+     "explanation": "A regular hexagon is made of six equilateral triangles meeting at the centre, so each side equals the radius.\n\nSet the compasses to 4 cm and step them round the circle six times.\n\n**Why the other options are wrong**\n\n- $8$ cm: 8 cm is the diameter. The side of a regular hexagon in a circle equals the radius.\n- $2$ cm: 2 cm is half the radius. The side of the hexagon equals the radius.\n- $6$ cm: 6 is the number of sides, not a length.",
+     "position": 4,
+     "options": [
+      {
+       "id": "87769584-eb80-5810-affc-ec6a0ffb334a",
+       "label": "A",
+       "content": "$2$ cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "013885e7-1a6d-5cd4-8b1c-a241bc6d8ceb",
+       "label": "B",
+       "content": "$4$ cm",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "b66524fa-07d7-55c2-b7a6-73a361b896c2",
+       "label": "C",
+       "content": "$6$ cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "e6783f9c-8946-57a2-bc24-dbf94f2faee8",
+       "label": "D",
+       "content": "$8$ cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "37c538ab-e83b-5dab-9794-db16b2434b0f",
+     "key": "maths-construction-15",
+     "stem": "Starting from a constructed angle of 60°, how many bisections are needed to obtain an angle of $7\\dfrac{1}{2}°$?",
+     "image_url": null,
+     "explanation": "Each bisection halves the angle: $60° \\to 30° \\to 15° \\to 7\\dfrac{1}{2}°$.\n\nThat is 3 bisections.\n\n**Why the other options are wrong**\n\n- $2$: Two bisections give $60° \\to 30° \\to 15°$. One more is needed.\n- $4$: Four bisections give $3\\dfrac{3}{4}°$, which is too small.\n- $8$: You divided 60 by 7.5. Each bisection halves the angle; it does not cut it into equal parts.",
+     "position": 5,
+     "options": [
+      {
+       "id": "a6597fa7-b61d-539f-b6cb-e3f0b963489d",
+       "label": "A",
+       "content": "$2$",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b2279412-4dfb-564d-b627-27141506fd6a",
+       "label": "B",
+       "content": "$3$",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "fcd77bb1-9639-535c-8155-b74dd0e509a4",
+       "label": "C",
+       "content": "$4$",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "0e88b421-22c9-561f-954a-8719f496ff63",
+       "label": "D",
+       "content": "$8$",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "version": "110487a15f29"
+}
