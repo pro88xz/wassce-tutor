@@ -12,6 +12,8 @@ import { Breadcrumbs } from '@/components/public/Breadcrumbs'
 import { StartCta } from '@/components/public/StartCta'
 import { QuestionCard } from '@/components/public/QuestionCard'
 import { QuestionScore } from '@/components/public/QuestionScore'
+import { TheoryQuestions } from '@/components/public/TheoryQuestions'
+import { theoryQuestions } from '@/content/theory-questions'
 import { markdownWithMath, plainText as plain, splitExplanation } from '@/lib/question-text'
 import { WaecPastPapers } from '@/components/WaecPastPapers'
 import { fetchTopicQuestionsPage, keyTermsPath, lessonPath, questionsPath, subjectPath, topicPath } from '@/lib/public-content'
@@ -53,9 +55,12 @@ function describe(data: TopicQuestionsPageData): string {
   const { subject, topic, questions } = data
   const n = questions.length
   const diagrams = questions.filter((q) => q.image_url).length
+  const theory = theoryQuestions(subject.slug, topic.slug).length
   const first = plain(questions[0].stem)
   return fitDescription([
-    `${n} WASSCE ${subject.name} questions on ${topic.name.toLowerCase()} with answers and full working${diagrams ? `, ${diagrams === 1 ? 'one with a diagram' : `${diagrams} with diagrams`}` : ''}.`,
+    theory
+      ? `${n} WASSCE ${subject.name} objective questions on ${topic.name.toLowerCase()} and ${theory} Paper 2 theory questions, with answers and full working.`
+      : `${n} WASSCE ${subject.name} questions on ${topic.name.toLowerCase()} with answers and full working${diagrams ? `, ${diagrams === 1 ? 'one with a diagram' : `${diagrams} with diagrams`}` : ''}.`,
     hasAudio(data) ? 'Hear every word in standard British English.' : '',
     'Free, with why each wrong option is wrong.',
     `Question 1: ${first.length > 70 ? `${first.slice(0, first.lastIndexOf(' ', 70))}…` : first}`,
@@ -102,6 +107,7 @@ function TopicQuestionsPage() {
   const { subject, topic, questions, previousQuestions, nextQuestions } = data
   const { palette } = subjectTheme(subject.slug)
   const diagrams = questions.filter((q) => q.image_url).length
+  const theory = theoryQuestions(subject.slug, topic.slug)
   const firstLesson = topic.lessons[0]
   // Each question's result, for the running score under the list (QuestionScore).
   // "Try them again" starts a new round: the cards are made afresh.
@@ -125,7 +131,14 @@ function TopicQuestionsPage() {
         <p className="max-w-3xl text-[17px] leading-relaxed text-muted-foreground">
           {questions.length} WASSCE-style objective questions on {topic.name.toLowerCase()}
           {diagrams > 0 ? `, ${diagrams === 1 ? 'one with a diagram' : `${diagrams} with diagrams`}` : ''}. Try each one, then open the answer: you get the
-          full working and the reason every other option is wrong. Free, with no account needed.
+          full working and the reason every other option is wrong.
+          {theory.length > 0 && (
+            <>
+              {' '}
+              Then try <a href="#theory" className="site-link">{theory.length} Paper 2 theory questions</a> with model answers.
+            </>
+          )}{' '}
+          Free, with no account needed.
         </p>
         <div className="flex flex-wrap gap-3">
           {firstLesson && (
@@ -141,8 +154,8 @@ function TopicQuestionsPage() {
           <a href={questionsPath(subject.slug)} className="site-btn site-btn-secondary">All {subject.name} questions</a>
         </div>
         <p className="rounded-xl border bg-muted/40 p-3 text-sm text-muted-foreground">
-          Original questions written by WASSCE Tutor to match the WASSCE syllabus and the exam&rsquo;s objective format. They are not WAEC past
-          papers.
+          Original questions written by WASSCE Tutor to match the WASSCE syllabus and the exam&rsquo;s {theory.length > 0 ? 'objective and theory formats' : 'objective format'}.
+          They are not WAEC past papers.
         </p>
       </header>
 
@@ -168,6 +181,8 @@ function TopicQuestionsPage() {
         revise={firstLesson ? { href: lessonPath(subject.slug, topic.slug, firstLesson.slug), label: `Revise ${topic.name}` } : undefined}
         next={nextQuestions ? { href: questionsPath(subject.slug, nextQuestions.slug), label: `Next: ${nextQuestions.name} questions` } : undefined}
       />
+
+      <TheoryQuestions questions={theory} topic={topic.name} />
 
       {(previousQuestions || nextQuestions) && (
         <nav aria-label={`More ${subject.name} questions`} className="grid gap-3 sm:grid-cols-2">
