@@ -110,7 +110,7 @@ export const GUIDE_POSTS: BlogPost[] = [
       { label: 'WAEC General Mathematics syllabus: calculators, tables and instruments (PDF, reproduced by waecsyllabus.com)', url: 'https://waecsyllabus.com/files/ssce/GENERAL%20MATHEMATICS%20OR%20MATHEMATICS%20(CORE).pdf' },
       { label: 'WAEC English Language syllabus: listening comprehension test (PDF, reproduced by waecsyllabus.com)', url: 'https://waecsyllabus.com/files/ssce/ENGLISH%20LANGUAGE.pdf' }
     ],
-    related: ['how-to-pass-wassce-mathematics', 'how-to-check-wassce-result-sierra-leone'],
+    related: ['how-to-pass-wassce-mathematics', 'how-to-check-wassce-result-sierra-leone', 'how-to-pass-wassce-government', 'how-to-pass-wassce-financial-accounting'],
     action: { heading: 'Practise every subject under exam timing before the day.', label: 'Explore subjects', href: '/wassce/subjects' }
   },
   {
