@@ -232,6 +232,17 @@ SETS += [
         "checked": "mixed",
     },
     {
+        # Practice set 2: the topics whose question pages already show in Google search.
+        "module": ROOT / "content/questions/physics/set5_p1.py",
+        "subject_slug": "physics",
+        "name": "physics_set5_p1",
+        "label": "Physics: practice set 2 for practical skills, projectiles, moments, equilibrium, free fall, lenses, kinetic theory, machines, a.c. and reflection",
+        "review": ROOT / "content/questions/physics/set5_p1.review.md",
+        "sort_from": 200,
+        "practice_set": 2,
+        "checked": "mixed",
+    },
+    {
         "module": ROOT / "content/questions/economics/set1_p1.py",
         "subject_slug": "economics",
         "name": "economics_set1_p1",

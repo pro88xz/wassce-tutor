@@ -390,6 +390,25 @@
   "questions": 136
  },
  {
+  "name": "physics_set5_p1",
+  "label": "Physics: practice set 2 for practical skills, projectiles, moments, equilibrium, free fall, lenses, kinetic theory, machines, a.c. and reflection",
+  "subject_slug": "physics",
+  "version": "29dc6bfb9108",
+  "papers": [
+   "06d69fbc-b7e7-560e-a80e-f8541122e608",
+   "07f9e84c-64ba-52cd-8833-99e3ffe12c57",
+   "c0191f7a-1bb9-53a6-97ce-38f8afbb5679",
+   "31308ccb-f4e7-5f0f-ad17-4fe6857568fd",
+   "f5c1ed49-8aeb-5138-b3de-acc9e25c7cf2",
+   "145c9a72-c1d1-587c-b947-48c3dd389160",
+   "3eafbb61-d529-5405-b1e1-c5ceb816e200",
+   "a2115f30-cd06-520f-9c31-2af69ff6a8db",
+   "edcb23d3-3408-561f-bd1b-a1f8372bbd0d",
+   "e20995f9-168c-5ddc-a733-b62cc92a8bc7"
+  ],
+  "questions": 50
+ },
+ {
   "name": "economics_set1_p1",
   "label": "Economics: set 1 (foundations and production)",
   "subject_slug": "economics",

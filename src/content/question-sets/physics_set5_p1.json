@@ -1,0 +1,2008 @@
+{
+ "name": "physics_set5_p1",
+ "label": "Physics: practice set 2 for practical skills, projectiles, moments, equilibrium, free fall, lenses, kinetic theory, machines, a.c. and reflection",
+ "subject_slug": "physics",
+ "papers": [
+  {
+   "id": "06d69fbc-b7e7-560e-a80e-f8541122e608",
+   "topic": "Practical Physics Skills",
+   "title": "Practical Physics Skills: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on practical physics skills, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 200,
+   "questions": [
+    {
+     "id": "1418c285-c9ec-58b7-a757-944141f3d529",
+     "key": "phy-prc-09",
+     "stem": "In a table of results, which is the correct heading for a column of lengths measured in centimetres?",
+     "image_url": null,
+     "explanation": "Column headings are written as quantity / unit, so lengths in centimetres are headed l / cm. The numbers in the column are then plain numbers.\n\n**Why the other options are wrong**\n\n- l: A heading needs the unit as well as the quantity.\n- cm / l: The quantity comes first, then the unit: quantity / unit.\n- cm: A heading needs the quantity (l) as well as its unit.",
+     "position": 1,
+     "options": [
+      {
+       "id": "b1a02ec0-7d91-57bb-98a1-8720dc80b8e0",
+       "label": "A",
+       "content": "l / cm",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "0546bae5-f5dc-5569-96f9-f2fd8d5ec2eb",
+       "label": "B",
+       "content": "l",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "4dab88d2-9bad-5131-9673-0ea14701105c",
+       "label": "C",
+       "content": "cm / l",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "f0982d61-281e-547a-9bde-0e379d537eec",
+       "label": "D",
+       "content": "cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "739a3d9a-9a25-5794-98d5-2592a399f803",
+     "key": "phy-prc-10",
+     "stem": "A student times 20 oscillations of a pendulum three times and gets 31.8 s, 32.2 s and 32.0 s. What is the period of the pendulum?",
+     "image_url": null,
+     "explanation": "Mean time for 20 oscillations $= \\dfrac{31.8 + 32.2 + 32.0}{3} = 32.0$ s. Period $T = \\dfrac{32.0}{20} = 1.6$ s.\n\n**Why the other options are wrong**\n\n- 32 s: 32 s is the mean time for 20 oscillations. Divide by 20 to get one period.\n- 0.625 s: You divided 20 by 32. That gives the frequency, not the period.\n- 3.2 s: You divided by 10 instead of by the 20 oscillations timed.",
+     "position": 2,
+     "options": [
+      {
+       "id": "3793394c-113a-56b0-85e1-303ad9b52853",
+       "label": "A",
+       "content": "0.625 s",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b29cdc6d-7ebe-5a78-83f2-1f42aaacb581",
+       "label": "B",
+       "content": "1.6 s",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "cb14db79-694e-5a0d-a652-26ced9665043",
+       "label": "C",
+       "content": "3.2 s",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "bc9db1ce-5643-518c-a111-89784bee364c",
+       "label": "D",
+       "content": "32 s",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d9d4329b-98b2-5ca6-a3b9-a8e15f1932a2",
+     "key": "phy-prc-11",
+     "stem": "A graph of p.d. V (vertical axis, in volts) against current I (horizontal axis, in amperes) is a straight line through the points (0.20 A, 1.2 V) and (1.00 A, 5.2 V). What resistance does its gradient give?",
+     "image_url": null,
+     "explanation": "Gradient $= \\dfrac{\\Delta V}{\\Delta I} = \\dfrac{5.2 - 1.2}{1.00 - 0.20} = \\dfrac{4.0}{0.80} = 5\\ \\Omega$.\n\n**Why the other options are wrong**\n\n- 0.2 Ω: You divided the change in I by the change in V. Gradient = change in the vertical quantity ÷ change in the horizontal one.\n- 5.2 Ω: You divided the coordinates of one point, 5.2 ÷ 1.00. The line does not pass through the origin, so use two points.\n- 6 Ω: You divided the coordinates of one point, 1.2 ÷ 0.20. Use the change between two points.",
+     "position": 3,
+     "options": [
+      {
+       "id": "5fec64bb-3b16-5826-9180-9fb9a84bb9a8",
+       "label": "A",
+       "content": "0.2 Ω",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d732b728-a727-5db2-a83f-b3f935c356ed",
+       "label": "B",
+       "content": "5 Ω",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "1cc15002-4b14-5b00-b388-c8fdae13ef48",
+       "label": "C",
+       "content": "5.2 Ω",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "af4c0d8b-8d08-59bb-9af8-6c6eb5866252",
+       "label": "D",
+       "content": "6 Ω",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "5f350e6f-362f-5cf7-aadf-9e52a524e2d8",
+     "key": "phy-prc-12",
+     "stem": "The main reason for repeating a measurement and taking the average is to",
+     "image_url": null,
+     "explanation": "Random errors scatter readings above and below the true value, so the average of several readings is closer to it. Systematic errors, such as a zero error, are not reduced by averaging.\n\n**Why the other options are wrong**\n\n- remove zero errors: A zero error is systematic: it shifts every reading the same way, so averaging does not remove it. Correct each reading instead.\n- make the readings exact: No measurement is exact; averaging only reduces the scatter.\n- remove parallax error: Parallax is avoided by placing the eye directly in line with the mark, not by averaging.",
+     "position": 4,
+     "options": [
+      {
+       "id": "064a3841-8abc-5e77-a747-f6ba8e4cffb4",
+       "label": "A",
+       "content": "reduce random errors",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "673e1692-c267-5397-a02b-92272bb2f5df",
+       "label": "B",
+       "content": "remove zero errors",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "232b80b4-8956-52b6-8d90-23324da0431a",
+       "label": "C",
+       "content": "make the readings exact",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b796162d-3716-5b10-9294-5ca5a4200125",
+       "label": "D",
+       "content": "remove parallax error",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a07b6fb8-ab4d-5efe-a3fa-7877336d8aad",
+     "key": "phy-prc-13",
+     "stem": "A micrometer screw gauge reads +0.02 mm when its jaws are closed. With a wire between the jaws it reads 3.47 mm. What is the diameter of the wire?",
+     "image_url": null,
+     "explanation": "True reading = reading − zero error $= 3.47 - 0.02 = 3.45$ mm.\n\n**Why the other options are wrong**\n\n- 3.49 mm: You added the zero error. A positive zero error means every reading is too large, so subtract it.\n- 3.47 mm: You ignored the zero error. Correct the reading by subtracting +0.02 mm.\n- 3.27 mm: You subtracted 0.2 mm. The zero error is 0.02 mm, two hundredths of a millimetre.",
+     "position": 5,
+     "options": [
+      {
+       "id": "0f7af610-5587-533a-a3b4-785113a7d841",
+       "label": "A",
+       "content": "3.27 mm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1a129d67-27f4-5e08-ba54-790c7a3b2c6d",
+       "label": "B",
+       "content": "3.45 mm",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "317bc0af-d0f3-5dc4-bc58-c1046d20f15b",
+       "label": "C",
+       "content": "3.47 mm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4848b245-f80f-5aa5-a9d9-173cd3604a02",
+       "label": "D",
+       "content": "3.49 mm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "07f9e84c-64ba-52cd-8833-99e3ffe12c57",
+   "topic": "Projectile Motion",
+   "title": "Projectile Motion: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on projectile motion, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 201,
+   "questions": [
+    {
+     "id": "746d58d0-bd22-5911-aef5-ed1f8dd0f529",
+     "key": "phy-proj-09",
+     "stem": "A stone is thrown horizontally at 15 m s⁻¹ from the top of a tower and hits the ground 2 s later. How high is the tower? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "Vertically the stone starts from rest: $h = \\tfrac{1}{2}gt^{2} = \\tfrac{1}{2} \\times 10 \\times 2^{2} = 20\\ \\text{m}$.\n\n**Why the other options are wrong**\n\n- 30 m: 30 m is the horizontal distance, $15 \\times 2$. The height depends only on the vertical motion.\n- 40 m: You left out the ½: $h = \\dfrac{1}{2}gt^{2}$.\n- 10 m: You used $\\dfrac{1}{2}gt$. The time must be squared.",
+     "position": 1,
+     "options": [
+      {
+       "id": "7ceb81a7-6e24-52a3-a455-9de6d0f088b9",
+       "label": "A",
+       "content": "10 m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "005b1453-abff-5156-bb19-379329b8bebd",
+       "label": "B",
+       "content": "20 m",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "d3d93d5b-bba2-5994-a049-7e462a955836",
+       "label": "C",
+       "content": "30 m",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "db9e8693-cd0d-55f2-8c0d-906fadbb7085",
+       "label": "D",
+       "content": "40 m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c9160f52-a6cd-5102-8c98-d7dfcdf25308",
+     "key": "phy-proj-10",
+     "stem": "A ball is projected at 20 m s⁻¹ at 30° to the horizontal from level ground. What is its horizontal range? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "$R = \\dfrac{u^{2}\\sin 2\\theta}{g} = \\dfrac{400 \\times \\sin 60°}{10} = 40 \\times 0.866 = 34.6\\ \\text{m}$.\n\n**Why the other options are wrong**\n\n- 20 m: You used $\\sin 30°$. The range formula uses $\\sin 2\\theta = \\sin 60°$.\n- 40 m: 40 m is the maximum range, at 45°. At 30° the range is less.\n- 17.3 m: You used $\\dfrac{u^{2}\\sin\\theta\\cos\\theta}{g}$ and lost the 2: $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "b47ab7fd-8ebd-5828-b6d5-276040ad918e",
+       "label": "A",
+       "content": "17.3 m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "ebbf5bc2-a17a-50bd-8300-958be73d4cb6",
+       "label": "B",
+       "content": "20 m",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "3f47dc34-f93a-520f-8f90-739fff22142f",
+       "label": "C",
+       "content": "34.6 m",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "76a453a7-f3b4-5d06-a5d0-4cede45d2ba2",
+       "label": "D",
+       "content": "40 m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "60107eb3-e44c-5286-85a1-8607d486f741",
+     "key": "phy-proj-11",
+     "stem": "A projectile is fired at 40 m s⁻¹ at 60° to the horizontal. What is the horizontal component of its velocity?",
+     "image_url": null,
+     "explanation": "Horizontal component $= u\\cos\\theta = 40 \\cos 60° = 40 \\times 0.5 = 20\\ \\text{m s}^{-1}$.\n\n**Why the other options are wrong**\n\n- 34.6 m s⁻¹: You used $\\sin 60°$, which gives the vertical component.\n- 40 m s⁻¹: 40 m s⁻¹ is the full speed along the direction of projection, not its horizontal part.\n- 80 m s⁻¹: You divided by $\\cos 60°$. The component is $u\\cos\\theta$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "d8491d38-ccf7-5265-aa41-85ad87e8f36f",
+       "label": "A",
+       "content": "20 m s⁻¹",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "b9fa9172-908a-5069-b604-123231df5d69",
+       "label": "B",
+       "content": "34.6 m s⁻¹",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ede31492-98ae-506c-ab1d-2a56b063c94e",
+       "label": "C",
+       "content": "40 m s⁻¹",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7bd29d5b-a30b-513b-b30e-fe98e2ae8fc2",
+       "label": "D",
+       "content": "80 m s⁻¹",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "47f4830e-f838-5fdd-bed0-7e507d24fa57",
+     "key": "phy-proj-12",
+     "stem": "Air resistance is neglected. At the highest point of its path, the acceleration of a projectile is",
+     "image_url": null,
+     "explanation": "The only force on the projectile is its weight, so its acceleration is g, vertically downwards, at every point, including the top.\n\n**Why the other options are wrong**\n\n- zero: Only the vertical velocity is zero at the top. Gravity still acts, so the acceleration is g.\n- g, directed horizontally: Gravity acts vertically downwards at every point of the path.\n- less than g, because the body is moving sideways: The horizontal motion does not change the acceleration due to gravity.",
+     "position": 4,
+     "options": [
+      {
+       "id": "59787ade-dd00-56d2-8146-321ac75c1627",
+       "label": "A",
+       "content": "g, directed vertically downwards",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "b2a5ee40-1153-5e7e-8c57-e39970f738d3",
+       "label": "B",
+       "content": "zero",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "e2ce4e0e-952b-5ccf-933d-6ea61c82b877",
+       "label": "C",
+       "content": "g, directed horizontally",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4a5dab88-9121-546b-90c2-38f9506ba4db",
+       "label": "D",
+       "content": "less than g, because the body is moving sideways",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "9b799226-9009-55a0-b268-49f8ceabd938",
+     "key": "phy-proj-13",
+     "stem": "A ball rolls off a horizontal table 1.25 m high and lands 2.0 m from the foot of the table. With what speed did it leave the table? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "Time of fall: $1.25 = \\tfrac{1}{2} \\times 10 \\times t^{2} \\Rightarrow t = 0.5\\ \\text{s}$. Speed $= \\dfrac{2.0}{0.5} = 4\\ \\text{m s}^{-1}$.\n\n**Why the other options are wrong**\n\n- 1 m s⁻¹: You multiplied the distance by the time. Speed = distance ÷ time.\n- 1.6 m s⁻¹: You divided the distance by the height. First find the time of fall from the height.\n- 5.66 m s⁻¹: You left out the ½ when finding the time: $1.25 = \\dfrac{1}{2} \\times 10 \\times t^{2}$ gives $t = 0.5$ s.",
+     "position": 5,
+     "options": [
+      {
+       "id": "e55801bf-7d9e-506d-acd4-1c0d50a366fa",
+       "label": "A",
+       "content": "1 m s⁻¹",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "34df840b-63cf-554d-8041-d568a3cd5a35",
+       "label": "B",
+       "content": "1.6 m s⁻¹",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ad8cb782-4ed8-54b3-9fcc-1c44bb2425a8",
+       "label": "C",
+       "content": "4 m s⁻¹",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "44e7ff4e-835b-5b9b-a05d-75371c1ad01a",
+       "label": "D",
+       "content": "5.66 m s⁻¹",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c0191f7a-1bb9-53a6-97ce-38f8afbb5679",
+   "topic": "Moments and Turning Effects",
+   "title": "Moments and Turning Effects: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on moments and turning effects, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 202,
+   "questions": [
+    {
+     "id": "cc640716-4fac-518d-a238-0526aeabb281",
+     "key": "phy-mom-09",
+     "stem": "A uniform metre rule is balanced at its 50 cm mark. A 0.5 N weight hangs at the 20 cm mark. How far from the pivot must a 0.3 N weight hang on the other side to keep the rule balanced?",
+     "image_url": null,
+     "explanation": "Distance of the 0.5 N weight from the pivot $= 50 - 20 = 30$ cm. Moments: $0.5 \\times 30 = 0.3 \\times d \\Rightarrow d = 50$ cm (at the 100 cm mark).\n\n**Why the other options are wrong**\n\n- 18 cm: You inverted the ratio. The lighter weight must hang further from the pivot.\n- 30 cm: Equal distances balance only equal weights.\n- 33.3 cm: You measured the 0.5 N weight's distance from the end of the rule (20 cm). Measure from the pivot: 30 cm.",
+     "position": 1,
+     "options": [
+      {
+       "id": "02fd840c-a350-5f55-bcac-1a1a29a7b7b9",
+       "label": "A",
+       "content": "18 cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "809f87ff-f7b0-5b0d-823d-456cd6507035",
+       "label": "B",
+       "content": "30 cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "9bc56695-71de-5194-894f-3bd2dc3b9728",
+       "label": "C",
+       "content": "33.3 cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "1857dd8d-039d-549b-9655-d42058386a28",
+       "label": "D",
+       "content": "50 cm",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "b6cdc479-34d2-538f-8c91-0ffd27f76977",
+     "key": "phy-mom-10",
+     "stem": "A uniform plank 6 m long weighs 120 N. It is pivoted 2 m from one end. What downward force at that end keeps the plank horizontal?",
+     "image_url": null,
+     "explanation": "The weight acts at the centre, 3 m from the end, so $3 - 2 = 1$ m from the pivot. Moments: $F \\times 2 = 120 \\times 1 \\Rightarrow F = 60\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 120 N: You ignored the distances. The weight acts 1 m from the pivot and the force 2 m from it.\n- 240 N: You inverted the distances: $F \\times 1 = 120 \\times 2$.\n- 180 N: You used 3 m for the weight's distance. The centre of the plank is 3 m from the end, so 1 m from the pivot.",
+     "position": 2,
+     "options": [
+      {
+       "id": "40e261d7-ac91-5331-82a1-2c5d0987ae1b",
+       "label": "A",
+       "content": "60 N",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "6e7cb98a-6107-5304-84f7-17759182550e",
+       "label": "B",
+       "content": "120 N",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "701f5bcd-7eee-520b-a963-14de41bbc834",
+       "label": "C",
+       "content": "180 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "48101c95-acc2-52b5-906d-c1ee792476ed",
+       "label": "D",
+       "content": "240 N",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "4f66017d-3f2e-5c42-9148-250263fda293",
+     "key": "phy-mom-11",
+     "stem": "The centre of gravity of a body is the point",
+     "image_url": null,
+     "explanation": "The centre of gravity is the point through which the resultant of the weights of all the parts of the body acts.\n\n**Why the other options are wrong**\n\n- at the exact middle of the body: That is true only for a uniform, symmetrical body.\n- where most of its mass is: The weight of every part acts on the body; the centre of gravity is where their resultant acts.\n- where the body is thickest: Thickness does not fix the centre of gravity; the distribution of weight does.",
+     "position": 3,
+     "options": [
+      {
+       "id": "58f13eb3-0afb-5c84-a049-0eb0a1806b5f",
+       "label": "A",
+       "content": "through which its whole weight appears to act",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "1e54c810-00ae-5393-a4b8-1f6c89800f64",
+       "label": "B",
+       "content": "at the exact middle of the body",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "19867834-7139-5853-8064-fe9b9467d9bf",
+       "label": "C",
+       "content": "where most of its mass is",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "153744fd-4b8e-5884-a4cb-73c4e5b9f280",
+       "label": "D",
+       "content": "where the body is thickest",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d9515fca-0dbd-54c2-820c-233c38b6efda",
+     "key": "phy-mom-12",
+     "stem": "A nut needs a moment of 50 N m to loosen it. What is the least force that will loosen it when applied at the end of a spanner 25 cm long?",
+     "image_url": null,
+     "explanation": "Moment = force × distance, so $F = \\dfrac{50}{0.25} = 200\\ \\text{N}$, applied at right angles to the spanner.\n\n**Why the other options are wrong**\n\n- 12.5 N: You multiplied the moment by the length. Force = moment ÷ distance.\n- 20 N: You used 2.5 m for 25 cm. 25 cm = 0.25 m.\n- 0.005 N: You divided the length by the moment. Force = moment ÷ distance.",
+     "position": 4,
+     "options": [
+      {
+       "id": "08c26da2-2b32-51d4-9acb-106f12db1abb",
+       "label": "A",
+       "content": "0.005 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b5509c90-31fc-5330-83e6-cd05c8680773",
+       "label": "B",
+       "content": "12.5 N",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "e1fe46da-b19f-56ba-9ac4-eccfbd99e9cd",
+       "label": "C",
+       "content": "20 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c6d7b945-0760-5438-b0ee-4bda74aca6f2",
+       "label": "D",
+       "content": "200 N",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "ea51d725-631f-519e-8521-42f7948c4573",
+     "key": "phy-mom-13",
+     "stem": "Door handles are fixed far from the hinges because",
+     "image_url": null,
+     "explanation": "Moment = force × perpendicular distance from the hinge. The larger the distance, the smaller the force needed for the same turning effect.\n\n**Why the other options are wrong**\n\n- it makes the door lighter: The position of the handle does not change the door's weight.\n- it reduces the moment of the door's weight: The handle's position does not change the moment of the weight about the hinges.\n- the force needed is the same anywhere, but the handle is easier to reach: The force needed falls as the distance from the hinge grows, because moment = force × distance.",
+     "position": 5,
+     "options": [
+      {
+       "id": "0a0c202c-c68b-535b-9499-21feadc096c9",
+       "label": "A",
+       "content": "a smaller force then gives the moment needed to open the door",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "0a1c9396-1f6a-5146-8c9d-5eb887d2c639",
+       "label": "B",
+       "content": "it makes the door lighter",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "9627b9ad-99f0-5eda-9fb1-d2489f82596c",
+       "label": "C",
+       "content": "it reduces the moment of the door's weight",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "70179ae7-d93c-596c-8281-ab9e487ca2e3",
+       "label": "D",
+       "content": "the force needed is the same anywhere, but the handle is easier to reach",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "31308ccb-f4e7-5f0f-ad17-4fe6857568fd",
+   "topic": "Equilibrium of Forces",
+   "title": "Equilibrium of Forces: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on equilibrium of forces, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 203,
+   "questions": [
+    {
+     "id": "8274ccc3-d16b-5e51-bb1d-bfc40f52cd91",
+     "key": "phy-equi-09",
+     "stem": "A box of weight 40 N rests on a rough plane inclined at 30° to the horizontal. What is the normal reaction of the plane on the box?",
+     "image_url": null,
+     "explanation": "The normal reaction balances the component of the weight perpendicular to the plane: $R = 40\\cos 30° = 40 \\times 0.866 = 34.6\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 20 N: $40\\sin 30°$ is the component of the weight along the plane, balanced by friction.\n- 40 N: On a slope the normal reaction is less than the weight. It balances only the part of the weight at right angles to the plane.\n- 46.2 N: You divided by $\\cos 30°$. The perpendicular component is $W\\cos\\theta$.",
+     "position": 1,
+     "options": [
+      {
+       "id": "073e805d-f59c-5e03-b903-66a6f6fe6f6f",
+       "label": "A",
+       "content": "20 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "54ba504e-f11d-5fe7-bd22-a712948110fa",
+       "label": "B",
+       "content": "34.6 N",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "89e94586-6d31-5fba-9304-986872f50183",
+       "label": "C",
+       "content": "40 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7e927e1f-7f61-5839-ad52-62f3f058996d",
+       "label": "D",
+       "content": "46.2 N",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "6e92093a-39b1-549c-a379-73a1afab0d5e",
+     "key": "phy-equi-10",
+     "stem": "A 60 N weight hangs from a string. A horizontal force pulls the weight aside until the string makes 30° with the vertical, and it is held at rest there. What is the tension in the string?",
+     "image_url": null,
+     "explanation": "Resolving vertically: $T\\cos 30° = 60$, so $T = \\dfrac{60}{0.866} = 69.3\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 52.0 N: You multiplied by $\\cos 30°$. The vertical part of the tension, $T\\cos 30°$, equals the weight.\n- 30 N: You used $60\\sin 30°$. Resolve vertically: $T\\cos 30° = 60$.\n- 34.6 N: 34.6 N is the horizontal force, $60\\tan 30°$, not the tension.",
+     "position": 2,
+     "options": [
+      {
+       "id": "c8b0de99-beb7-5a95-b49d-028198046794",
+       "label": "A",
+       "content": "30 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0feb09dc-05dd-53f5-a706-746335859b32",
+       "label": "B",
+       "content": "34.6 N",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "b50ef0d9-9ecb-5834-83a5-433fccb159b4",
+       "label": "C",
+       "content": "52.0 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "0be1d9bf-ceaf-5370-9f2e-7b33d3978420",
+       "label": "D",
+       "content": "69.3 N",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "06ae8a63-7651-50bd-964d-90189f611660",
+     "key": "phy-equi-11",
+     "stem": "A body is in equilibrium under three forces that are not parallel. Which of these must be true?",
+     "image_url": null,
+     "explanation": "Three non-parallel forces in equilibrium are concurrent (their lines of action meet at a point), and drawn nose to tail they form a closed triangle.\n\n**Why the other options are wrong**\n\n- The three forces are equal in size.  \n  The forces need not be equal; they must add to zero.\n- Two of the forces must be at right angles.  \n  Any angles are possible, as long as the forces form a closed triangle.\n- All three forces act in the same direction.  \n  Forces in the same direction add up; they cannot balance.",
+     "position": 3,
+     "options": [
+      {
+       "id": "fe9bc155-b8ef-502e-b8f3-6c1977e46d25",
+       "label": "A",
+       "content": "The lines of action of the three forces pass through one point.",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "2eb72488-5601-56e5-bab3-58c4f0758371",
+       "label": "B",
+       "content": "The three forces are equal in size.",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "5374109c-ff4b-5fce-aad6-de568e5ca2ce",
+       "label": "C",
+       "content": "Two of the forces must be at right angles.",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "60137daa-22d4-5429-877b-2b3e78e6e21d",
+       "label": "D",
+       "content": "All three forces act in the same direction.",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a602be79-46dc-5cff-b3fd-b2f18d2ba0d5",
+     "key": "phy-equi-12",
+     "stem": "A worker pulls a 200 N crate along level ground at a constant velocity with a horizontal force of 50 N. What is the frictional force on the crate?",
+     "image_url": null,
+     "explanation": "At constant velocity the resultant force is zero, so friction balances the horizontal pull: friction $= 50\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 0 N: Constant velocity does not mean there is no friction. It means the forces balance.\n- 200 N: 200 N is the weight of the crate, which acts vertically. Friction acts horizontally.\n- 250 N: You added the pull and the weight. At constant velocity the friction just balances the pull.",
+     "position": 4,
+     "options": [
+      {
+       "id": "e97a3981-e674-5e05-985a-2540339a2780",
+       "label": "A",
+       "content": "0 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "9a916996-67fd-535e-8bbf-646029ab3e51",
+       "label": "B",
+       "content": "50 N",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "b802d857-02a3-5cbe-b1d9-044839b4b8e6",
+       "label": "C",
+       "content": "200 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c9190dbc-b533-5465-81a7-e17ea3370eab",
+       "label": "D",
+       "content": "250 N",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a258481e-f5a5-5ca3-9950-1dd78c6a3910",
+     "key": "phy-equi-13",
+     "stem": "Two forces, each of 10 N, act on a point with an angle of 120° between them. What is the magnitude of their resultant?",
+     "image_url": null,
+     "explanation": "By the parallelogram rule, $R^{2} = 10^{2} + 10^{2} + 2(10)(10)\\cos 120° = 100 + 100 - 100 = 100$, so $R = 10\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 20 N: You added the forces as if they acted in the same direction.\n- 0 N: The forces would cancel only if they acted in opposite directions (180°).\n- 17.3 N: You used 60° between the forces. With 120° between them, the resultant is $2 \\times 10 \\cos 60°$.",
+     "position": 5,
+     "options": [
+      {
+       "id": "b85bd827-aed2-5b01-9c48-e0b6c4bbaed1",
+       "label": "A",
+       "content": "0 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f2d89282-917d-5825-9f71-4a19ec3e36be",
+       "label": "B",
+       "content": "10 N",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "2653b7bf-e2d8-582e-85c3-49f00430c0f0",
+       "label": "C",
+       "content": "17.3 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7d7834cc-e14f-5d8f-851c-c54d293020aa",
+       "label": "D",
+       "content": "20 N",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f5c1ed49-8aeb-5138-b3de-acc9e25c7cf2",
+   "topic": "Motion under Gravity",
+   "title": "Motion under Gravity: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on motion under gravity, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 204,
+   "questions": [
+    {
+     "id": "61fe2509-ddc9-5987-b832-c2ccb97b6419",
+     "key": "phy-grav-09",
+     "stem": "A stone dropped from the top of a building takes 2.5 s to hit the ground. How tall is the building? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "$h = \\tfrac{1}{2}gt^{2} = \\tfrac{1}{2} \\times 10 \\times 2.5^{2} = 5 \\times 6.25 = 31.25\\ \\text{m}$.\n\n**Why the other options are wrong**\n\n- 62.5 m: You left out the ½: $h = \\dfrac{1}{2}gt^{2}$.\n- 25 m: 25 m s⁻¹ is the speed on hitting the ground, $gt$, not the height.\n- 12.5 m: You used $\\dfrac{1}{2}gt$. Square the time.",
+     "position": 1,
+     "options": [
+      {
+       "id": "6b6cf094-92fc-558c-b806-a2f641f87685",
+       "label": "A",
+       "content": "12.5 m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d404575d-d5e3-5edd-80f2-53fa14eef7ad",
+       "label": "B",
+       "content": "25 m",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "0aae0ef1-f872-53e9-a5db-91cb393d15a0",
+       "label": "C",
+       "content": "31.25 m",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "ff48c0b0-cb3e-514a-b8b9-7156a5d28539",
+       "label": "D",
+       "content": "62.5 m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "e239c1f1-21b9-58d8-b97d-e076379d7e6e",
+     "key": "phy-grav-10",
+     "stem": "A ball thrown vertically upwards returns to the thrower's hand 6 s later. With what speed was it thrown? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "Going up takes half the time, 3 s. At the top $v = 0$: $0 = u - 10 \\times 3 \\Rightarrow u = 30\\ \\text{m s}^{-1}$.\n\n**Why the other options are wrong**\n\n- 60 m s⁻¹: You used the whole 6 s for the upward journey. Going up takes half the time, 3 s.\n- 15 m s⁻¹: You halved the time twice. The ball takes 3 s to go up.\n- 45 m s⁻¹: 45 m is the maximum height, $\\dfrac{1}{2} \\times 10 \\times 3^{2}$, not the speed.",
+     "position": 2,
+     "options": [
+      {
+       "id": "84c13cf9-2acd-58a1-8198-cfb5b1bf4fd2",
+       "label": "A",
+       "content": "15 m s⁻¹",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "1775f2c1-23cb-5eb2-a914-1a9a1633a1b3",
+       "label": "B",
+       "content": "30 m s⁻¹",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "3e224583-8261-5e7d-b30d-ca47052b469b",
+       "label": "C",
+       "content": "45 m s⁻¹",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "73df6900-5add-5247-96ad-e043cf0b3bd5",
+       "label": "D",
+       "content": "60 m s⁻¹",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a76c8c5a-18c6-5b92-acda-8cc8b68ac4eb",
+     "key": "phy-grav-11",
+     "stem": "A body is projected vertically upwards at 40 m s⁻¹. How long does it take to reach its maximum height? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "At the top $v = 0$: $0 = 40 - 10t \\Rightarrow t = 4\\ \\text{s}$.\n\n**Why the other options are wrong**\n\n- 8 s: 8 s is the total time to go up and come back down.\n- 80 s: 80 m is the maximum height, $\\dfrac{u^{2}}{2g}$, not the time.\n- 0.25 s: You divided g by u. Time to the top $= \\dfrac{u}{g}$.",
+     "position": 3,
+     "options": [
+      {
+       "id": "0a4cf233-4c5e-5563-8b30-edbc3278a08d",
+       "label": "A",
+       "content": "0.25 s",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "0d0900f1-b8c6-552d-a087-5d7899284b45",
+       "label": "B",
+       "content": "4 s",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "a06553c9-2c09-5a7a-a24b-6d1692ff410b",
+       "label": "C",
+       "content": "8 s",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "4ba7beac-b79a-55e2-91d1-959fc96e671f",
+       "label": "D",
+       "content": "80 s",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "068224ed-1f0b-57b5-af08-fe8f24ba607c",
+     "key": "phy-grav-12",
+     "stem": "Air resistance is neglected. Which statement about a body falling freely from rest is correct?",
+     "image_url": null,
+     "explanation": "In free fall the acceleration is constant at g ≈ 10 m s⁻², so the velocity increases by about 10 m s⁻¹ in each second.\n\n**Why the other options are wrong**\n\n- It falls the same distance every second.  \n  Its speed keeps increasing, so it falls further in each second than in the one before.\n- Its acceleration increases as it falls.  \n  The acceleration is constant, g, all the way down.\n- A heavier body falls with a greater acceleration.  \n  Without air resistance, all bodies fall with the same acceleration, g.",
+     "position": 4,
+     "options": [
+      {
+       "id": "81094201-66c4-515c-9749-3b0c58e5db34",
+       "label": "A",
+       "content": "It falls the same distance every second.",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "cbd1911b-d308-5cd7-830e-3ad374e52710",
+       "label": "B",
+       "content": "Its acceleration increases as it falls.",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "97937db7-1131-57c4-b035-2325ecae762c",
+       "label": "C",
+       "content": "A heavier body falls with a greater acceleration.",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "985390a4-eab7-5a57-bf57-eb2c2685e55f",
+       "label": "D",
+       "content": "Its velocity increases by about 10 m s⁻¹ every second.",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7fce62ab-ba14-561d-9e2c-fe722803c056",
+     "key": "phy-grav-13",
+     "stem": "A stone is dropped from rest from a high cliff. How far does it fall during the third second of its fall? (g = 10 m s⁻²)",
+     "image_url": null,
+     "explanation": "Distance in 3 s $= \\tfrac{1}{2}(10)(3^{2}) = 45$ m; in 2 s $= \\tfrac{1}{2}(10)(2^{2}) = 20$ m. During the third second: $45 - 20 = 25$ m.\n\n**Why the other options are wrong**\n\n- 45 m: 45 m is the total distance fallen in the first 3 s. Subtract the 20 m fallen in the first 2 s.\n- 30 m: 30 m s⁻¹ is the stone's speed at the end of 3 s, not a distance.\n- 20 m: 20 m is the distance fallen in the first 2 s.",
+     "position": 5,
+     "options": [
+      {
+       "id": "87588f06-bfb8-5285-a410-5ea2ffedaaba",
+       "label": "A",
+       "content": "20 m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "92590465-b255-5102-b9f5-854a4ef755f3",
+       "label": "B",
+       "content": "25 m",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "5e21f249-74c0-54a1-b514-f313a5166384",
+       "label": "C",
+       "content": "30 m",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "30667458-97ab-5716-9f69-6f1ae9e5e4cc",
+       "label": "D",
+       "content": "45 m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "145c9a72-c1d1-587c-b947-48c3dd389160",
+   "topic": "Lenses and Image Formation",
+   "title": "Lenses and Image Formation: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on lenses and image formation, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 205,
+   "questions": [
+    {
+     "id": "6c6c0063-2417-5e0e-91ad-738ba42358e4",
+     "key": "phy-lns-09",
+     "stem": "An object is placed 20 cm from a converging lens of focal length 15 cm. What is the magnification of the image?",
+     "image_url": null,
+     "explanation": "$\\dfrac{1}{v} = \\dfrac{1}{15} - \\dfrac{1}{20} = \\dfrac{1}{60}$, so $v = 60$ cm. Magnification $= \\dfrac{v}{u} = \\dfrac{60}{20} = 3$.\n\n**Why the other options are wrong**\n\n- 60: 60 cm is the image distance. Magnification $= \\dfrac{v}{u}$.\n- 0.333: You worked out $\\dfrac{u}{v}$. Magnification $= \\dfrac{v}{u}$.\n- 1.33: You divided the object distance by the focal length. Find $v$ first.",
+     "position": 1,
+     "options": [
+      {
+       "id": "35cc64d9-56c2-5ba8-b1c0-f0ba1d0076a0",
+       "label": "A",
+       "content": "0.333",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d6643a6c-d498-565f-a371-fff04ef94ee7",
+       "label": "B",
+       "content": "1.33",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "8f641633-8089-5417-b78f-c5efdd94add2",
+       "label": "C",
+       "content": "3",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "bc4cc0b9-cde2-585e-8afa-a5a6466a9143",
+       "label": "D",
+       "content": "60",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "c1acbac7-cdbb-50f3-884d-64c2f2c3776e",
+     "key": "phy-lns-10",
+     "stem": "An object is placed at 2F in front of a converging lens. The image formed is",
+     "image_url": null,
+     "explanation": "With the object at 2F, the image is at 2F on the other side: real, inverted and the same size as the object.\n\n**Why the other options are wrong**\n\n- virtual, upright and magnified: That happens only when the object is between the lens and F.\n- real, inverted and magnified: That happens when the object is between F and 2F.\n- real, inverted and diminished: That happens when the object is beyond 2F.",
+     "position": 2,
+     "options": [
+      {
+       "id": "21a53b56-0ab7-5d30-8a10-0d4d95a2389b",
+       "label": "A",
+       "content": "real, inverted and the same size",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "50618a42-7505-52e1-a66e-089c3312d899",
+       "label": "B",
+       "content": "virtual, upright and magnified",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "6dd34b5c-4857-59c3-9c3e-7a0674c95034",
+       "label": "C",
+       "content": "real, inverted and magnified",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "b33620aa-8b26-525f-935b-f4652f1d9ade",
+       "label": "D",
+       "content": "real, inverted and diminished",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "11ff58e5-0e9a-506d-b1ac-56baf2b40694",
+     "key": "phy-lns-11",
+     "stem": "Two thin lenses of power +5 D and −2 D are placed in contact. What is the focal length of the combination?",
+     "image_url": null,
+     "explanation": "Powers in contact add: $P = +5 + (-2) = +3$ D. $f = \\dfrac{1}{3}$ m $= 33.3$ cm.\n\n**Why the other options are wrong**\n\n- 14.3 cm: You added the sizes of the powers and ignored the minus sign: the powers add as $+5 + (-2)$.\n- 3 cm: 3 D is the combined power. Focal length $= \\dfrac{1}{P}$ m.\n- 20 cm: 20 cm is the focal length of the +5 D lens alone.",
+     "position": 3,
+     "options": [
+      {
+       "id": "25688c41-605d-54fe-a183-1b44dcdcf55e",
+       "label": "A",
+       "content": "3 cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "7313a143-b2be-51ee-871a-f7dd6f0a84dc",
+       "label": "B",
+       "content": "14.3 cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "6f1c252c-bb6f-53d3-b9b0-6389cef9a4a1",
+       "label": "C",
+       "content": "20 cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "adcccce3-f7fd-5468-87a3-d480261e1cda",
+       "label": "D",
+       "content": "33.3 cm",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "fe043976-5251-5a6c-acf4-6fca11014b81",
+     "key": "phy-lns-12",
+     "stem": "A converging lens forms a real image three times the size of the object. The object is 12 cm from the lens. What is the focal length of the lens?",
+     "image_url": null,
+     "explanation": "$v = 3u = 36$ cm. $\\dfrac{1}{f} = \\dfrac{1}{12} + \\dfrac{1}{36} = \\dfrac{4}{36}$, so $f = 9$ cm.\n\n**Why the other options are wrong**\n\n- 36 cm: 36 cm is the image distance, $v = 3u$. Use the lens formula to find $f$.\n- 18 cm: You subtracted $\\dfrac{1}{36}$ from $\\dfrac{1}{12}$, treating the image as virtual. A real image needs $\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}$.\n- 3 cm: You took $v = \\dfrac{u}{3} = 4$ cm. The image is three times the size, so $v = 3u = 36$ cm.",
+     "position": 4,
+     "options": [
+      {
+       "id": "d682e269-18da-5ee7-8c27-a4acb388f11f",
+       "label": "A",
+       "content": "3 cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b30a4d0e-3d10-54e2-87bd-20ddd18479b9",
+       "label": "B",
+       "content": "9 cm",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "788751f7-3a9f-50f2-a2c2-df1e2ede221a",
+       "label": "C",
+       "content": "18 cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "738e8355-f7cf-5d3c-aca3-f031b07c1013",
+       "label": "D",
+       "content": "36 cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7e0fdab8-19f2-5d91-bb10-e1c4647c2a0f",
+     "key": "phy-lns-13",
+     "stem": "Long sight (hypermetropia) is corrected with",
+     "image_url": null,
+     "explanation": "A long-sighted eye focuses light from near objects behind the retina. A converging lens adds the extra bending needed to bring the image onto the retina.\n\n**Why the other options are wrong**\n\n- a diverging lens: A diverging lens corrects short sight.\n- a plane mirror: Spectacles use lenses, not mirrors.\n- a cylindrical lens: A cylindrical lens corrects astigmatism.",
+     "position": 5,
+     "options": [
+      {
+       "id": "5ee7bc9a-dcad-5fc6-80b6-1bbdb3b66ec1",
+       "label": "A",
+       "content": "a diverging lens",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "62e87992-186c-50bd-8ab8-887b429419b0",
+       "label": "B",
+       "content": "a plane mirror",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "8522d92c-8024-5926-873c-6e3769dd5104",
+       "label": "C",
+       "content": "a converging lens",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "9a3d1123-bbc3-5d70-a152-098d42a49d48",
+       "label": "D",
+       "content": "a cylindrical lens",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3eafbb61-d529-5405-b1e1-c5ceb816e200",
+   "topic": "States of Matter and Kinetic Theory",
+   "title": "States of Matter and Kinetic Theory: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on states of matter and kinetic theory, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 206,
+   "questions": [
+    {
+     "id": "7a32bce2-e6d2-531a-8d20-0916f7f16f41",
+     "key": "phy-kin-09",
+     "stem": "When a gas in a closed container is heated, its pressure rises because its molecules",
+     "image_url": null,
+     "explanation": "Heating raises the average kinetic energy of the molecules. They move faster, so they strike the walls more often and harder, and the pressure rises.\n\n**Why the other options are wrong**\n\n- become larger: Heating does not change the size of the molecules; it makes them move faster.\n- become heavier: The mass of each molecule does not change when it is heated.\n- attract one another more strongly: Forces between gas molecules are very small and do not cause the pressure.",
+     "position": 1,
+     "options": [
+      {
+       "id": "a3f79adc-da93-5857-971a-735772713521",
+       "label": "A",
+       "content": "become larger",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "36672514-a606-5ea5-b249-5b1e56dfd9c0",
+       "label": "B",
+       "content": "become heavier",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2d954941-f042-5c8e-bb6f-0a18951e1a21",
+       "label": "C",
+       "content": "attract one another more strongly",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "175acbe9-ed82-5857-8c5e-fdd8a81aa079",
+       "label": "D",
+       "content": "hit the walls more often and with greater force",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d6f61edb-0e73-59c1-83f4-794b009e4aff",
+     "key": "phy-kin-10",
+     "stem": "A solid keeps a fixed shape because its particles",
+     "image_url": null,
+     "explanation": "In a solid, strong forces hold the particles in fixed positions. They vibrate about these positions but do not move past one another, so the shape stays fixed.\n\n**Why the other options are wrong**\n\n- do not move at all: The particles of a solid vibrate about fixed positions; they are never completely still.\n- are far apart: The particles of a solid are very close together.\n- move freely past one another: That describes a liquid or a gas, which take the shape of their container.",
+     "position": 2,
+     "options": [
+      {
+       "id": "ece1e327-caad-52da-95ec-121d51a52ac7",
+       "label": "A",
+       "content": "are held in fixed positions by strong forces and can only vibrate",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "312fd86d-e913-5392-9ded-27a723e01f9a",
+       "label": "B",
+       "content": "do not move at all",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1c970b54-88bf-5f97-a0e2-00a250663229",
+       "label": "C",
+       "content": "are far apart",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "286d7f16-4226-5ad7-aa98-42f05537fa02",
+       "label": "D",
+       "content": "move freely past one another",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "783058e9-41b8-5c5e-949a-666109653c50",
+     "key": "phy-kin-11",
+     "stem": "Which of the following makes a wet cloth dry faster?",
+     "image_url": null,
+     "explanation": "Moving air carries away the water vapour above the cloth, so more molecules can escape. A larger surface, higher temperature and drier air also speed up evaporation.\n\n**Why the other options are wrong**\n\n- folding it: Folding reduces the surface area, so evaporation is slower.\n- cooling it: A lower temperature slows evaporation.\n- covering it: Covering traps the vapour, so the air above the cloth stays humid.",
+     "position": 3,
+     "options": [
+      {
+       "id": "bba91509-e35b-55a5-9bfd-47e6b083814a",
+       "label": "A",
+       "content": "folding it",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "f57075af-f0d6-50f8-94cd-aced43a979c9",
+       "label": "B",
+       "content": "cooling it",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "ae5b91c3-f293-54f1-9074-e17642d5c902",
+       "label": "C",
+       "content": "blowing air over it",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "727973b3-00b7-5ad5-8410-72bd304e189e",
+       "label": "D",
+       "content": "covering it",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d0660c16-c198-5571-b217-2eb74c09fc14",
+     "key": "phy-kin-12",
+     "stem": "In a liquid, the particles",
+     "image_url": null,
+     "explanation": "The particles of a liquid are close together (so a liquid has a fixed volume) but can slide past one another (so it flows and takes the shape of its container).\n\n**Why the other options are wrong**\n\n- are far apart and move freely: That describes a gas.\n- are fixed in position and only vibrate: That describes a solid.\n- have no attraction between them: Attractions between liquid particles hold the liquid together, which is why it has a fixed volume.",
+     "position": 4,
+     "options": [
+      {
+       "id": "f8c77e4e-14e6-5679-add9-18635db0e898",
+       "label": "A",
+       "content": "are far apart and move freely",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b5b480c0-e3f0-5901-b956-26cef461a905",
+       "label": "B",
+       "content": "are fixed in position and only vibrate",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "9a123da4-ef5f-503e-bb1d-4e4227dbf1f5",
+       "label": "C",
+       "content": "have no attraction between them",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "31d88c65-665a-5eaa-8ecc-27b626c0432c",
+       "label": "D",
+       "content": "are close together but can move past one another",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "261d60bb-2937-5f2a-9f38-9304de162b75",
+     "key": "phy-kin-13",
+     "stem": "Which observation shows that the particles of matter are very small?",
+     "image_url": null,
+     "explanation": "Each crystal contains so many particles that, even when they spread through a large volume of water, there are enough everywhere to colour it. So each particle must be extremely small.\n\n**Why the other options are wrong**\n\n- Ice floats on water.  \n  This shows that ice is less dense than water, not that particles are small.\n- Metals are good conductors of heat.  \n  This is about free electrons in metals, not the size of particles.\n- A gas fills any container it is put in.  \n  This shows that gas particles move freely, not that they are small.",
+     "position": 5,
+     "options": [
+      {
+       "id": "1bced080-d8e9-5b01-8a09-0b86e946e96d",
+       "label": "A",
+       "content": "A few crystals of potassium permanganate colour a large volume of water.",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "cd05a42e-ec74-5178-9627-206c6cf3999f",
+       "label": "B",
+       "content": "Ice floats on water.",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "3f5cc7f4-3663-5add-9811-028507a3f654",
+       "label": "C",
+       "content": "Metals are good conductors of heat.",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "c3e12d36-c111-5b56-be23-6a5163a349b3",
+       "label": "D",
+       "content": "A gas fills any container it is put in.",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2115f30-cd06-520f-9c31-2af69ff6a8db",
+   "topic": "Simple Machines",
+   "title": "Simple Machines: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on simple machines, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 207,
+   "questions": [
+    {
+     "id": "3823b21f-f077-557e-9108-4b5dcb1418f3",
+     "key": "phy-mach-09",
+     "stem": "A pulley system has a velocity ratio of 4 and an efficiency of 80%. What effort is needed to raise a load of 600 N?",
+     "image_url": null,
+     "explanation": "$MA = \\text{efficiency} \\times VR = 0.8 \\times 4 = 3.2$. Effort $= \\dfrac{600}{3.2} = 187.5\\ \\text{N}$.\n\n**Why the other options are wrong**\n\n- 150 N: 150 N is the effort for a perfect machine. With 80% efficiency the effort is larger.\n- 480 N: You multiplied the load by the efficiency. Find the mechanical advantage first: $MA = 0.8 \\times 4 = 3.2$.\n- 2400 N: You multiplied the load by the velocity ratio. The effort is smaller than the load.",
+     "position": 1,
+     "options": [
+      {
+       "id": "7cdba94e-5150-5a29-8d91-131779b26c30",
+       "label": "A",
+       "content": "150 N",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "830b9222-f8b5-53ef-8096-bb3c7e3ff434",
+       "label": "B",
+       "content": "187.5 N",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "6a911f72-246f-5155-b6a2-bbdf07c552ad",
+       "label": "C",
+       "content": "480 N",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "20d42010-e853-58b0-b48e-4fdc449a7da7",
+       "label": "D",
+       "content": "2400 N",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "301eb440-9762-5f24-9265-c5479bd62ee4",
+     "key": "phy-mach-10",
+     "stem": "In a lever, the effort is applied 1.2 m from the fulcrum and the load is 0.3 m from it. What is the velocity ratio?",
+     "image_url": null,
+     "explanation": "$VR = \\dfrac{\\text{distance of effort from fulcrum}}{\\text{distance of load from fulcrum}} = \\dfrac{1.2}{0.3} = 4$.\n\n**Why the other options are wrong**\n\n- 0.25: You divided the load distance by the effort distance. $VR = \\dfrac{\\text{effort distance}}{\\text{load distance}}$.\n- 0.36: You multiplied the two distances.\n- 1.5: You added the two distances.",
+     "position": 2,
+     "options": [
+      {
+       "id": "0c19a111-3627-5004-b4a2-eb103702f147",
+       "label": "A",
+       "content": "0.25",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "27ea39bf-3419-5016-a9f4-eb2ad35b05a4",
+       "label": "B",
+       "content": "0.36",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "5ea51148-dbdb-528e-9c53-ffd52b210139",
+       "label": "C",
+       "content": "1.5",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "3a9b32f2-867f-5367-a045-8ca6d25c528b",
+       "label": "D",
+       "content": "4",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "f9809616-82c5-5ff2-b8dd-3a91d4f97198",
+     "key": "phy-mach-11",
+     "stem": "Which of these is a first-class lever (with the fulcrum between the effort and the load)?",
+     "image_url": null,
+     "explanation": "In scissors the pivot (fulcrum) is between the handles (effort) and the blades (load), so each half is a first-class lever.\n\n**Why the other options are wrong**\n\n- a wheelbarrow: In a wheelbarrow the load is between the fulcrum (the wheel) and the effort: a second-class lever.\n- a pair of tweezers: In tweezers the effort is between the fulcrum and the load: a third-class lever.\n- a nutcracker: In a nutcracker the load is between the fulcrum and the effort: a second-class lever.",
+     "position": 3,
+     "options": [
+      {
+       "id": "e745e4b9-8c67-585a-bc32-224bdc268a66",
+       "label": "A",
+       "content": "a wheelbarrow",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "e1b7aa60-2953-555d-b070-e7e228374339",
+       "label": "B",
+       "content": "a pair of tweezers",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "473085fe-306d-5131-9d4e-b8b89f3bf60e",
+       "label": "C",
+       "content": "a pair of scissors",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "510ef187-6919-5ae6-b2ce-00b7350a1a03",
+       "label": "D",
+       "content": "a nutcracker",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "44301868-70a5-5a58-8f3e-b5b63f068886",
+     "key": "phy-mach-12",
+     "stem": "An effort of 200 N moves through 3 m to raise a load of 500 N through 1 m. What is the efficiency of the machine?",
+     "image_url": null,
+     "explanation": "Work output $= 500 \\times 1 = 500$ J. Work input $= 200 \\times 3 = 600$ J. Efficiency $= \\dfrac{500}{600} \\times 100\\% = 83.3\\%$.\n\n**Why the other options are wrong**\n\n- 120 %: You divided the work put in by the useful work out. Efficiency = work output ÷ work input.\n- 40 %: You divided the effort by the load and ignored the distances moved.\n- 250 %: 250% is the mechanical advantage (500 ÷ 200) written as a percentage. Efficiency compares work, not forces.",
+     "position": 4,
+     "options": [
+      {
+       "id": "cd75bd15-df9a-5bc4-9130-d4a36f5eb0f8",
+       "label": "A",
+       "content": "40 %",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "163cbad1-cd22-5c4d-a505-1e5f9402889c",
+       "label": "B",
+       "content": "83.3 %",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "c032b274-7307-54ea-8303-ea1ee5a3fe2b",
+       "label": "C",
+       "content": "120 %",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "81db83c1-ae22-5968-a45c-15ab8e52f202",
+       "label": "D",
+       "content": "250 %",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "38252a64-50af-5fc5-8537-6f35cb940435",
+     "key": "phy-mach-13",
+     "stem": "A wheel and axle has a wheel of radius 40 cm and an axle of radius 8 cm. What is its velocity ratio?",
+     "image_url": null,
+     "explanation": "The effort moves round the wheel and the load round the axle: $VR = \\dfrac{40}{8} = 5$.\n\n**Why the other options are wrong**\n\n- 0.2: You divided the axle radius by the wheel radius. $VR = \\dfrac{\\text{radius of wheel}}{\\text{radius of axle}}$.\n- 32: You subtracted the radii. Velocity ratio is a ratio, so divide.\n- 320: You multiplied the radii. Velocity ratio is a ratio, so divide.",
+     "position": 5,
+     "options": [
+      {
+       "id": "dc641216-be5f-54be-b509-fe89a7e18893",
+       "label": "A",
+       "content": "0.2",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6b7e363b-8929-5dda-81f8-918d23ea2668",
+       "label": "B",
+       "content": "5",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "c59cb08b-b808-5181-a1c2-b7a37992623c",
+       "label": "C",
+       "content": "32",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "6fed1b5e-9e9a-5630-b8dd-f55846e87270",
+       "label": "D",
+       "content": "320",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edcb23d3-3408-561f-bd1b-a1f8372bbd0d",
+   "topic": "Alternating Current and Transformers",
+   "title": "Alternating Current and Transformers: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on alternating current and transformers, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 208,
+   "questions": [
+    {
+     "id": "215a3911-4eec-58c9-a1d4-b74edc7ccd04",
+     "key": "phy-ac-09",
+     "stem": "The r.m.s. voltage of the mains supply is 240 V. What is its peak voltage?",
+     "image_url": null,
+     "explanation": "$V_{0} = \\sqrt{2} \\times V_{\\text{rms}} = 1.414 \\times 240 = 339.4\\ \\text{V}$.\n\n**Why the other options are wrong**\n\n- 169.7 V: You divided by $\\sqrt{2}$. The peak value is larger than the r.m.s. value: $V_{0} = \\sqrt{2}\\,V_{\\text{rms}}$.\n- 480 V: You doubled the r.m.s. value. Multiply by $\\sqrt{2} \\approx 1.414$.\n- 240 V: 240 V is the r.m.s. value. The peak value is $\\sqrt{2}$ times larger.",
+     "position": 1,
+     "options": [
+      {
+       "id": "41dc3e0d-7d2f-5c7c-a919-feef6f5b9ee0",
+       "label": "A",
+       "content": "169.7 V",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "304f8cea-51fa-5a1f-9367-cc13475df5ed",
+       "label": "B",
+       "content": "240 V",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "1df411e4-bd07-570c-9a37-22c9736bde0f",
+       "label": "C",
+       "content": "339.4 V",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "202a63b9-da29-5a59-9c58-0124ebed7413",
+       "label": "D",
+       "content": "480 V",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "fc2725f4-c1ba-5d05-bd16-db0cb564e1aa",
+     "key": "phy-ac-10",
+     "stem": "A transformer steps 240 V up to 6000 V. Its primary coil has 200 turns. How many turns has the secondary coil?",
+     "image_url": null,
+     "explanation": "$\\dfrac{N_{s}}{N_{p}} = \\dfrac{V_{s}}{V_{p}} \\Rightarrow N_{s} = 200 \\times \\dfrac{6000}{240} = 200 \\times 25 = 5000$.\n\n**Why the other options are wrong**\n\n- 8: You inverted the ratio. A step-up transformer has more turns on the secondary than the primary.\n- 25: 25 is the turns ratio, $\\dfrac{6000}{240}$. Multiply it by the 200 primary turns.\n- 48000: You multiplied the primary turns by the primary voltage. Use $\\dfrac{N_{s}}{N_{p}} = \\dfrac{V_{s}}{V_{p}}$.",
+     "position": 2,
+     "options": [
+      {
+       "id": "3b9b3e61-2e9e-5b78-af02-3177ea0fd443",
+       "label": "A",
+       "content": "8",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "fe5e4195-c394-5a5d-b067-0ba6e990b605",
+       "label": "B",
+       "content": "25",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "14fbb0be-1c11-516f-9371-759266a07b04",
+       "label": "C",
+       "content": "5000",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "0d99e1f6-189a-5860-8fc6-4885d5f037ed",
+       "label": "D",
+       "content": "48000",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "7db556a8-90b6-58f6-b20f-acd6b6a760e0",
+     "key": "phy-ac-11",
+     "stem": "The iron core of a transformer is laminated in order to",
+     "image_url": null,
+     "explanation": "The changing flux induces eddy currents in the core, which heat it. Thin insulated laminations break up the paths of these currents and so reduce the loss.\n\n**Why the other options are wrong**\n\n- reduce energy lost through hysteresis: Hysteresis loss is reduced by using soft iron, not by laminating.\n- reduce heating in the copper windings: Copper (I²R) losses are reduced by using thick wires of low resistance.\n- increase the number of turns on the coils: Laminating the core does not change the number of turns.",
+     "position": 3,
+     "options": [
+      {
+       "id": "6b4881e2-c357-5c85-b9af-d5f46b3daa18",
+       "label": "A",
+       "content": "reduce energy lost through hysteresis",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "60e80d11-8d2a-5e2b-aa49-788211722d15",
+       "label": "B",
+       "content": "reduce heating in the copper windings",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "92107907-6b27-571e-b6b6-3f570c7cdd57",
+       "label": "C",
+       "content": "increase the number of turns on the coils",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "755f899f-a85a-547b-ba29-b68515769e2f",
+       "label": "D",
+       "content": "reduce energy lost through eddy currents",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "26b39896-eb38-5449-a673-71ef032cc77c",
+     "key": "phy-ac-12",
+     "stem": "What is the reactance of a 0.2 H inductor in a 50 Hz a.c. circuit? (take π = 3.14)",
+     "image_url": null,
+     "explanation": "$X_{L} = 2\\pi fL = 2 \\times 3.14 \\times 50 \\times 0.2 = 62.8\\ \\Omega$.\n\n**Why the other options are wrong**\n\n- 10 Ω: You left out $2\\pi$: $X_{L} = 2\\pi fL$.\n- 31.4 Ω: You used $\\pi fL$. The formula is $X_{L} = 2\\pi fL$.\n- 0.016 Ω: You used $\\dfrac{1}{2\\pi fL}$, which has the form of a capacitor's reactance, not an inductor's.",
+     "position": 4,
+     "options": [
+      {
+       "id": "340b7a14-379b-5c36-bd86-61db2373f6d5",
+       "label": "A",
+       "content": "0.016 Ω",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "b549c753-e2f0-5cd9-b496-e0fb07d0bb30",
+       "label": "B",
+       "content": "10 Ω",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "38a88a4a-3cd7-5117-89ee-f397f5e7a428",
+       "label": "C",
+       "content": "31.4 Ω",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "896ce3b2-1e7d-539f-b35a-44b3711cd8cc",
+       "label": "D",
+       "content": "62.8 Ω",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a5fa1694-8a44-5eef-9628-065f3ba95f16",
+     "key": "phy-ac-13",
+     "stem": "Electrical power is sent along transmission lines at a very high voltage mainly to",
+     "image_url": null,
+     "explanation": "For a given power P = IV, a high voltage means a small current. The heat lost in the cables is I²R, so a small current greatly reduces the loss.\n\n**Why the other options are wrong**\n\n- make the current flow faster: The voltage does not change how fast the charges move along the cables in any useful way.\n- increase the current in the cables: For the same power, a higher voltage means a smaller current.\n- make the supply safer for homes: High voltages are more dangerous; they are stepped down before reaching homes.",
+     "position": 5,
+     "options": [
+      {
+       "id": "840372d1-12a4-54be-b57f-0986b7e996f5",
+       "label": "A",
+       "content": "reduce the energy lost as heat in the cables",
+       "is_correct": true,
+       "position": 0
+      },
+      {
+       "id": "c22259eb-f6b6-509f-bfb1-23650869babc",
+       "label": "B",
+       "content": "make the current flow faster",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "73a904cb-abad-5e4c-bf26-d34c2196d798",
+       "label": "C",
+       "content": "increase the current in the cables",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "a2a9c875-8b2e-56d2-8978-fe8d569d7020",
+       "label": "D",
+       "content": "make the supply safer for homes",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e20995f9-168c-5ddc-a733-b62cc92a8bc7",
+   "topic": "Reflection of Light",
+   "title": "Reflection of Light: practice set 2",
+   "paper_type": "Practice",
+   "description": "5 original WASSCE-style objective questions on reflection of light, each with a worked solution and the reason behind every wrong option. Written by WASSCE Tutor, not taken from WAEC papers.",
+   "sort_order": 209,
+   "questions": [
+    {
+     "id": "69d09a53-765d-5619-9384-17d6fe8a3aea",
+     "key": "phy-rfl-09",
+     "stem": "A girl stands 3 m in front of a plane mirror. She walks 1 m towards the mirror. How far is she now from her image?",
+     "image_url": null,
+     "explanation": "She is now $3 - 1 = 2$ m from the mirror, and her image is 2 m behind it. Distance to the image $= 2 + 2 = 4$ m.\n\n**Why the other options are wrong**\n\n- 2 m: 2 m is her distance from the mirror. Her image is the same distance behind it.\n- 6 m: 6 m was the distance before she moved.\n- 5 m: You took 1 m off the old distance of 6 m. Moving 1 m closer brings the image 1 m closer too, so the gap shrinks by 2 m.",
+     "position": 1,
+     "options": [
+      {
+       "id": "efbf5ba0-b91c-58d3-87fb-52f7e4ccaf0b",
+       "label": "A",
+       "content": "2 m",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "6669a62f-6ef1-5e24-8097-038f5021ccea",
+       "label": "B",
+       "content": "4 m",
+       "is_correct": true,
+       "position": 1
+      },
+      {
+       "id": "c19d7b73-a99d-5bda-819a-e9343589321a",
+       "label": "C",
+       "content": "5 m",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "52ae7ff8-628b-55c7-8ac8-deee6f0f8908",
+       "label": "D",
+       "content": "6 m",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "a98975fb-a3d5-5d66-bde0-0f4d0266b977",
+     "key": "phy-rfl-10",
+     "stem": "An object is placed 20 cm from a concave mirror of focal length 15 cm. How far from the mirror is the image?",
+     "image_url": null,
+     "explanation": "$\\dfrac{1}{v} = \\dfrac{1}{15} - \\dfrac{1}{20} = \\dfrac{4 - 3}{60} = \\dfrac{1}{60}$, so $v = 60$ cm (a real image).\n\n**Why the other options are wrong**\n\n- 8.57 cm: You added the reciprocals. $\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u}$.\n- 5 cm: You subtracted the distances. Use the mirror formula with reciprocals.\n- 35 cm: You added the distances. Use the mirror formula with reciprocals.",
+     "position": 2,
+     "options": [
+      {
+       "id": "22fb7b53-6a50-5c05-83d0-1b5bb36e0b16",
+       "label": "A",
+       "content": "5 cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "c16dcc36-e0e2-50d0-a259-b45842a9f627",
+       "label": "B",
+       "content": "8.57 cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "2f27a648-61dc-5793-afb6-0ac66b4b30bf",
+       "label": "C",
+       "content": "35 cm",
+       "is_correct": false,
+       "position": 2
+      },
+      {
+       "id": "7b4a3bed-e62b-5caf-9d14-dfa99408d5d8",
+       "label": "D",
+       "content": "60 cm",
+       "is_correct": true,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "d1127061-7969-567f-9324-f9e5c4738b30",
+     "key": "phy-rfl-11",
+     "stem": "A car headlamp has its bulb at the principal focus of a curved mirror, so the reflected light leaves as a parallel beam. The mirror is",
+     "image_url": null,
+     "explanation": "Rays from the principal focus of a concave mirror are reflected parallel to the principal axis, giving a strong parallel beam.\n\n**Why the other options are wrong**\n\n- a convex mirror: A convex mirror spreads light out; it is used as a driving mirror.\n- a plane mirror: A plane mirror cannot turn light from a point source into a parallel beam.\n- two plane mirrors at right angles: Mirrors at right angles send light back the way it came; they do not make a parallel beam.",
+     "position": 3,
+     "options": [
+      {
+       "id": "c0319ef7-bd87-5e56-8c49-fe283d7553e2",
+       "label": "A",
+       "content": "a convex mirror",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "c25cdab7-0fb3-581e-ac10-3077558d7cee",
+       "label": "B",
+       "content": "a plane mirror",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "d920b615-8d3e-5d79-8b3b-bcbe43ffae6c",
+       "label": "C",
+       "content": "a concave mirror",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "c71767c4-302f-5020-b22a-416f87f92c22",
+       "label": "D",
+       "content": "two plane mirrors at right angles",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "540bf637-6a9c-54bf-988d-06d2a6fc6940",
+     "key": "phy-rfl-12",
+     "stem": "A ray of light strikes a plane mirror with an angle of incidence of 40°. What is the angle between the incident ray and the reflected ray?",
+     "image_url": null,
+     "explanation": "The angle of reflection equals the angle of incidence, 40°. The angle between the rays $= 40° + 40° = 80°$.\n\n**Why the other options are wrong**\n\n- 40 °: 40° is the angle of reflection, between the reflected ray and the normal. The angle between the two rays is $i + r$.\n- 100 °: You subtracted 80° from 180°. The angle between the rays is $i + r = 80°$.\n- 50 °: 50° is the glancing angle, between the ray and the mirror.",
+     "position": 4,
+     "options": [
+      {
+       "id": "73247d6f-69aa-5dd3-8855-bda92fe5552f",
+       "label": "A",
+       "content": "40 °",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "d7eb5a94-cc77-5b4a-9213-6e7950e617dc",
+       "label": "B",
+       "content": "50 °",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "eb5b09b5-f7c1-5e05-8f9c-472e7498bb89",
+       "label": "C",
+       "content": "80 °",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "81593a49-b95b-54b4-a810-feb27255e774",
+       "label": "D",
+       "content": "100 °",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    },
+    {
+     "id": "20fe79f3-596d-54a5-abb2-d5fe36778174",
+     "key": "phy-rfl-13",
+     "stem": "An object 4 cm tall is placed 30 cm from a concave mirror, and a real image is formed 60 cm from the mirror. How tall is the image?",
+     "image_url": null,
+     "explanation": "Magnification $= \\dfrac{v}{u} = \\dfrac{60}{30} = 2$. Image height $= 2 \\times 4 = 8$ cm.\n\n**Why the other options are wrong**\n\n- 2 cm: You used $\\dfrac{u}{v}$ for the magnification. Magnification $= \\dfrac{v}{u} = 2$.\n- 240 cm: You multiplied the object height by the image distance. Multiply by the magnification, $\\dfrac{v}{u}$.\n- 4 cm: Only a plane mirror always gives an image the same size as the object.",
+     "position": 5,
+     "options": [
+      {
+       "id": "cb515efe-097f-5008-a03f-7633ca747762",
+       "label": "A",
+       "content": "2 cm",
+       "is_correct": false,
+       "position": 0
+      },
+      {
+       "id": "a5e3310c-c2e2-5764-a844-ae567e92638a",
+       "label": "B",
+       "content": "4 cm",
+       "is_correct": false,
+       "position": 1
+      },
+      {
+       "id": "dc1836c7-2733-57fe-ab38-1e365476b9ed",
+       "label": "C",
+       "content": "8 cm",
+       "is_correct": true,
+       "position": 2
+      },
+      {
+       "id": "df667744-8e7b-5a34-98f1-f0fd07fcbeec",
+       "label": "D",
+       "content": "240 cm",
+       "is_correct": false,
+       "position": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "version": "29dc6bfb9108"
+}
