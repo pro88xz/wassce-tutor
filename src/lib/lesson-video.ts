@@ -26,16 +26,42 @@ export type LessonVideo = {
 
 const COLUMNS = 'id, lesson_id, revision, title, description, duration_s, chapters, transcript, thumbnail_url, captions_url, published_at, updated_at'
 
+// The view does not exist yet (migration 35 not applied): no videos.
+const noVideoView = (code: string | undefined) => code === '42P01' || code === 'PGRST205'
+const asVideo = (row: Record<string, unknown>): LessonVideo => ({ ...(row as unknown as LessonVideo), duration_s: Number(row.duration_s) })
+
+// While prerendering, every lesson page asks for its video: read them all once
+// instead of one request per lesson (there are far more lessons than videos).
+let allVideos: Promise<Map<string, LessonVideo>> | null = null
+async function loadAllVideos(): Promise<Map<string, LessonVideo>> {
+  const byLesson = new Map<string, LessonVideo>()
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase.from('wassce_public_lesson_videos').select(COLUMNS).order('id').range(from, from + 999)
+    if (error) {
+      if (noVideoView(error.code)) return byLesson
+      throw new Error(`lesson videos: ${error.message}`)
+    }
+    for (const row of data) byLesson.set(row.lesson_id as string, asVideo(row))
+    if (data.length < 1000) return byLesson
+  }
+}
+
 /** The lesson's published video, or null. Before migration 35 there are none. */
 export async function fetchLessonVideo(lessonId: string): Promise<LessonVideo | null> {
+  if (typeof window === 'undefined') {
+    allVideos ??= loadAllVideos().catch((e) => {
+      allVideos = null // a failed read is tried again by the next page
+      throw e
+    })
+    return (await allVideos).get(lessonId) ?? null
+  }
   const { data, error } = await supabase.from('wassce_public_lesson_videos').select(COLUMNS).eq('lesson_id', lessonId).maybeSingle()
   if (error) {
-    // The view does not exist yet (migration 35 not applied): no videos.
-    if (error.code === '42P01' || error.code === 'PGRST205') return null
+    if (noVideoView(error.code)) return null
     throw new Error(`lesson video: ${error.message}`)
   }
   if (!data) return null
-  return { ...(data as unknown as LessonVideo), duration_s: Number(data.duration_s) }
+  return asVideo(data)
 }
 
 export const useLessonVideo = (lessonId: string | null) =>

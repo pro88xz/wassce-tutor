@@ -26,7 +26,8 @@ export function DownloadButton({ variant = 'default' }: { variant?: 'default' | 
       // Counting the download is best effort (storage can be blocked); the download itself must still start.
     }
     const a = document.createElement('a')
-    a.href = 'https://cfclkwugbexrihloqofc.supabase.co/storage/v1/object/public/apk/wassce-tutor.apk'
+    // Redirects to the newest GitHub release's APK (vercel.json, scripts/publish-apk.mjs), not Supabase Storage.
+    a.href = '/download/android'
     a.download = 'wassce-tutor.apk'
     a.click()
     setOpen(false)

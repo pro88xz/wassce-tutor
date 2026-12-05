@@ -13,6 +13,13 @@
 // Their public URLs then need a redirect: run "npm run notes:redirects"
 // (scripts/notes/redirects.mjs) and commit vercel.json; CI checks it.
 //
+// A note already written by an earlier deploy (its file and manifest entry
+// unchanged, as recorded in node_modules/.cache: scripts/build-cache/cache.mjs)
+// is skipped without reading it back from the database: reading back every
+// lesson on every deploy used a large share of Supabase's egress allowance.
+// The record is dropped once a day, so every note is still checked against the
+// database daily.
+//
 // Needs SUPABASE_SECRET_KEY (Vercel, Production only), like the question sync.
 // Without it, it does nothing, so local builds never touch the real database.
 // A failure is reported in the build log but does not stop the deploy.
@@ -20,6 +27,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
+import { sha256, syncRecord } from './build-cache/cache.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'content/notes')
@@ -29,6 +37,8 @@ const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE
 /** The lesson slug, the same rule import_lessons() uses. */
 const slugOf = (title) =>
   title.replace(/[^a-zA-Z0-9\s-]/g, '').replace(/\s+/g, '-').toLowerCase().replace(/-+/g, '-').replace(/^-|-$/g, '')
+// Change this when the sync writes something new, so every note is written again.
+const SYNC_VERSION = 1
 const words = (s) => (s.match(/\b[\p{L}\p{N}][\p{L}\p{N}'’-]*\b/gu) ?? []).length
 
 function isSecret(k) {
@@ -50,8 +60,26 @@ async function main() {
     return
   }
   const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'))
-  const entries = (manifest.lessons || []).filter((e) => e.auto_sync === true)
-  if (!entries.length) return
+  const all = (manifest.lessons || []).filter((e) => e.auto_sync === true)
+  if (!all.length) return
+  // Each entry with what it would write; the hash covers everything that decides it.
+  const record = syncRecord('sync-notes.json')
+  const read = all.map((e) => {
+    try {
+      const content = readFileSync(join(dir, e.file), 'utf8').replace(/\r\n?/g, '\n').trim()
+      const hash = sha256(JSON.stringify([SYNC_VERSION, e.subject, e.topic, e.slug ?? null, e.title, e.est_minutes ?? null, e.sort_order ?? null, e.retire ?? null, content]))
+      return { e, content, hash }
+    } catch (error) {
+      return { e, error } // reported with the other failures below
+    }
+  })
+  const todo = read.filter((r) => r.error || !record.unchanged(r.e.file, r.hash))
+  const skipped = all.length - todo.length
+  if (!todo.length) {
+    console.log(`[notes] ${all.length} auto-sync notes, all written by an earlier deploy and unchanged since: nothing to do.`)
+    return
+  }
+  const entries = todo.map((r) => r.e)
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
 
   const subjectNames = [...new Set(entries.map((e) => e.subject))]
@@ -63,14 +91,14 @@ async function main() {
   let updated = 0
   let unchanged = 0
   let retired = 0
-  for (const e of entries) {
+  for (const { e, content, hash, error: readError } of todo) {
     try {
+      if (readError) throw readError
       const sid = subjectId.get(e.subject)
       if (!sid) throw new Error(`subject "${e.subject}" not found`)
       const { data: topic, error: tErr } = await db.from('topics').select('id').eq('subject_id', sid).eq('slug', e.topic).maybeSingle()
       if (tErr) throw new Error(`topics: ${tErr.message}`)
       if (!topic) throw new Error(`topic "${e.topic}" not found in ${e.subject}`)
-      const content = readFileSync(join(dir, e.file), 'utf8').replace(/\r\n?/g, '\n').trim()
       const row = {
         topic_id: topic.id,
         slug: e.slug || slugOf(e.title),
@@ -112,11 +140,17 @@ async function main() {
         if (error) throw new Error(`retire: ${error.message}`)
         retired += gone?.length ?? 0
       }
+      record.done(e.file, hash)
     } catch (err) {
+      record.forget(e.file)
       console.error(`[notes] NOTE SYNC FAILED for ${e.file}: ${err.message}`)
     }
   }
-  console.log(`[notes] ${entries.length} auto-sync notes: ${inserted} new, ${updated} updated, ${unchanged} unchanged, ${retired} older lessons retired.`)
+  record.save()
+  console.log(
+    `[notes] ${all.length} auto-sync notes: ${inserted} new, ${updated} updated, ${unchanged} unchanged, ${retired} older lessons retired` +
+      (skipped ? `; ${skipped} skipped, written by an earlier deploy and unchanged since.` : ' (all checked against the database).'),
+  )
 }
 
 main().catch((e) => console.error(`[notes] NOTES SYNC FAILED: ${e.message}`))

@@ -17,6 +17,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/download/android",
+      "destination": "https://github.com/pro88xz/wassce-tutor/releases/latest/download/wassce-tutor.apk",
+      "permanent": false
+    },
+    {
       "source": "/tiktok",
       "destination": "/?utm_source=tiktok&utm_medium=social&utm_campaign=promo",
       "permanent": false

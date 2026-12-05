@@ -12,6 +12,12 @@
 // stays hidden: is_published is never sent for existing papers (new papers
 // get the column default, which is live).
 //
+// A set already written by an earlier deploy (its file unchanged, as recorded
+// in node_modules/.cache: scripts/build-cache/cache.mjs) is skipped without
+// reading it back from the database: reading back every question on every
+// deploy used a large share of Supabase's egress allowance. The record is
+// dropped once a day, so every set is still checked against the database daily.
+//
 // A failure is reported loudly in the build log but does not stop the
 // deploy; Admin -> Load question sets still works as a manual fallback.
 
@@ -19,6 +25,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
+import { sha256, syncRecord } from './build-cache/cache.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'src/content/question-sets')
@@ -28,6 +35,8 @@ const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE
 const PAPER_COLS = ['id', 'subject_id', 'title', 'paper_type', 'description', 'question_count', 'sort_order']
 const QUESTION_COLS = ['id', 'paper_id', 'topic_id', 'stem', 'image_url', 'explanation', 'position']
 const OPTION_COLS = ['id', 'question_id', 'label', 'content', 'is_correct', 'position']
+// What a set's record depends on besides its file: change the columns, and every set is written again.
+const SYNC_VERSION = JSON.stringify([1, PAPER_COLS, QUESTION_COLS, OPTION_COLS])
 
 function chunks(list, size) {
   const out = []
@@ -121,16 +130,27 @@ async function main() {
   }
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
   const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'))
+  const record = syncRecord('sync-questions.json')
   let failed = 0
+  let skipped = 0
   for (const entry of manifest) {
-    const set = JSON.parse(readFileSync(join(dir, `${entry.name}.json`), 'utf8'))
     try {
-      console.log(`[questions] ${entry.name}: ${await syncSet(db, set)}`)
+      const text = readFileSync(join(dir, `${entry.name}.json`), 'utf8')
+      const hash = sha256(`${SYNC_VERSION}\n${text}`)
+      if (record.unchanged(entry.name, hash)) {
+        skipped++
+        continue
+      }
+      console.log(`[questions] ${entry.name}: ${await syncSet(db, JSON.parse(text))}`)
+      record.done(entry.name, hash)
     } catch (e) {
       failed++
+      record.forget(entry.name)
       console.error(`[questions] QUESTION SYNC FAILED for ${entry.name}: ${e.message}`)
     }
   }
+  record.save()
+  if (skipped) console.log(`[questions] ${skipped} of ${manifest.length} sets skipped: written by an earlier deploy and unchanged since.`)
   if (failed) console.error(`[questions] ${failed} set(s) not synced. The site still deployed; fix the error or use Admin -> Load question sets.`)
   await retirePapers(db)
   await ensureStarterSets(db, [...new Set(manifest.map((m) => m.subject_slug))])

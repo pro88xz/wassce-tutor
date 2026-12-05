@@ -9,6 +9,7 @@ import { topicPhoto } from '@/lib/topic-photos'
 import { mathToText } from '@/lib/math-text'
 import { examFocus } from '@/lib/lesson-sections'
 import { displayName } from '@/lib/tutor-profile'
+import type { BuildSnapshot } from '../../scripts/build-cache/cache.mjs'
 
 export { hasSubjectPage, keyTermsPath, lessonPath, questionsPath, subjectPath, topicPath } from '@/lib/public-rules'
 
@@ -62,13 +63,38 @@ const byOrder = <T extends { sort_order: number; id: string }>(a: T, b: T) =>
   a.sort_order - b.sort_order || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
 
 // During the build every prerendered page needs the same few tables; fetch
-// them once per build process. In the browser, always fetch fresh.
+// them once per build process. In the browser, keep them for a few minutes:
+// moving from page to page otherwise downloads the same lists (every topic,
+// every question's topic) from Supabase again on every click.
 const isServer = typeof window === 'undefined'
-const memo = new Map<string, Promise<unknown>>()
+const BROWSER_KEEP_MS = 10 * 60 * 1000
+const memo = new Map<string, { at: number; value: Promise<unknown> }>()
 function once<T>(key: string, load: () => Promise<T>): Promise<T> {
-  if (!isServer) return load()
-  if (!memo.has(key)) memo.set(key, load())
-  return memo.get(key) as Promise<T>
+  const hit = memo.get(key)
+  if (hit && (isServer || Date.now() - hit.at < BROWSER_KEEP_MS)) return hit.value as Promise<T>
+  const value = load()
+  memo.set(key, { at: Date.now(), value })
+  // A failed read is not kept in the browser: the next page tries again.
+  if (!isServer) {
+    value.catch(() => {
+      if (memo.get(key)?.value === value) memo.delete(key)
+    })
+  }
+  return value
+}
+
+/**
+ * This build's snapshot of the public lessons and questions
+ * (scripts/build-cache/snapshot.mjs), or null: in the browser, in the dev
+ * server, or when the build could not make one. Read instead of Supabase while
+ * prerendering, so a deploy does not download every lesson and question again.
+ */
+async function buildSnapshot(): Promise<BuildSnapshot | null> {
+  if (import.meta.env.SSR) {
+    const { readSnapshot } = await import('../../scripts/build-cache/cache.mjs')
+    return readSnapshot()
+  }
+  return null
 }
 
 function loadSubjects(): Promise<PublicSubject[]> {
@@ -264,6 +290,11 @@ export async function fetchPublicLessonPage(
 ): Promise<PublicLessonPageData | null> {
   const page = await fetchTopicPage(subjectSlug, topicSlug)
   if (!page) return null
+  const snapshot = await buildSnapshot()
+  if (snapshot) {
+    const lesson = snapshot.lessons.find((l) => l.topic_id === page.topic.id && l.slug === lessonSlug)
+    return lesson ? { ...page, lesson } : null
+  }
   const columns = 'id, topic_id, slug, title, content, est_minutes, sort_order, reviewed_at, updated_at, reviewer_name, reviewer_bio'
   const read = (cols: string) => supabase.from('wassce_public_lessons').select(cols).eq('topic_id', page.topic.id).eq('slug', lessonSlug).maybeSingle()
   let { data, error } = await read(`${columns}, reviewer_tutor_slug, reviewer_credential, reviewer_verified`)
@@ -513,6 +544,15 @@ async function withRetry<T>(what: string, read: () => PromiseLike<{ data: T | nu
 /** Every public question, a page at a time, in practice-set order. Build time only. */
 function loadAllQuestions(): Promise<PublicQuestion[]> {
   return once('questions', async () => {
+    const snapshot = await buildSnapshot()
+    if (snapshot) {
+      // The same fields as QUESTION_COLUMNS, so the pages' data is the same as when read from Supabase.
+      return sortQuestions(
+        snapshot.questions.map(({ id, paper_id, topic_id, stem, image_url, explanation, position, updated_at, options }) => ({
+          id, paper_id, topic_id, stem, image_url, explanation, position, updated_at, options,
+        })),
+      )
+    }
     const rows: PublicQuestion[] = []
     for (let from = 0; ; from += QUESTION_PAGE) {
       const data = await withRetry('questions', () =>
@@ -542,9 +582,11 @@ async function sortQuestions(rows: PublicQuestion[]): Promise<PublicQuestion[]> 
 /** One topic's questions: from the build's single fetch, or (in the browser) just that topic's. */
 async function loadTopicQuestions(topicId: string): Promise<PublicQuestion[]> {
   if (isServer) return (await loadAllQuestions()).filter((q) => q.topic_id === topicId)
-  const { data, error } = await supabase.from('wassce_public_questions').select(QUESTION_COLUMNS).eq('topic_id', topicId).range(0, PAGE - 1)
-  if (error || !data) fail('questions', error)
-  return sortQuestions(data as PublicQuestion[])
+  return once(`questions:${topicId}`, async () => {
+    const { data, error } = await supabase.from('wassce_public_questions').select(QUESTION_COLUMNS).eq('topic_id', topicId).range(0, PAGE - 1)
+    if (error || !data) fail('questions', error)
+    return sortQuestions(data as PublicQuestion[])
+  })
 }
 
 /** How many public questions each topic has. */
@@ -555,13 +597,16 @@ async function loadQuestionCounts(): Promise<Map<string, number>> {
     for (const q of await loadAllQuestions()) add(q.topic_id)
     return counts
   }
-  for (let from = 0; ; from += PAGE) {
-    const { data, error } = await supabase.from('wassce_public_questions').select('topic_id').order('id').range(from, from + PAGE - 1)
-    if (error || !data) fail('question counts', error)
-    for (const q of data) add(q.topic_id as string)
-    if (data.length < PAGE) break
-  }
-  return counts
+  // Every question's topic: thousands of rows, needed by most public pages, so kept between pages.
+  return once('question-counts', async () => {
+    for (let from = 0; ; from += PAGE) {
+      const { data, error } = await supabase.from('wassce_public_questions').select('topic_id').order('id').range(from, from + PAGE - 1)
+      if (error || !data) fail('question counts', error)
+      for (const q of data) add(q.topic_id as string)
+      if (data.length < PAGE) break
+    }
+    return counts
+  })
 }
 
 /** How many public questions a topic has (0 when it has no questions page). */
@@ -646,6 +691,8 @@ type LessonBody = { id: string; topic_id: string; slug: string; title: string; c
 /** Every public lesson's text, a page at a time. Build time only (a few MB, read once). */
 function loadAllLessonBodies(): Promise<LessonBody[]> {
   return once('lesson-bodies', async () => {
+    const snapshot = await buildSnapshot()
+    if (snapshot) return snapshot.lessons.map(({ id, topic_id, slug, title, content }) => ({ id, topic_id, slug, title, content }))
     const rows: LessonBody[] = []
     for (let from = 0; ; from += LESSON_PAGE) {
       const data = await withRetry('lessons', () =>
@@ -660,9 +707,11 @@ function loadAllLessonBodies(): Promise<LessonBody[]> {
 
 async function loadTopicLessonBodies(topicId: string): Promise<LessonBody[]> {
   if (isServer) return (await loadAllLessonBodies()).filter((l) => l.topic_id === topicId)
-  const { data, error } = await supabase.from('wassce_public_lessons').select('id, topic_id, slug, title, content').eq('topic_id', topicId)
-  if (error || !data) fail('lessons', error)
-  return data as LessonBody[]
+  return once(`lesson-bodies:${topicId}`, async () => {
+    const { data, error } = await supabase.from('wassce_public_lessons').select('id, topic_id, slug, title, content').eq('topic_id', topicId)
+    if (error || !data) fail('lessons', error)
+    return data as LessonBody[]
+  })
 }
 
 /** How many lessons' exam-focus notes a topic page shows, and how many sample questions. */
@@ -853,7 +902,10 @@ export async function fetchReviewCoverage(): Promise<ReviewCoverage> {
       if (!data || data.length < 1000) return { rows, error: null }
     }
   }
-  let read = await readAll('topic_id, reviewed_at, reviewer_name, reviewer_tutor_slug, reviewer_credential')
+  const snapshot = await buildSnapshot()
+  let read = snapshot
+    ? { rows: snapshot.lessons as CoverageRow[], error: null }
+    : await readAll('topic_id, reviewed_at, reviewer_name, reviewer_tutor_slug, reviewer_credential')
   // Before migration 39 the view has no reviewer_credential.
   if (read.error?.code === '42703') read = await readAll('topic_id, reviewed_at, reviewer_name, reviewer_tutor_slug')
   if (read.error) fail('lesson reviews', read.error)

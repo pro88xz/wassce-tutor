@@ -4,6 +4,7 @@
 // the publishable key, and applies the same rules (src/lib/public-rules.ts).
 import { hasQuestionsPageByCount, hasSubjectPage, hasTopicPageByCount, keyTermsPath, lessonPath, questionsPath, subjectPath, topicPath, tutorsPath } from '../src/lib/public-rules'
 import { hasKeyTermsByCount, topicKeyTerms } from '../src/lib/key-terms'
+import { readSnapshot } from './build-cache/cache.mjs'
 
 /** inSitemap: false keeps a prerendered page out of sitemap.xml (a page that tells Google not to index it). */
 export type PageEntry = { path: string; lastmod: string; inSitemap?: false }
@@ -57,12 +58,18 @@ export async function publicPageList(supabaseUrl: string, publishableKey: string
   if (!supabaseUrl || !publishableKey) {
     throw new Error('[public-page-list] VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY must be set to build the public pages')
   }
+  // The lessons' text and the questions come from this build's snapshot
+  // (scripts/build-cache/snapshot.mjs) when there is one: downloading them
+  // again here is what used to make each deploy cost megabytes of egress.
+  const snapshot = readSnapshot()
   const [subjects, topics, lessons, publicLessons, questions] = await Promise.all([
     get(supabaseUrl, publishableKey, 'subjects', 'id,slug,updated_at'),
     get(supabaseUrl, publishableKey, 'topics', 'id,subject_id,slug,updated_at'),
     get(supabaseUrl, publishableKey, 'wassce_lesson_index', 'id,topic_id,updated_at'),
-    get(supabaseUrl, publishableKey, 'wassce_public_lessons', 'id,topic_id,slug,title,content,sort_order,updated_at'),
-    get(supabaseUrl, publishableKey, 'wassce_public_questions', 'id,topic_id,updated_at'),
+    snapshot
+      ? (snapshot.lessons as unknown as Row[])
+      : get(supabaseUrl, publishableKey, 'wassce_public_lessons', 'id,topic_id,slug,title,content,sort_order,updated_at'),
+    snapshot ? (snapshot.questions as unknown as Row[]) : get(supabaseUrl, publishableKey, 'wassce_public_questions', 'id,topic_id,updated_at'),
   ])
 
   // Practice questions per topic (all public since migration 22).
