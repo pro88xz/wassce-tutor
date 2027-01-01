@@ -29,6 +29,8 @@ if (!fs.existsSync(shellPath)) {
   process.exit(1)
 }
 
+const capacitorBuild = process.env.CAPACITOR_BUILD === '1'
+
 const TITLE_RE = /<title>[^<]*<\/title>/
 const ROBOTS_RE = /<meta name="robots" content="[^"]*"\/>/
 const shell = fs.readFileSync(shellPath, 'utf8')
@@ -62,6 +64,11 @@ console.log('[postbuild] updated _shell.html and wrote 404.html')
     process.exit(1)
   }
   console.log('[postbuild] wrote the strict Content-Security-Policy into the app shell and 404.html')
+}
+
+if (capacitorBuild) {
+  console.log('[postbuild] Capacitor build: skipped sitemap, llms.txt and prerender checks')
+  process.exit(0)
 }
 
 // Retired-lesson redirects (scripts/notes/redirects.mjs) against this build's

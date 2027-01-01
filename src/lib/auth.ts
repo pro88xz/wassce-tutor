@@ -7,6 +7,8 @@ export type AuthState = {
   session: Session | null
   user: User | null
   loading: boolean
+  /** True when the session is a silent device account (Android, no sign-in). */
+  anonymous: boolean
   signOut: () => Promise<void>
 }
 

@@ -13,6 +13,7 @@ import { PRACTICE_TOTAL } from '@/lib/practice-counts'
 import { canDial, confirmPayment, forgetCheckout, openDialler, pendingCheckout, rememberCheckout, startUssdPayment, type PaymentStatus } from '@/lib/payments'
 import { WhatsAppGlyph } from '@/components/WhatsAppGlyph'
 import { SignInLink } from '@/components/auth/SignInLink'
+import { isNativeApp } from '@/lib/native'
 
 type Search = { plan?: PlanId; payment?: string; cancelled?: boolean }
 
@@ -34,8 +35,21 @@ function SubscribePage() {
   const search = Route.useSearch()
 
   if (authLoading) return <div className="mx-auto h-64 max-w-md animate-pulse rounded-3xl bg-muted" aria-busy="true" />
+  if (!user && isNativeApp()) return <NativeCheckoutUnavailable />
   if (!user) return <SignedOut returning={!!search.payment && !search.cancelled} />
   return <Plans userId={user.id} email={user.email ?? ''} search={search} />
+}
+
+/** Android: payment needs the silent device session. Content stays open without it. */
+function NativeCheckoutUnavailable() {
+  return (
+    <div className="mx-auto max-w-md space-y-4 pt-8 text-center">
+      <h1 className="text-2xl font-bold tracking-tight">Checkout needs a connection</h1>
+      <p className="text-muted-foreground">
+        Connect to the internet and open Plans again. Lessons and practice stay free, with no account.
+      </p>
+    </div>
+  )
 }
 
 /** Signed out: on the website after paying in the Android app's browser, or a visitor. */

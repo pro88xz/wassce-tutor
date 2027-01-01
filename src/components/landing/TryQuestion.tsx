@@ -8,12 +8,12 @@
 // count, and options as answer-sheet bubbles (the hero's language) that shade
 // when chosen and are then marked. Beside it, what the card does and where
 // practice exists today, by subject.
-import { Link } from '@tanstack/react-router'
 import { useState } from 'react'
 import { ArrowRight, CircleCheck, CircleX, Lightbulb, ListChecks, RotateCcw, Zap } from 'lucide-react'
 import { SAMPLE_QUESTIONS, type SampleOption } from '@/content/sample-questions'
 import { PRACTICE_BY_SUBJECT, PRACTICE_TOTAL } from '@/lib/practice-counts'
 import { subjectPath } from '@/lib/public-content'
+import { StudyStartLink } from '@/components/StudyStartLink'
 
 type OptionState = 'open' | 'correct' | 'chosen-wrong' | 'other'
 
@@ -188,9 +188,9 @@ export function TryQuestion() {
                     <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
                       {last ? (
                         <>
-                          <Link to="/auth" className="site-btn site-btn-primary">
+                          <StudyStartLink className="site-btn site-btn-primary">
                             Start free to keep practising <ArrowRight className="h-4 w-4" aria-hidden />
-                          </Link>
+                          </StudyStartLink>
                           <button type="button" onClick={() => go(0)} className="site-link">
                             <RotateCcw className="h-4 w-4" aria-hidden /> Start again
                           </button>

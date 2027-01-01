@@ -57,7 +57,8 @@ var u=location.href,c=u.replace(/%E2%80%8[B-F]|%E2%81%A0|%EF%BB%BF|%C2%AD/gi,'')
 if(/^\\/beampad(\\/|$)/.test(location.pathname))d.classList.add('page-scroll');
 if(localStorage.getItem('wassce_theme')==='sepia')d.classList.add('dark');
 var C=window.Capacitor,n=C&&C.isNativePlatform&&C.isNativePlatform(),s=0;if(n)d.classList.add('native-app');
-for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.+-auth-token$/.test(k)){d.classList.add('app-boot');s=1;break}}
+for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.+-auth-token$/.test(k)){s=1;break}}
+if(!n&&s)d.classList.add('app-boot');
 if(n||(s&&location.pathname==='/'))window.__wtAdsPaused=1;
 }catch(e){}})();`
 

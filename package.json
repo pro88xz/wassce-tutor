@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite dev",
     "build": "node scripts/check-functions.mjs && node scripts/sync-questions.mjs && node scripts/sync-notes.mjs && node scripts/notes/outlines.mjs && node scripts/questions/diagram-sizes.mjs && node scripts/build-cache/snapshot.mjs && vite build && node scripts/postbuild.mjs && tsc -b",
+    "build:android": "CAPACITOR_BUILD=1 node scripts/check-functions.mjs && CAPACITOR_BUILD=1 node scripts/notes/outlines.mjs && CAPACITOR_BUILD=1 node scripts/questions/diagram-sizes.mjs && CAPACITOR_BUILD=1 vite build && CAPACITOR_BUILD=1 node scripts/postbuild.mjs && node scripts/android-webdir.mjs",
     "sync:android": "npx cap sync android && rm -f android/app/src/main/assets/public/wassce-tutor.apk && node scripts/android-csp.mjs",
-    "apk": "npm run build && npm run sync:android && cd android && ./gradlew assembleRelease && cd ..",
+    "apk": "npm run build:android && npm run sync:android && cd android && ./gradlew assembleDebug && cd ..",
     "apk:publish": "node scripts/publish-apk.mjs",
     "apk:ship": "npm run apk && npm run apk:publish",
     "lint": "eslint .",

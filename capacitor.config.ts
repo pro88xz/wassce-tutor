@@ -3,7 +3,7 @@ import type { CapacitorConfig } from '@capacitor/cli'
 const config: CapacitorConfig = {
   appId: 'com.wasscetutor.app',
   appName: 'WASSCE Tutor',
-  webDir: 'dist/client', // TanStack Start client build (see scripts/postbuild.mjs)
+  webDir: 'dist/android', // lean SPA shell (scripts/android-webdir.mjs); content is fetched online
   backgroundColor: '#fafbff',
   plugins: {
     SocialLogin: {

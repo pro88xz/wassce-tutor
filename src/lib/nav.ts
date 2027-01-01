@@ -22,6 +22,15 @@ export const STUDENT_NAV: NavItem[] = [
   { to: '/account', label: 'Account', icon: CircleUser, match: (p) => under(p, '/account', '/profile') },
 ]
 
+/** Android app without a signed-in student: public catalogue, no account screens. */
+export const NATIVE_GUEST_NAV: { to: '/' | '/wassce/subjects' | '/wassce' | '/subscribe' | '/tutor'; label: string; icon: LucideIcon; match: (pathname: string) => boolean }[] = [
+  { to: '/', label: 'Home', icon: House, match: (p) => p === '/' },
+  { to: '/wassce/subjects', label: 'Subjects', icon: BookOpen, match: (p) => under(p, '/wassce') },
+  { to: '/wassce', label: 'Practice', icon: ClipboardList, match: (p) => /\/questions(\/|$)/.test(p) },
+  { to: '/tutor', label: 'Tutor', icon: MessageCircle, match: (p) => p === '/tutor' || p.startsWith('/tutor/') },
+  { to: '/subscribe', label: 'Plans', icon: Wallet, match: (p) => under(p, '/subscribe') },
+]
+
 /**
  * Tutors and affiliates have their own navigation (never the student one):
  * their home, the parts of it they use most, and the public pages that belong

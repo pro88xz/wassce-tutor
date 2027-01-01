@@ -1,8 +1,8 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { publicHead } from '@/lib/seo'
 import { useEffect } from 'react'
-import { Capacitor } from '@capacitor/core'
 import { useAuth } from '@/lib/auth'
+import { isNativeApp, isNativeGuest } from '@/lib/native'
 import { useAccountRole } from '@/lib/account-role'
 import { useProfile } from '@/lib/queries'
 import { Dashboard } from '@/components/dashboard/Dashboard'
@@ -31,27 +31,27 @@ function Index() {
   const elsewhere = !!role && role !== 'student' && !isAdmin
 
   useEffect(() => {
-    if (!loading && user && role === 'student' && profile && !profile.onboarded) {
+    if (!loading && user && !user.is_anonymous && role === 'student' && profile && !profile.onboarded) {
       // Replace, so "back" from there does not land here and bounce again.
       navigate({ to: '/onboarding', replace: true })
     }
   }, [loading, user, role, profile, navigate])
 
-  // Inside the APK, signed-out users go straight to sign-in (skip marketing page)
-  useEffect(() => {
-    if (!loading && !user && Capacitor.isNativePlatform()) {
-      navigate({ to: '/auth' })
-    }
-  }, [loading, user, navigate])
-
-
   // NOT SIGNED IN (or auth still restoring) — landing.
   // This branch is what gets prerendered to static HTML for search engines, so
-  // it must not depend on auth state. Visitors with a stored session, and the
-  // Android app, see the boot spinner instead until auth resolves: the inline
-  // boot script in __root.tsx sets a class on <html> and CSS in index.css
-  // swaps [data-landing] for [data-boot-spinner].
-  if (!user) {
+  // it must not depend on auth state. Visitors with a stored session see the
+  // boot spinner instead until auth resolves: the inline boot script in
+  // __root.tsx sets a class on <html> and CSS in index.css swaps [data-landing]
+  // for [data-boot-spinner]. The Android app stays on this landing page: no
+  // sign-in gate, and a silent anonymous session is only for payments.
+  if (!user || isNativeGuest(user)) {
+    if (isNativeApp() && loading) {
+      return (
+        <div className="flex min-h-[80vh] items-center justify-center" role="status" aria-label="Loading">
+          <Spinner />
+        </div>
+      )
+    }
     return (
       <>
         <div data-boot-spinner className="min-h-[80vh] items-center justify-center" aria-hidden>

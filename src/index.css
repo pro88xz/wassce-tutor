@@ -197,13 +197,12 @@
 
 /* Homepage boot state (see BOOT_SCRIPT in src/routes/__root.tsx).
  * The landing page is prerendered for search engines. Returning signed-in
- * visitors (html.app-boot, until auth resolves) and the Android app
- * (html.native-app) see a spinner in its place instead of a landing flash. */
+ * visitors (html.app-boot, until auth resolves) see a spinner in its place
+ * instead of a landing flash. The Android app shows the landing page: it
+ * does not require sign-in. */
 [data-boot-spinner] { display: none; }
-html.app-boot [data-boot-spinner],
-html.native-app [data-boot-spinner] { display: flex; }
-html.app-boot [data-landing],
-html.native-app [data-landing] { display: none; }
+html.app-boot [data-boot-spinner] { display: flex; }
+html.app-boot [data-landing] { display: none; }
 /* The public header and footer are in the prerendered HTML too. For a
  * returning signed-in visitor they would show for a moment and then be
  * replaced by the app's own navigation, so they wait out the session check. */

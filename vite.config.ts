@@ -23,8 +23,13 @@ export default defineConfig(async ({ command, mode }) => {
   // Data-driven public pages (/wassce/...) to prerender, fetched from Supabase
   // at build time. Skipped for the dev server, which renders on demand.
   const env = loadEnv(mode, process.cwd(), 'VITE_')
-  const dataPages = command === 'build' ? await publicPageList(env.VITE_SUPABASE_URL, env.VITE_SUPABASE_ANON_KEY) : []
-  const fixedPages = [...Object.entries(PUBLIC_PAGES).map(([path, page]) => ({ path, lastmod: page.lastmod })), ...EDITORIAL_PUBLIC_PAGES]
+  // The Android APK ships only the SPA shell: lessons and questions are
+  // fetched from Supabase at runtime, so the build must not prerender them.
+  const capacitorBuild = process.env.CAPACITOR_BUILD === '1'
+  const dataPages = command === 'build' && !capacitorBuild ? await publicPageList(env.VITE_SUPABASE_URL, env.VITE_SUPABASE_ANON_KEY) : []
+  const fixedPages = capacitorBuild
+    ? [{ path: '/privacy' }] // not the SPA mask path, so Start still writes _shell.html
+    : [...Object.entries(PUBLIC_PAGES).map(([path, page]) => ({ path, lastmod: page.lastmod })), ...EDITORIAL_PUBLIC_PAGES]
 
   return {
     define: {
