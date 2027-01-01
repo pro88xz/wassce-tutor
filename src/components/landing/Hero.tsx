@@ -6,7 +6,7 @@
 // bank's own "why not" explanation beside it. On desktop the group tilts a
 // little towards the pointer. The live counts sit just below, on the
 // syllabus wall.
-import { Link } from '@tanstack/react-router'
+import { StudyStartLink } from '@/components/StudyStartLink'
 import { useEffect, useRef } from 'react'
 import { ArrowDown, ArrowRight, Check, UserRound } from 'lucide-react'
 import type { LandingData } from '@/lib/public-content'
@@ -63,9 +63,9 @@ export function Hero({ data }: { data: LandingData }) {
             <TopicSearch shortcuts={shortcutsFrom(data.popular)} tone="light" size="lg" />
           </div>
           <div className="hero-rise mt-7 flex flex-wrap items-center gap-x-5 gap-y-3" style={{ ['--rise-delay' as string]: '440ms' }}>
-            <Link to="/auth" className="site-btn site-btn-lg site-btn-primary px-6">
+            <StudyStartLink className="site-btn site-btn-lg site-btn-primary px-6">
               Start learning free <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
+            </StudyStartLink>
             <a href="#try-a-question" className="site-link">
               or try a question <ArrowDown className="h-4 w-4" aria-hidden />
             </a>

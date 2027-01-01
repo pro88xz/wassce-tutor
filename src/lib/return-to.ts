@@ -22,6 +22,16 @@ export function safeReturn(next: string | null | undefined): string | null {
 
 /** Pages that are only useful with an account: a signed-out visitor is sent to sign in, and back. */
 export function needsAccount(pathname: string): boolean {
+  // The Android app never forces sign-in. Lessons and practice are public;
+  // paying uses a silent device account (see AuthProvider).
+  if (typeof window !== 'undefined') {
+    try {
+      const cap = (window as unknown as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor
+      if (cap?.isNativePlatform?.()) return /^\/admin(\/|$)/.test(pathname)
+    } catch {
+      /* fall through to the website rule */
+    }
+  }
   return /^\/(subjects|subject|topic|lesson|practice|paper|progress|profile|account|onboarding|tutor)(\/|$)/.test(pathname)
 }
 

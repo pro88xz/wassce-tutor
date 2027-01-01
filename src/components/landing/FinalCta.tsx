@@ -1,5 +1,5 @@
 // The closing call to action: one panel, one promise, one primary action.
-import { Link } from '@tanstack/react-router'
+import { StudyStartLink } from '@/components/StudyStartLink'
 import { ArrowRight, Check, Smartphone } from 'lucide-react'
 
 export function FinalCta() {
@@ -13,9 +13,9 @@ export function FinalCta() {
             <h2 id="final-cta-heading" className="site-h2">Your WASSCE is <span className="site-accent">closer than you think.</span></h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-white/80">Start with one topic today. It takes about a minute to set up your subjects and open your first lesson.</p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-              <Link to="/auth" className="site-btn site-btn-lg site-btn-light">
+              <StudyStartLink className="site-btn site-btn-lg site-btn-light">
                 Start learning free <ArrowRight className="h-4 w-4" aria-hidden />
-              </Link>
+              </StudyStartLink>
               <a href="/wassce/subjects" className="site-btn site-btn-lg site-btn-glass">Browse the subjects</a>
             </div>
             <ul className="mt-8 flex flex-col items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-white/80 sm:flex-row sm:flex-wrap">

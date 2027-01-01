@@ -4,12 +4,12 @@
 // after it. Lengths and times come from the question-set manifest, so the
 // band always matches the mocks that exist. The scores in the picture are an
 // example and say so.
-import { Link } from '@tanstack/react-router'
 import { ArrowRight, CircleX, Lock, Timer } from 'lucide-react'
 import type { SubjectSummary } from '@/lib/public-content'
 import { MOCK_EXAMS, formatMinutes } from '@/lib/mock-exams'
 import { FROM_PRICE } from '@/lib/plans'
 import { Band } from '@/components/public/Section'
+import { StudyStartLink } from '@/components/StudyStartLink'
 
 export function MockExams({ subjects }: { subjects: SubjectSummary[] }) {
   const mocks = MOCK_EXAMS.map((m) => ({ ...m, name: subjects.find((s) => s.slug === m.subjectSlug)?.name ?? m.subjectSlug })).filter((m) => m.name)
@@ -37,9 +37,9 @@ export function MockExams({ subjects }: { subjects: SubjectSummary[] }) {
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
-            <Link to="/auth" className="site-btn site-btn-lg site-btn-light">
+            <StudyStartLink className="site-btn site-btn-lg site-btn-light">
               Start free <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
+            </StudyStartLink>
             <p className="inline-flex items-center gap-1.5 text-sm text-white/70">
               <Lock className="h-4 w-4" aria-hidden /> Mock exams come with a plan, from {FROM_PRICE} NLe.
             </p>

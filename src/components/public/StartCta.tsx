@@ -2,6 +2,8 @@ import { Link } from '@tanstack/react-router'
 import { ArrowRight, CircleCheck } from 'lucide-react'
 import { useAuth } from '@/lib/auth'
 import { FROM_PRICE } from '@/lib/plans'
+import { isNativeApp, isNativeGuest } from '@/lib/native'
+import { StudyStartLink } from '@/components/StudyStartLink'
 
 // Call to action on public pages. Logged-out visitors (and the prerendered
 // HTML) get the free-account sign-up; signed-in students get a link into the app.
@@ -24,6 +26,7 @@ export function StartCta({
 }) {
   const { user } = useAuth()
   const brand = tone === 'brand'
+  const guest = !user || isNativeGuest(user)
   return (
     <section className={`relative isolate overflow-hidden rounded-3xl px-6 py-8 sm:px-10 sm:py-10 ${brand ? 'site-brand-panel' : 'bg-brand-soft'}`}>
       {brand && (
@@ -36,7 +39,7 @@ export function StartCta({
         <div>
           <h2 className={`site-h2 text-[1.5rem] sm:text-[1.875rem] ${brand ? 'text-white' : 'text-brand-deep'}`}>{heading}</h2>
           <p className={`mt-3 max-w-2xl text-[15px] leading-relaxed sm:text-base ${brand ? 'text-white/80' : 'text-brand-strong'}`}>{body}</p>
-          {!user && (
+          {guest && (
             <ul className={`mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-sm font-medium ${brand ? 'text-white/90' : 'text-brand-strong'}`}>
               {['Every lesson free', 'Progress saved on a free account', `Study tutor and mock exams from ${FROM_PRICE} NLe`].map((t) => (
                 <li key={t} className="inline-flex items-center gap-1.5">
@@ -46,10 +49,14 @@ export function StartCta({
             </ul>
           )}
         </div>
-        {user ? (
+        {!guest ? (
           <a href={appHref ?? '/subjects'} className={`site-btn site-btn-lg ${brand ? 'site-btn-light' : 'site-btn-primary'}`}>
             Open in WASSCE Tutor <ArrowRight className="h-4 w-4" aria-hidden />
           </a>
+        ) : isNativeApp() ? (
+          <StudyStartLink className={`site-btn site-btn-lg ${brand ? 'site-btn-light' : 'site-btn-primary'}`}>
+            Browse subjects <ArrowRight className="h-4 w-4" aria-hidden />
+          </StudyStartLink>
         ) : (
           <Link to="/auth" className={`site-btn site-btn-lg ${brand ? 'site-btn-light' : 'site-btn-primary'}`}>
             Start free <ArrowRight className="h-4 w-4" aria-hidden />

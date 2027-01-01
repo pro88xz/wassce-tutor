@@ -2,8 +2,9 @@ import { Link, useRouterState } from '@tanstack/react-router'
 import type { LucideIcon } from 'lucide-react'
 import { useAuth } from '@/lib/auth'
 import { useAccountRole } from '@/lib/account-role'
-import { AFFILIATE_NAV, STUDENT_NAV, TUTOR_NAV, roleNavItems, showsRoleNav, showsStudentNav } from '@/lib/nav'
+import { AFFILIATE_NAV, NATIVE_GUEST_NAV, STUDENT_NAV, TUTOR_NAV, roleNavItems, showsRoleNav, showsStudentNav } from '@/lib/nav'
 import { tutorPagePath } from '@/lib/tutor-profile'
+import { isNativeGuest } from '@/lib/native'
 
 /**
  * Signed-in mobile navigation, fixed to the bottom safe area. Students get
@@ -16,23 +17,28 @@ export function BottomNav() {
   const { user } = useAuth()
   const { role, tutorSlug } = useAccountRole()
   const { pathname, hash } = useRouterState({ select: (s) => ({ pathname: s.location.pathname, hash: s.location.hash }) })
-  if (!user || !role) return null
+  const guest = isNativeGuest(user)
 
-  const items: { key: string; to: string; hash?: string; label: string; icon: LucideIcon; active: boolean }[] =
-    role === 'student'
-      ? showsStudentNav(pathname)
-        ? STUDENT_NAV.map((n) => ({ key: n.to, to: n.to, label: n.label, icon: n.icon, active: n.match(pathname) }))
-        : []
-      : showsRoleNav(pathname)
-        ? roleNavItems(role === 'tutor' ? TUTOR_NAV : AFFILIATE_NAV, tutorSlug ? tutorPagePath(tutorSlug) : null, pathname).map((n) => ({
-            key: `${n.to}#${n.hash ?? ''}`,
-            to: n.to,
-            hash: n.hash,
-            label: n.label,
-            icon: n.icon,
-            active: n.match(pathname, hash),
-          }))
-        : []
+  const items: { key: string; to: string; hash?: string; label: string; icon: LucideIcon; active: boolean }[] = guest
+    ? showsStudentNav(pathname)
+      ? NATIVE_GUEST_NAV.map((n) => ({ key: n.to, to: n.to, label: n.label, icon: n.icon, active: n.match(pathname) }))
+      : []
+    : !user || !role
+      ? []
+      : role === 'student'
+        ? showsStudentNav(pathname)
+          ? STUDENT_NAV.map((n) => ({ key: n.to, to: n.to, label: n.label, icon: n.icon, active: n.match(pathname) }))
+          : []
+        : showsRoleNav(pathname)
+          ? roleNavItems(role === 'tutor' ? TUTOR_NAV : AFFILIATE_NAV, tutorSlug ? tutorPagePath(tutorSlug) : null, pathname).map((n) => ({
+              key: `${n.to}#${n.hash ?? ''}`,
+              to: n.to,
+              hash: n.hash,
+              label: n.label,
+              icon: n.icon,
+              active: n.match(pathname, hash),
+            }))
+          : []
   if (items.length === 0) return null
 
   return (

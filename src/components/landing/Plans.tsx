@@ -6,6 +6,7 @@ import { BookOpenCheck, CalendarClock, Check, ShieldCheck, Zap } from 'lucide-re
 import { FROM_PRICE, PAID_FEATURES, PLANS, type PlanId } from '@/lib/plans'
 import { FREE_FEATURES } from '@/lib/free-plan'
 import { Band, SectionHeading } from '@/components/public/Section'
+import { StudyStartLink } from '@/components/StudyStartLink'
 
 const KICKER: Record<'free' | PlanId, string> = {
   free: 'Get started',
@@ -90,7 +91,7 @@ export function Plans() {
               ))}
             </ul>
             {c.key === 'free' ? (
-              <Link to="/auth" className="site-btn site-btn-secondary mt-7 w-full">{c.cta}</Link>
+              <StudyStartLink className="site-btn site-btn-secondary mt-7 w-full">{c.cta}</StudyStartLink>
             ) : (
               <Link to="/subscribe" search={{ plan: c.key }} className={`site-btn mt-7 w-full ${c.best ? 'site-btn-primary' : 'site-btn-secondary'}`}>{c.cta}</Link>
             )}

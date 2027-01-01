@@ -8,6 +8,24 @@ import { supabase } from '@/lib/supabase'
 import { clearUnlocked } from '@/lib/adminGate'
 import { captureCampaign, reportCampaign } from '@/lib/attribution'
 import { AuthContext } from '@/lib/auth'
+import { isNativeApp } from '@/lib/native'
+
+/**
+ * The payment API still needs a Supabase user id. On Android we create a
+ * silent anonymous session so Monime checkout can run with no sign-in screen.
+ * Needs "Anonymous sign-ins" enabled in the Supabase Auth settings.
+ */
+async function ensureNativeSession(): Promise<Session | null> {
+  const { data } = await supabase.auth.getSession()
+  if (data.session) return data.session
+  if (!isNativeApp()) return null
+  const { data: anon, error } = await supabase.auth.signInAnonymously()
+  if (error) {
+    console.warn('[auth] anonymous session unavailable:', error.message)
+    return null
+  }
+  return anon.session
+}
 
 /** Removes every Supabase session entry this app keeps on the device. */
 function clearStoredSession() {
@@ -28,9 +46,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     captureCampaign()
     // Get the current session on load. Whatever happens (including an error
     // reading it), the check must end, or the boot spinner would never clear.
-    supabase.auth
-      .getSession()
-      .then(({ data }) => setSession(data.session))
+    ensureNativeSession()
+      .then((next) => setSession(next))
       .catch(() => setSession(null))
       .finally(() => setLoading(false))
 
@@ -79,11 +96,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       clearStoredSession()
       setSession(null)
     }
+    // The Android app stays usable after sign-out: start a fresh device account
+    // so a later plan purchase still has a user id.
+    if (isNativeApp()) {
+      const next = await ensureNativeSession().catch(() => null)
+      setSession(next)
+    }
   }
 
+  const user = session?.user ?? null
   return (
     <AuthContext.Provider
-      value={{ session, user: session?.user ?? null, loading, signOut }}
+      value={{ session, user, loading, anonymous: !!user?.is_anonymous, signOut }}
     >
       {children}
     </AuthContext.Provider>

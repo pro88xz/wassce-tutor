@@ -1,9 +1,11 @@
-import { Link, useRouterState } from '@tanstack/react-router'
+import { useRouterState } from '@tanstack/react-router'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { BrandMark } from '@/components/BrandMark'
 import { useAuth } from '@/lib/auth'
 import { SignInLink } from '@/components/auth/SignInLink'
+import { isNativeApp } from '@/lib/native'
+import { StudyStartLink } from '@/components/StudyStartLink'
 
 const isPublicPath = (p: string) =>
   ['/', '/about', '/contact', '/privacy', '/terms'].includes(p) || p === '/wassce' || p.startsWith('/wassce/') || p === '/tutors' || p.startsWith('/tutors/') || p === '/affiliate' || p === '/become-a-tutor' || p === '/blog' || p.startsWith('/blog/') || p === '/universities' || p.startsWith('/universities/')
@@ -27,7 +29,8 @@ export function PublicHeader() {
   const { user } = useAuth()
   const pathname = useRouterState({ select: (s) => s.location.pathname })
   const [open, setOpen] = useState(false)
-  if (user || !isPublicPath(pathname)) return null
+  // The Android app uses its own top/bottom bars and never asks for sign-in.
+  if (isNativeApp() || (user && !user.is_anonymous) || !isPublicPath(pathname)) return null
 
   return (
     <>
@@ -45,9 +48,9 @@ export function PublicHeader() {
             <SignInLink className="hidden min-h-11 items-center whitespace-nowrap rounded-xl px-3.5 text-sm font-semibold text-foreground transition-colors hover:bg-accent hover:text-accent-foreground sm:inline-flex">
               Sign in
             </SignInLink>
-            <Link to="/auth" className="site-btn site-btn-primary min-h-11 px-5 text-sm">
+            <StudyStartLink className="site-btn site-btn-primary min-h-11 px-5 text-sm">
               Start free
-            </Link>
+            </StudyStartLink>
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}

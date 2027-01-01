@@ -32,6 +32,7 @@ import { EmptyState, PageHeader, Pill, SectionCard, Skeleton } from '@/component
 import { Button } from '@/components/ui/button'
 import type { Profile } from '@/lib/types'
 import { SignInLink } from '@/components/auth/SignInLink'
+import { isNativeGuest } from '@/lib/native'
 
 export const Route = createFileRoute('/account')({
   head: privateHead('Account'),
@@ -46,6 +47,17 @@ function AccountPage() {
   const router = useRouter()
   const [signingOut, setSigningOut] = useState(false)
   const { data: profile, isLoading } = useProfile(user?.id ?? null)
+
+  if (isNativeGuest(user)) {
+    return (
+      <div className="app-page mx-auto w-full max-w-5xl space-y-4 pt-6">
+        <PageHeader title="Plans" subtitle="Lessons and practice are free. A plan adds the study tutor and mock exams." />
+        <Button asChild>
+          <Link to="/subscribe">See plans</Link>
+        </Button>
+      </div>
+    )
+  }
 
   if (!user) {
     // Between the session ending and the homepage appearing, stay quiet

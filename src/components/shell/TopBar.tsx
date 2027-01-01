@@ -5,6 +5,7 @@ import { ROLE_HOME, useAccountRole } from '@/lib/account-role'
 import { useProfile } from '@/lib/queries'
 import { initialsOf, showsRoleNav, showsStudentNav } from '@/lib/nav'
 import { BrandMark } from '@/components/BrandMark'
+import { isNativeGuest } from '@/lib/native'
 
 /**
  * Compact top bar for the signed-in workspace on phones and tablets: brand,
@@ -17,6 +18,24 @@ export function TopBar() {
   const pathname = useRouterState({ select: (s) => s.location.pathname })
   const { data: profile } = useProfile(user?.id ?? null)
   const { role } = useAccountRole()
+  if (isNativeGuest(user)) {
+    if (!showsStudentNav(pathname)) return null
+    return (
+      <header className="sticky top-0 z-30 border-b bg-background/90 backdrop-blur-md lg:hidden">
+        <div className="mx-auto flex min-h-14 max-w-[79rem] items-center gap-3 px-4 py-2 sm:px-6">
+          <Link to="/" aria-label="WASSCE Tutor home">
+            <BrandMark compact />
+          </Link>
+          <Link
+            to="/subscribe"
+            className="ml-auto inline-flex min-h-10 items-center rounded-xl border bg-card px-3 text-sm font-semibold transition-colors hover:border-primary/40"
+          >
+            Plans
+          </Link>
+        </div>
+      </header>
+    )
+  }
   if (!user || !role) return null
   // Tutors and affiliates: their brand link goes to their own home; no study tutor shortcut.
   // Their workspace screens have the workspace bar instead.
